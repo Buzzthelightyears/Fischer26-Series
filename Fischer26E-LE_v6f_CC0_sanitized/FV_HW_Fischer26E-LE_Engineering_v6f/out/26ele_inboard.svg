@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1645" height="470" viewBox="0 0 1645 470">
+<!-- Fischer 26 family (26E, 26E-LE): invented by Jan Fischer. All rights owned by Fischer Ventures EOOD, Bulgaria (owner: Jan Fischer). Proprietary; all rights reserved. -->
+<rect x="0" y="0" width="1645" height="470" fill="#ffffff"/>
+<text x="20.0" y="28.0" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#1a1a1a" font-weight="bold" text-anchor="start">Fischer 26E-LE — pod inboard profile, as packed (fischer26ele_loft.py)</text>
+<polygon points="40.0,310.7 52.0,280.1 63.9,268.7 75.9,260.8 87.8,254.9 99.8,250.4 111.8,247.0 123.7,244.6 135.7,243.0 147.6,242.2 159.6,238.3 171.5,228.5 183.5,217.8 195.5,207.4 207.4,198.4 219.4,192.0 231.3,189.4 243.3,189.3 255.3,189.3 267.2,189.3 279.2,189.3 291.1,189.3 303.1,189.3 315.1,189.3 327.0,189.3 339.0,189.3 350.9,189.3 362.9,189.3 374.8,189.3 386.8,189.3 398.8,189.3 410.7,189.3 422.7,189.3 434.6,189.3 446.6,189.3 458.6,189.3 470.5,189.3 482.5,189.3 494.4,189.3 506.4,189.3 518.4,189.3 530.3,189.3 542.3,189.3 554.2,189.3 566.2,189.3 578.2,189.3 590.1,189.3 602.1,189.3 614.0,189.3 626.0,189.3 637.9,189.3 649.9,189.3 661.9,189.3 673.8,189.3 685.8,189.3 697.7,189.3 709.7,189.3 721.7,189.3 733.6,189.3 745.6,189.3 757.5,189.3 769.5,189.3 781.5,189.3 793.4,189.3 805.4,189.3 817.3,189.3 829.3,189.3 841.2,189.3 853.2,189.3 865.2,189.3 877.1,189.3 889.1,189.3 901.0,189.3 913.0,189.3 925.0,189.3 936.9,189.3 948.9,189.3 960.8,189.3 972.8,189.3 984.8,189.3 996.7,189.3 1008.7,189.3 1020.6,189.3 1032.6,189.3 1044.5,189.3 1056.5,189.3 1068.5,189.3 1080.4,189.3 1092.4,189.3 1104.3,189.3 1116.3,189.3 1128.3,189.3 1140.2,189.3 1152.2,189.3 1164.1,189.3 1176.1,189.3 1188.1,189.3 1200.0,189.3 1212.0,189.3 1223.9,189.3 1235.9,189.3 1247.9,189.3 1259.8,189.3 1271.8,189.3 1283.7,189.3 1295.7,189.3 1307.6,189.3 1319.6,189.4 1331.6,189.5 1343.5,189.8 1355.5,190.3 1367.4,190.9 1379.4,191.6 1391.4,192.3 1403.3,193.2 1415.3,194.0 1427.2,194.9 1439.2,195.7 1451.2,196.5 1463.1,197.3 1475.1,198.0 1475.1,281.2 1463.1,283.6 1451.2,286.2 1439.2,288.9 1427.2,291.8 1415.3,294.8 1403.3,297.7 1391.4,300.4 1379.4,303.0 1367.4,305.4 1355.5,307.4 1343.5,308.9 1331.6,310.1 1319.6,310.6 1307.6,310.7 1295.7,310.7 1283.7,310.7 1271.8,310.7 1259.8,310.7 1247.9,310.7 1235.9,310.7 1223.9,310.7 1212.0,310.7 1200.0,310.7 1188.1,310.7 1176.1,310.7 1164.1,310.7 1152.2,310.7 1140.2,310.7 1128.3,310.7 1116.3,310.7 1104.3,310.7 1092.4,310.7 1080.4,310.7 1068.5,310.7 1056.5,310.7 1044.5,310.7 1032.6,310.7 1020.6,310.7 1008.7,310.7 996.7,310.7 984.8,310.7 972.8,310.7 960.8,310.7 948.9,310.7 936.9,310.7 925.0,310.7 913.0,310.7 901.0,310.7 889.1,310.7 877.1,310.7 865.2,310.7 853.2,310.7 841.2,310.7 829.3,310.7 817.3,310.7 805.4,310.7 793.4,310.7 781.5,310.7 769.5,310.7 757.5,310.7 745.6,310.7 733.6,310.7 721.7,310.7 709.7,310.7 697.7,310.7 685.8,310.7 673.8,310.7 661.9,310.7 649.9,310.7 637.9,310.7 626.0,310.7 614.0,310.7 602.1,310.7 590.1,310.7 578.2,310.7 566.2,310.7 554.2,310.7 542.3,310.7 530.3,310.7 518.4,310.7 506.4,310.7 494.4,310.7 482.5,310.7 470.5,310.7 458.6,310.7 446.6,310.7 434.6,310.7 422.7,310.7 410.7,310.7 398.8,310.7 386.8,310.7 374.8,310.7 362.9,310.7 350.9,310.7 339.0,310.7 327.0,310.7 315.1,310.7 303.1,310.7 291.1,310.7 279.2,310.7 267.2,310.7 255.3,310.7 243.3,310.7 231.3,310.7 219.4,310.7 207.4,310.7 195.5,310.7 183.5,310.7 171.5,310.7 159.6,310.7 147.6,310.7 135.7,310.7 123.7,310.7 111.8,310.7 99.8,310.7 87.8,310.7 75.9,310.7 63.9,310.7 52.0,310.7 40.0,310.7" fill="#f7f7f7" stroke="#1a1a1a" stroke-width="1.0"/>
+<polygon points="1161.8,217.5 1160.2,217.1 1155.8,215.8 1148.7,213.5 1139.2,210.4 1127.5,206.6 1113.7,202.1 1098.1,197.1 1080.9,191.5 1062.3,185.5 1042.7,179.3 1022.3,173.0 1001.3,166.8 979.8,160.8 958.2,155.2 936.6,150.1 915.2,145.6 894.2,141.7 873.7,138.6 854.0,136.4 835.1,134.9 817.3,134.4 800.6,134.7 785.2,135.9 771.2,137.9 758.6,140.7 747.6,144.2 738.2,148.3 730.4,152.8 724.3,157.7 720.0,162.6 717.4,167.6 716.6,172.2 718.0,175.9 722.1,178.9 728.9,181.9 738.1,184.8 749.6,187.4 763.2,189.9 778.8,192.2 796.3,194.2 815.5,196.1 836.2,197.7 858.1,199.1 881.1,200.3 904.9,201.4 929.2,202.3 953.9,203.2 978.5,204.0 1002.9,204.9 1026.6,205.9 1049.3,207.0 1070.7,208.3 1090.5,209.6 1108.4,211.0 1124.1,212.5 1137.3,213.9 1147.9,215.3 1155.5,216.4 1160.2,217.2" fill="#eef3fa" stroke="#1f5fa8" stroke-width="1.0"/>
+<polyline points="81.1,310.7 81.1,258.0" fill="none" stroke="#8a8a8a" stroke-width="1.0" stroke-dasharray="2,2"/>
+<polyline points="227.7,310.7 227.7,189.7" fill="none" stroke="#8a8a8a" stroke-width="1.0" stroke-dasharray="2,2"/>
+<polyline points="257.8,310.7 257.8,189.3" fill="none" stroke="#8a8a8a" stroke-width="1.0" stroke-dasharray="2,2"/>
+<polyline points="435.8,310.7 435.8,189.3" fill="none" stroke="#8a8a8a" stroke-width="1.0" stroke-dasharray="2,2"/>
+<polyline points="827.9,310.7 827.9,197.0" fill="none" stroke="#8a8a8a" stroke-width="1.0" stroke-dasharray="2,2"/>
+<polyline points="1029.3,310.7 1029.3,206.1" fill="none" stroke="#8a8a8a" stroke-width="1.0" stroke-dasharray="2,2"/>
+<polyline points="1169.6,310.7 1169.6,217.5" fill="none" stroke="#8a8a8a" stroke-width="1.0" stroke-dasharray="2,2"/>
+<polyline points="1399.4,298.6 1399.4,192.9" fill="none" stroke="#8a8a8a" stroke-width="1.0" stroke-dasharray="2,2"/>
+<polygon points="175.2,298.8 254.0,298.8 254.0,243.5 175.2,243.5" fill="#cfe8ff" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="177.8" y="249.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">forward pack module</text>
+<polygon points="110.2,306.0 172.6,306.0 172.6,274.8 110.2,274.8" fill="#d5f0d5" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="112.8" y="281.0" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">SDR tray</text>
+<polygon points="260.4,293.9 433.2,293.9 433.2,206.1 260.4,206.1" fill="#f9e0b0" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="263.0" y="212.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">battery pack module</text>
+<polygon points="437.3,296.7 563.1,296.7 563.1,261.6 437.3,261.6" fill="#d9ead3" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="439.9" y="267.8" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">landing airbag</text>
+<polygon points="466.4,227.2 539.2,227.2 539.2,196.0 466.4,196.0" fill="#d0e0f5" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="469.0" y="202.2" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">avionics tray</text>
+<polygon points="1390.6,284.0 1434.8,284.0 1434.8,263.2 1390.6,263.2" fill="#e6d5f0" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="1393.2" y="269.5" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">ESC + heatsink</text>
+<polygon points="1169.6,308.6 1399.4,308.6 1399.4,191.4 1169.6,191.4" fill="#f6c9c4" stroke="#1a1a1a" stroke-width="0.8"/>
+<text x="1172.2" y="197.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">recovery canopy + pilot + bag</text>
+<polyline points="256.3,310.7 256.3,189.3" fill="none" stroke="#b3261e" stroke-width="2"/>
+<text x="258.9" y="173.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#b3261e" font-weight="normal" text-anchor="start">keel bulkhead x 0.416</text>
+<polyline points="86.6,310.7 222.2,310.7" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<text x="86.6" y="326.3" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">closure panel (flush)</text>
+<polyline points="1522.3,313.6 1522.3,165.6" fill="none" stroke="#b3261e" stroke-width="2.5"/>
+<polygon points="806.2,354.0 799.9,367.0 812.4,367.0" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.0"/>
+<text x="812.2" y="384.0" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#8a8a8a" font-weight="normal" text-anchor="start">CG layer 1 1.473 m</text>
+<polygon points="815.6,354.0 809.3,367.0 821.8,367.0" fill="#b3261e" stroke="#b3261e" stroke-width="1.0"/>
+<text x="821.6" y="398.0" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#b3261e" font-weight="normal" text-anchor="start">CG as packed 1.491 m</text>
+<polygon points="868.1,354.0 861.9,367.0 874.3,367.0" fill="#2e7d32" stroke="#2e7d32" stroke-width="1.0"/>
+<text x="874.1" y="412.0" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#2e7d32" font-weight="normal" text-anchor="start">NP 1.592 m</text>
+<polyline points="1169.6,183.1 1399.4,183.1" fill="none" stroke="#b3261e" stroke-width="3"/>
+<text x="1169.6" y="173.7" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#b3261e" font-weight="normal" text-anchor="start">dorsal hatch 442 mm</text>
+<polyline points="40.0,338.4 40.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="35.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.0</text>
+<polyline points="92.0,338.4 92.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="87.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.1</text>
+<polyline points="144.0,338.4 144.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="139.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.2</text>
+<polyline points="196.0,338.4 196.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="191.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.3</text>
+<polyline points="248.0,338.4 248.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="243.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.4</text>
+<polyline points="300.0,338.4 300.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="295.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.5</text>
+<polyline points="352.0,338.4 352.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="347.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.6</text>
+<polyline points="404.0,338.4 404.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="399.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.7</text>
+<polyline points="456.0,338.4 456.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="451.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.8</text>
+<polyline points="508.0,338.4 508.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="503.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">0.9</text>
+<polyline points="560.0,338.4 560.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="555.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.0</text>
+<polyline points="612.0,338.4 612.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="607.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.1</text>
+<polyline points="664.0,338.4 664.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="659.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.2</text>
+<polyline points="716.0,338.4 716.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="711.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.3</text>
+<polyline points="768.0,338.4 768.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="763.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.4</text>
+<polyline points="820.0,338.4 820.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="815.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.5</text>
+<polyline points="872.0,338.4 872.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="867.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.6</text>
+<polyline points="924.0,338.4 924.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="919.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.7</text>
+<polyline points="976.0,338.4 976.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="971.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.8</text>
+<polyline points="1028.0,338.4 1028.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="1023.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">1.9</text>
+<polyline points="1080.0,338.4 1080.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="1075.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">2.0</text>
+<polyline points="1132.0,338.4 1132.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="1127.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">2.1</text>
+<polyline points="1184.0,338.4 1184.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="1179.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">2.2</text>
+<polyline points="1236.0,338.4 1236.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="1231.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">2.3</text>
+<polyline points="1288.0,338.4 1288.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="1283.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">2.4</text>
+<polyline points="1340.0,338.4 1340.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="1335.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">2.5</text>
+<polyline points="1392.0,338.4 1392.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="1387.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">2.6</text>
+<polyline points="1444.0,338.4 1444.0,343.6" fill="none" stroke="#1a1a1a" stroke-width="1.0"/>
+<text x="1439.8" y="351.4" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1a1a1a" font-weight="normal" text-anchor="start">2.7</text>
+<text x="20.0" y="460.0" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#1a1a1a" font-weight="normal" text-anchor="start">x from the pod nose (m); scale 520 px/m; turret ball and Starlink fairing removed, well closed flush; frames dashed grey</text>
+<text x="20" y="462" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#555555">Fischer 26 family (26E, 26E-LE): invented by Jan Fischer. All rights owned by Fischer Ventures EOOD, Bulgaria (owner: Jan Fischer). Proprietary; all rights reserved.</text>
+</svg>

@@ -1,0 +1,4 @@
+Fischer26MEDEVAC V5 casevac UGV
+RIGHTS OWNER: Fischer Ventures EOOD, Bulgaria. Copyright (c) 2026 Fischer Ventures EOOD. All rights reserved.
+INVENTOR AND DESIGNER: Jan Fischer.
+All rights in this document, in the vehicle design it describes and in the software of this package belong to Fischer Ventures EOOD. No reproduction, disclosure, manufacture or use without written permission of Fischer Ventures EOOD.

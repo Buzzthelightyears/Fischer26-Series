@@ -1,0 +1,1614 @@
+C-001  Casualty carriage    AXIOM published=2290 recomputed=- mm (x 560 mm)
+C-002  Casualty carriage    AXIOM published=150 recomputed=- mm
+C-003  Casualty carriage    AXIOM published=450 recomputed=- mm
+C-004  Casualty carriage    AXIOM published=60 recomputed=- mm
+C-005  Casualty carriage    AXIOM published=350 recomputed=- mm
+C-006  Casualty carriage    AXIOM published=1000 recomputed=- mm
+C-007  Casualty carriage    PASS  published=true recomputed=true 
+C-008  Casualty carriage    PASS  published=true recomputed=true 
+C-009  Casualty carriage    PASS  published=600 recomputed=600 mm
+C-010  Casualty carriage    PASS  published=true recomputed=true 
+C-011  Casualty carriage    PASS  published=390 recomputed=390 mm
+C-012  Casualty carriage    PASS  published=400 recomputed=400 mm
+C-013  Casualty carriage    PASS  published=true recomputed=true 
+C-014  Casualty carriage    PASS  published=true recomputed=true 
+C-015  Casualty carriage    PASS  published=700 recomputed=700 mm
+C-016  Mass budget          AXIOM published=15 recomputed=- mm
+C-017  Mass budget          AXIOM published=0.63 recomputed=- m
+C-018  Mass budget          PASS  published=1.29 recomputed=1.29 m
+C-019  Mass budget          AXIOM published=0.2 recomputed=- m
+C-020  Mass budget          AXIOM published=1.04 recomputed=- -
+C-021  Mass budget          AXIOM published=0.05 recomputed=- -
+C-022  Mass budget          PASS  published=11.3 recomputed=11.3 m2
+C-023  Mass budget          PASS  published=568 recomputed=567.555 kg
+C-024  Mass budget          PASS  published=113 recomputed=113 kg
+C-025  Mass budget          PASS  published=708 recomputed=707.777 kg
+C-026  Mass budget          PASS  published=116.5 recomputed=116.46 kg
+C-027  Mass budget          PASS  published=116.5 recomputed=116.46 kg
+C-028  Mass budget          PASS  published=8 recomputed=8 -
+C-029  Mass budget          PASS  published=0.196 recomputed=0.195936 kg
+C-030  Mass budget          PASS  published=1.57 recomputed=1.56749 kg
+C-031  Mass budget          AXIOM published=6 recomputed=- mm
+C-032  Mass budget          AXIOM published=320 recomputed=- kg/m3
+C-033  Mass budget          PASS  published=65.6 recomputed=65.6003 kg
+C-034  Mass budget          PASS  published=65.6 recomputed=65.6003 kg
+C-035  Mass budget          AXIOM published=14 recomputed=- kg (600 W el., 1 kW cooling)
+C-036  Mass budget          PASS  published=14 recomputed=14 kg
+C-037  Mass budget          AXIOM published=270.75 recomputed=- kg
+C-038  Mass budget          AXIOM published=7.1 recomputed=- kg
+C-039  Mass budget          AXIOM published=10 recomputed=- kg
+C-040  Mass budget          PASS  published=10 recomputed=10 kg
+C-041  Mass budget          PASS  published=2.562 recomputed=2.562 m
+C-042  Mass budget          PASS  published=1.062 recomputed=1.062 m
+C-043  Mass budget          AXIOM published=0.6 recomputed=- m (roof 0.5 m, end 0.4 m)
+C-044  Mass budget          PASS  published=0.962 recomputed=0.962 m
+C-045  Mass budget          PASS  published=3.362 recomputed=3.362 m
+C-046  Mass budget          PASS  published=2.162 recomputed=2.162 m
+C-047  Mass budget          PASS  published=1.562 recomputed=1.562 m
+C-048  Mass budget          PASS  published=24.53 recomputed=24.5256 m2
+C-049  Mass budget          PASS  published=314 recomputed=313.928 kg
+C-050  Mass budget          PASS  published=250 recomputed=250 kg
+C-051  Mass budget          AXIOM published=1.07 recomputed=- m (band width 0.57 m; track centres = gap + width)
+C-052  Mass budget          PASS  published=1.64 recomputed=1.64 m
+C-053  Mass budget          AXIOM published=40 recomputed=- kg/m2
+C-054  Mass budget          PASS  published=9.1349 recomputed=9.13494 m
+C-055  Mass budget          PASS  published=416.553 recomputed=416.553 kg
+C-056  Mass budget          AXIOM published=6 recomputed=- mm (drop 80 mm)
+C-057  Mass budget          PASS  published=160.948 recomputed=160.948 kg
+C-058  Mass budget          PASS  published=true recomputed=true 
+C-059  Mass budget          PASS  published=0.0446 recomputed=0.0445811 m2
+C-060  Mass budget          PASS  published=true recomputed=true 
+C-061  Mass budget          PASS  published=0.0267 recomputed=0.0267216 m2
+C-062  Mass budget          PASS  published=2.8841 recomputed=2.88409 m
+C-063  Mass budget          PASS  published=122.255 recomputed=122.252 kg
+C-064  Mass budget          PASS  published=199 recomputed=199 mm
+C-065  Mass budget          AXIOM published=51 recomputed=- mm (band 6 mm, rubber 1150 kg/m3, hub 8 / 12 / 10 mm, 2680 kg/m3)
+C-066  Mass budget          PASS  published=23.9912 recomputed=23.9912 kg
+C-067  Mass budget          PASS  published=239.912 recomputed=239.912 kg
+C-068  Mass budget          PASS  published=47.982 recomputed=47.9825 kg
+C-069  Mass budget          PASS  published=41.961 recomputed=41.9613 kg
+C-070  Mass budget          AXIOM published=0.344 recomputed=- kg each (C 67 kN, C0 80 kN, d 45 x D 75 x T 20 mm)
+C-071  Mass budget          PASS  published=72.266 recomputed=72.2661 kg
+C-072  Mass budget          PASS  published=20 recomputed=20 kg
+C-073  Mass budget          PASS  published=26.7905 recomputed=26.7905 kg
+C-074  Mass budget          PASS  published=267.905 recomputed=267.905 kg
+C-075  Mass budget          PASS  published=0.0611 recomputed=0.0611 kg
+C-076  Mass budget          PASS  published=0.611 recomputed=0.611 kg
+C-077  Mass budget          PASS  published=7.9883 recomputed=7.98798 kg
+C-078  Mass budget          PASS  published=63.904 recomputed=63.9064 kg
+C-079  Mass budget          PASS  published=7.988 recomputed=7.9883 kg
+C-080  Mass budget          PASS  published=0.4302 recomputed=0.430173 -
+C-081  Mass budget          PASS  published=34.846 recomputed=34.846 kg
+C-082  Mass budget          PASS  published=31.9673 recomputed=31.9673 kg
+C-083  Mass budget          PASS  published=4.18 recomputed=4.17934 kg
+C-084  Mass budget          PASS  published=36.147 recomputed=36.1473 kg
+C-085  Mass budget          PASS  published=true recomputed=true 
+C-086  Mass budget          PASS  published=true recomputed=true 
+C-087  Mass budget          PASS  published=true recomputed=true 
+C-088  Mass budget          PASS  published=0.0094 recomputed=0.00937919 m2
+C-089  Mass budget          PASS  published=14.712 recomputed=14.7122 kg
+C-090  Mass budget          PASS  published=-1.275 recomputed=-1.275 m
+C-091  Mass budget          PASS  published=180.4 recomputed=180.413 kNm/rad
+C-092  Mass budget          PASS  published=52.1 recomputed=52.1028 -
+C-093  Mass budget          PASS  published=0.323 recomputed=0.323 m
+C-094  Mass budget          PASS  published=0.334 recomputed=0.334 m
+C-095  Mass budget          PASS  published=2.525 recomputed=2.525 m
+C-096  Mass budget          PASS  published=0.0114 recomputed=0.0114068 m2
+C-097  Mass budget          PASS  published=0.0101 recomputed=0.0100849 m2
+C-098  Mass budget          PASS  published=0.0007 recomputed=0.000684705 m2
+C-099  Mass budget          PASS  published=0.1816 recomputed=0.181565 m
+C-100  Mass budget          PASS  published=16 recomputed=16 -
+C-101  Mass budget          PASS  published=0.0059 recomputed=0.00587133 m2
+C-102  Mass budget          PASS  published=162.273 recomputed=162.273 kg
+C-103  Mass budget          PASS  published=true recomputed=true 
+C-104  Mass budget          PASS  published=true recomputed=true 
+C-105  Mass budget          PASS  published=64.286 recomputed=64.2861 kg
+C-106  Mass budget          PASS  published=1766.56 recomputed=1766.56 kg
+C-107  Mass budget          PASS  published=1766.6 recomputed=1766.56 kg
+C-108  Mass budget          PASS  published=true recomputed=true 
+C-109  Mass budget          PASS  published=26.3 recomputed=26.304 kg
+C-110  Mass budget          PASS  published=26.304 recomputed=26.304 kg
+C-111  Mass budget          PASS  published=47.9 recomputed=47.9347 kg
+C-112  Mass budget          AXIOM published=0.6 recomputed=- kg
+C-113  Mass budget          PASS  published=7.7 recomputed=7.7 kg
+C-114  Mass budget          PASS  published=-2.341 recomputed=-2.341 m
+C-115  Mass budget          PASS  published=1.25 recomputed=1.25 m
+C-116  Mass budget          PASS  published=-1.681 recomputed=-1.681 m
+C-117  Mass budget          PASS  published=0.5 recomputed=0.5 m
+C-118  Mass budget          PASS  published=0.3712 recomputed=0.3712 m
+C-119  Mass budget          PASS  published=0.705 recomputed=0.705 m
+C-120  Mass budget          PASS  published=1.9776 recomputed=1.97759 m2
+C-121  Mass budget          PASS  published=27.8091 recomputed=27.8091 kg
+C-122  Mass budget          PASS  published=27.8 recomputed=27.8091 kg
+C-123  Mass budget          PASS  published=true recomputed=true 
+C-124  Mass budget          PASS  published=0.0162 recomputed=0.016154 m2
+C-125  Mass budget          PASS  published=17.69 recomputed=17.6872 kg
+C-126  Mass budget          PASS  published=38.72 recomputed=38.7162 kg
+C-127  Mass budget          PASS  published=56.4 recomputed=56.4034 kg
+C-128  Mass budget          AXIOM published=8 recomputed=- kg
+C-129  Mass budget          PASS  published=8 recomputed=8 kg
+C-130  Mass budget          PASS  published=true recomputed=true 
+C-131  Energy and battery   AXIOM published=1.1 recomputed=- -
+C-132  Energy and battery   AXIOM published=1 recomputed=- km
+C-133  Energy and battery   AXIOM published=0.03 recomputed=- -
+C-134  Energy and battery   AXIOM published=50 recomputed=- Ah (to 160 Ah)
+C-135  Mass budget          PASS  published=true recomputed=true 
+C-136  Mass budget          PASS  published=125 recomputed=125 Ah
+C-137  Mass budget          PASS  published=true recomputed=true 
+C-138  Mass budget          PASS  published=288 recomputed=288 kg
+C-139  Mass budget          PASS  published=4638 recomputed=4638.19 kg
+C-140  Mass budget          PASS  published=45.5 recomputed=45.5007 kN
+C-141  Mass budget          PASS  published=4638 recomputed=4638 kg
+C-142  Mass budget          PASS  published=4638 recomputed=4638 kg
+C-143  Mass budget          PASS  published=220.87 recomputed=220.866 kg
+C-144  Mass budget          PASS  published=2319 recomputed=2319.1 kg
+C-145  Mass budget          AXIOM published=1.25 recomputed=- -
+C-146  Mass budget          PASS  published=16.71 recomputed=16.7075 kg
+C-147  Mass budget          PASS  published=true recomputed=true 
+C-148  Mass budget          PASS  published=true recomputed=true 
+C-149  Mass budget          PASS  published=true recomputed=true 
+C-150  Armour               AXIOM published=7850 recomputed=- kg/m3
+C-151  Armour               AXIOM published=6 recomputed=- mm Armox 600T
+C-152  Armour               AXIOM published=8 recomputed=- mm Armox 600T
+C-153  Armour               AXIOM published=10 recomputed=- kg/m2
+C-154  Armour               PASS  published=57.1 recomputed=57.1 kg/m2
+C-155  Armour               PASS  published=72.8 recomputed=72.8 kg/m2
+C-156  Armour               PASS  published=221 recomputed=221.257 m/s
+C-157  Armour               PASS  published=287 recomputed=287.138 m/s
+C-158  Capsule plates       AXIOM published=1500 recomputed=- MPa
+C-159  Capsule plates       AXIOM published=50 recomputed=- kPa
+C-160  Capsule plates       AXIOM published=100 recomputed=- kPa
+C-161  Capsule plates       AXIOM published=2 recomputed=- -
+C-162  Capsule plates       PASS  published=173 recomputed=173.25 MPa
+C-163  Capsule plates       PASS  published=0.23 recomputed=0.231 -
+C-164  Capsule plates       PASS  published=1.9 recomputed=1.93728 mm
+C-165  Capsule plates       PASS  published=0.32 recomputed=0.32288 -
+C-166  Capsule plates       PASS  published=true recomputed=true 
+C-167  Capsule plates       PASS  published=293 recomputed=292.609 MPa
+C-168  Capsule plates       PASS  published=0.39 recomputed=0.390146 -
+C-169  Capsule plates       PASS  published=5.5 recomputed=5.51654 mm
+C-170  Capsule plates       PASS  published=0.92 recomputed=0.919423 -
+C-171  Capsule plates       PASS  published=true recomputed=true 
+C-172  Capsule plates       PASS  published=692 recomputed=691.556 MPa
+C-173  Capsule plates       PASS  published=0.92 recomputed=0.922074 -
+C-174  Capsule plates       PASS  published=30.7 recomputed=30.6878 mm
+C-175  Capsule plates       PASS  published=5.11 recomputed=5.11464 -
+C-176  Capsule plates       PASS  published=169 recomputed=169.167 MPa
+C-177  Capsule plates       PASS  published=0.23 recomputed=0.225556 -
+C-178  Capsule plates       PASS  published=1.8 recomputed=1.83945 mm
+C-179  Capsule plates       PASS  published=0.31 recomputed=0.306575 -
+C-180  Capsule plates       PASS  published=true recomputed=true 
+C-181  Capsule plates       PASS  published=394 recomputed=397.305 MPa
+C-182  Capsule plates       PASS  published=0.52 recomputed=0.52974 -
+C-183  Capsule plates       PASS  published=12 recomputed=12.15 mm
+C-184  Capsule plates       PASS  published=2 recomputed=2.025 -
+C-185  Capsule plates       PASS  published=50 recomputed=50.4671 MPa
+C-186  Capsule plates       PASS  published=0.07 recomputed=0.0672894 -
+C-187  Capsule plates       PASS  published=0.2 recomputed=0.163908 mm
+C-188  Capsule plates       PASS  published=0.03 recomputed=0.027318 -
+C-189  Capsule plates       PASS  published=true recomputed=true 
+C-190  Capsule plates       PASS  published=4 recomputed=4.44034 MPa
+C-191  Capsule plates       PASS  published=0.01 recomputed=0.00592045 -
+C-192  Capsule plates       PASS  published=0 recomputed=0.00127664 mm
+C-193  Capsule plates       PASS  published=0 recomputed=0.000212773 -
+C-194  Capsule plates       PASS  published=true recomputed=true 
+C-195  Capsule plates       PASS  published=76 recomputed=76.0184 MPa
+C-196  Capsule plates       PASS  published=0.1 recomputed=0.101358 -
+C-197  Capsule plates       PASS  published=0.2 recomputed=0.247589 mm
+C-198  Capsule plates       PASS  published=0.03 recomputed=0.0309486 -
+C-199  Capsule plates       PASS  published=true recomputed=true 
+C-200  Capsule plates       PASS  published=630 recomputed=630.443 MPa
+C-201  Capsule plates       PASS  published=0.84 recomputed=0.840591 -
+C-202  Capsule plates       PASS  published=17 recomputed=17.0225 mm
+C-203  Capsule plates       PASS  published=2.13 recomputed=2.12781 -
+C-204  Capsule plates       PASS  published=252 recomputed=252.532 MPa
+C-205  Capsule plates       PASS  published=0.34 recomputed=0.33671 -
+C-206  Capsule plates       PASS  published=4.4 recomputed=4.37173 mm
+C-207  Capsule plates       PASS  published=0.73 recomputed=0.728621 -
+C-208  Capsule plates       PASS  published=true recomputed=true 
+C-209  Capsule plates       AXIOM published=0.5 recomputed=- w/t (validity 1.0)
+C-210  Door and latches     AXIOM published=0.895 recomputed=0.895 m
+C-211  Door and latches     AXIOM published=0.65 recomputed=0.65 m
+C-212  Door and latches     AXIOM published=3 recomputed=- -
+C-213  Door and latches     AXIOM published=400 recomputed=- MPa
+C-214  Door and latches     PASS  published=29 recomputed=29.0875 kN
+C-215  Door and latches     PASS  published=21.8 recomputed=21.8156 kN
+C-216  Door and latches     PASS  published=8.3 recomputed=8.33314 mm
+C-217  Door and latches     PASS  published=5.9 recomputed=5.89242 mm
+C-218  Door and latches     PASS  published=true recomputed=true 
+C-219  Door and latches     PASS  published=33 recomputed=33.2179 kg
+C-220  Door and latches     PASS  published=2.91 recomputed=2.90875 kN
+C-221  Shear mounts         AXIOM published=20 recomputed=- g vert (10 g lat/long)
+C-222  Shear mounts         AXIOM published=293 recomputed=293 kN (353 mm2)
+C-223  Shear mounts         AXIOM published=0.2 recomputed=- -
+C-224  Shear mounts         PASS  published=61.53 recomputed=61.5313 kN
+C-225  Shear mounts         PASS  published=30.77 recomputed=30.7656 kN
+C-226  Shear mounts         PASS  published=220.3 recomputed=220.272 kN
+C-227  Shear mounts         PASS  published=0.0636 recomputed=0.0636098 -
+C-228  Shear mounts         PASS  published=890 recomputed=886.032 N m
+C-229  Shear mounts         PASS  published=41.02 recomputed=41.02 kN
+C-230  Shear mounts         PASS  published=1.333 recomputed=1.33331 -
+C-231  Shear mounts         PASS  published=true recomputed=true 
+C-232  Lifting              AXIOM published=1.5 recomputed=- - (2 legs effective)
+C-233  Lifting              PASS  published=60 recomputed=60 deg
+C-234  Lifting              PASS  published=8.53 recomputed=8.5336 kN
+C-235  Lifting              PASS  published=true recomputed=true 
+C-236  Lifting              PASS  published=19.7 recomputed=19.7024 kN
+C-237  Standoff cage        AXIOM published=85 recomputed=- mm (93 mm VL)
+C-238  Standoff cage        AXIOM published=60 recomputed=- mm
+C-239  Standoff cage        PASS  published=55 recomputed=55 mm
+C-240  Standoff cage        PASS  published=0.65 recomputed=0.647059 -
+C-241  Standoff cage        PASS  published=true recomputed=true 
+C-242  Standoff cage        PASS  published=101972 recomputed=101972 mm4
+C-243  Standoff cage        PASS  published=442 recomputed=442.498 N/m
+C-244  Standoff cage        PASS  published=13.6 recomputed=13.6084 MPa
+C-245  Standoff cage        PASS  published=1.3 recomputed=1.27011 mm
+C-246  Standoff cage        PASS  published=0.12 recomputed=0.123712 -
+C-247  Standoff cage        PASS  published=30.7 recomputed=30.6553 MPa
+C-248  Standoff cage        PASS  published=6.4 recomputed=6.44528 mm
+C-249  Standoff cage        PASS  published=0.28 recomputed=0.278685 -
+C-250  Standoff cage        PASS  published=770 recomputed=770.085 N
+C-251  Standoff cage        PASS  published=67.9 recomputed=67.8584 kN
+C-252  Standoff cage        PASS  published=0.011 recomputed=0.0113484 -
+C-253  Mobility             AXIOM published=0.05 recomputed=- -
+C-254  Mobility             AXIOM published=0.1 recomputed=- -
+C-255  Mobility             AXIOM published=0.18 recomputed=- -
+C-256  Mobility             AXIOM published=0.8 recomputed=- -
+C-257  Mobility             AXIOM published=0.1 recomputed=0.1 m
+C-258  Mobility             AXIOM published=0.8 recomputed=- -
+C-259  Mobility             AXIOM published=1.26 recomputed=- -
+C-260  Mobility             PASS  published=13.8 recomputed=13.7631 kPa
+C-261  Mobility             AXIOM published=15 recomputed=- kPa (margin >= 3 %)
+C-262  Mobility             PASS  published=8.25 recomputed=8.24625 %
+C-263  Mobility             PASS  published=true recomputed=true 
+C-264  Mobility             PASS  published=1.768 recomputed=1.76829 -
+C-265  Mobility             PASS  published=47.9 recomputed=47.9499 kPa
+C-266  Mobility             PASS  published=true recomputed=true 
+C-267  Mobility             PASS  published=true recomputed=true 
+C-268  Mobility             PASS  published=11.85 recomputed=11.8491 kW
+C-269  Mobility             PASS  published=23.7 recomputed=23.6983 kW
+C-270  Mobility             PASS  published=42.66 recomputed=42.6569 kW
+C-271  Mobility             PASS  published=8190 recomputed=8190.12 N
+C-272  Mobility             PASS  published=0.869565 recomputed=0.869565 -
+C-273  Mobility             PASS  published=22761 recomputed=22761.5 N
+C-274  Mobility             PASS  published=22761 recomputed=22761.5 N
+C-275  Mobility             PASS  published=39.52 recomputed=39.5165 kW
+C-276  Mobility             PASS  published=36.36 recomputed=36.3552 kW
+C-277  Mobility             PASS  published=true recomputed=true 
+C-278  Mobility             PASS  published=18200 recomputed=18200.3 N
+C-279  Mobility             PASS  published=true recomputed=true 
+C-280  Mobility             PASS  published=12522 recomputed=12521.7 N
+C-281  Mobility             PASS  published=6261 recomputed=6260.87 N
+C-282  Mobility             PASS  published=16854 recomputed=16853.4 N
+C-283  Mobility             PASS  published=7.6 recomputed=7.64441 km/h
+C-284  Mobility             PASS  published=25.526 recomputed=25.5261 kW
+C-285  Mobility             PASS  published=9 recomputed=8.97607 km/h
+C-286  Mobility             PASS  published=true recomputed=true 
+C-287  Mass distribution    AXIOM published=1.961 recomputed=- m genset (fuel 1.461, winch 2.05, cooling 1.9, gate -1.68, net cover 1.98, electronics -1.6, rear bay -1.616)
+C-288  Mass distribution    AXIOM published=58 recomputed=58 cells in the rear bay (25 + 25 under floor)
+C-289  Mass distribution    AXIOM published=0.436 recomputed=- m
+C-290  Mass distribution    AXIOM published=true recomputed=- 
+C-291  Mass distribution    PASS  published=-1.886 recomputed=-1.886 m
+C-292  Mass distribution    PASS  published=true recomputed=true 
+C-293  Mass distribution    PASS  published=4638 recomputed=4638 kg
+C-294  Mass distribution    PASS  published=0.044 recomputed=0.0439598 m
+C-295  Mass distribution    PASS  published=203.89 recomputed=203.886 kg.m
+C-296  Mass distribution    PASS  published=1.45 recomputed=1.45 m
+C-297  Mass distribution    PASS  published=0.725 recomputed=0.725 m
+C-298  Mass distribution    PASS  published=5.25625 recomputed=5.25625 m2
+C-299  Mass distribution    PASS  published=22749.4 recomputed=22749.4 N
+C-300  Mass distribution    PASS  published=4825.8 recomputed=4825.76 N
+C-301  Mass distribution    PASS  published=4687.8 recomputed=4687.82 N
+C-302  Mass distribution    PASS  published=4549.9 recomputed=4549.88 N
+C-303  Mass distribution    PASS  published=4411.9 recomputed=4411.94 N
+C-304  Mass distribution    PASS  published=4274 recomputed=4274 N
+C-305  Mass distribution    PASS  published=4825.8 recomputed=4825.76 N
+C-306  Mass distribution    PASS  published=4274 recomputed=4274 N
+C-307  Mass distribution    PASS  published=4549.9 recomputed=4549.88 N
+C-308  Mass distribution    PASS  published=4825.8 recomputed=4825.76 N
+C-309  Mass distribution    PASS  published=491.9 recomputed=491.922 kg
+C-310  Mass distribution    PASS  published=1 recomputed=1 -
+C-311  Mass distribution    PASS  published=4274 recomputed=4274 N
+C-312  Mass distribution    PASS  published=435.7 recomputed=435.678 kg
+C-313  Mass distribution    PASS  published=1.0606 recomputed=1.06063 -
+C-314  Mass distribution    PASS  published=true recomputed=true 
+C-315  Mass distribution    PASS  published=true recomputed=true 
+C-316  Mass distribution    PASS  published=48.26 recomputed=48.26 N/mm
+C-317  Mass distribution    PASS  published=99.99 recomputed=99.995 mm
+C-318  Mass distribution    PASS  published=88.56 recomputed=88.5619 mm
+C-319  Mass distribution    PASS  published=0.226 recomputed=0.225883 deg
+C-320  Mass distribution    PASS  published=0.58 recomputed=0.58 m
+C-321  Mass distribution    PASS  published=14.6 recomputed=14.597 kPa
+C-322  Mass distribution    PASS  published=12.93 recomputed=12.928 kPa
+C-323  Mass distribution    PASS  published=true recomputed=true 
+C-324  Suspension           PASS  published=10 recomputed=10 mm
+C-325  Suspension           PASS  published=2 recomputed=2 mm
+C-326  Suspension           PASS  published=2.006 recomputed=2.006 m
+C-327  Suspension           AXIOM published=0.15 recomputed=- m bump (travel 0.25 m; >= 35 mm to the band, >= 15 mm between moving parts, |arm angle| <= 35 deg)
+C-328  Suspension           AXIOM published=1700 recomputed=- MPa (x 0.65, x 0.95)
+C-329  Suspension           AXIOM published=78500 recomputed=- MPa (E 206000, 7850 kg/m3, w 4..12, margin 0.1, S_a x 1.5, nu 1, n_t = n + 2, + 2 mm)
+C-330  Suspension           AXIOM published=0.15 recomputed=- m (<= 0.5 m, dead 0.08 m, seats 0.07 m, body OD 50 mm, 2.5 kg)
+C-331  Suspension           AXIOM published=10 recomputed=- mm edge (beam 80, arm plane 170, coil-over plane 105..240, wheel 270..469 mm)
+C-332  Suspension           AXIOM published=0.8 recomputed=- to 1.5
+C-333  Suspension           PASS  published=true recomputed=true 
+C-334  Suspension           PASS  published=48.26 recomputed=48.26 N/mm
+C-335  Suspension           PASS  published=48.26 recomputed=48.26 N/mm
+C-336  Suspension           PASS  published=463.8 recomputed=463.819 kg
+C-337  Suspension           PASS  published=1.623 recomputed=1.62345 Hz
+C-338  Suspension           PASS  published=0.0943 recomputed=0.0942824 m
+C-339  Suspension           PASS  published=0.25 recomputed=0.249996 m
+C-340  Suspension           PASS  published=true recomputed=true 
+C-341  Suspension           PASS  published=0.1257 recomputed=0.125721 m
+C-342  Suspension           PASS  published=0.3757 recomputed=0.375717 m
+C-343  Suspension           PASS  published=0.3757 recomputed=0.375717 m
+C-344  Suspension           PASS  published=0.3907 recomputed=0.390717 m
+C-345  Suspension           PASS  published=0.2 recomputed=0.2 m
+C-346  Suspension           PASS  published=true recomputed=true 
+C-347  Suspension           PASS  published=64.3 recomputed=64.2831 mm
+C-348  Suspension           PASS  published=38 recomputed=38 mm
+C-349  Suspension           PASS  published=0.235 recomputed=0.235 m
+C-350  Suspension           PASS  published=0.235 recomputed=0.235 m
+C-351  Suspension           PASS  published=0.315 recomputed=0.315 m
+C-352  Suspension           PASS  published=0.315 recomputed=0.315 m
+C-353  Suspension           PASS  published=0.315 recomputed=0.315 m
+C-354  Suspension           PASS  published=120 recomputed=120 mm
+C-355  Suspension           PASS  published=-0.0343 recomputed=-0.0343339 m
+C-356  Suspension           PASS  published=0.1895 recomputed=0.189516 m
+C-357  Suspension           PASS  published=0.2627 recomputed=0.262682 m
+C-358  Suspension           PASS  published=0.2544 recomputed=0.254419 m
+C-359  Suspension           PASS  published=0.1414 recomputed=0.141437 m
+C-360  Suspension           PASS  published=0.5651 recomputed=0.565114 -
+C-361  Suspension           PASS  published=33.27 recomputed=33.2734 deg
+C-362  Suspension           PASS  published=-10.14 recomputed=-10.1363 deg
+C-363  Suspension           PASS  published=151.118 recomputed=151.117 N/mm
+C-364  Suspension           PASS  published=151.048 recomputed=151.048 N/mm
+C-365  Suspension           PASS  published=true recomputed=true 
+C-366  Suspension           PASS  published=21373.6 recomputed=21373.6 N
+C-367  Suspension           PASS  published=1.2453 recomputed=1.24528 -
+C-368  Suspension           PASS  published=1042 recomputed=1042.05 MPa
+C-369  Suspension           PASS  published=1049.75 recomputed=1049.75 MPa
+C-370  Suspension           PASS  published=162.6 recomputed=162.63 mm
+C-371  Suspension           PASS  published=334.1 recomputed=334.119 mm
+C-372  Suspension           PASS  published=0.404119 recomputed=0.404119 m
+C-373  Suspension           PASS  published=1102.9 recomputed=1102.93 MPa
+C-374  Suspension           PASS  published=84.2 recomputed=84.225 Hz
+C-375  Suspension           PASS  published=0.8868 recomputed=0.891759 -
+C-376  Suspension           PASS  published=1.1035 recomputed=1.0967 -
+C-377  Suspension           PASS  published=true recomputed=true 
+C-378  Suspension           PASS  published=26347.6 recomputed=26347.6 N
+C-379  Suspension           PASS  published=3725.3 recomputed=3725.25 N
+C-380  Suspension           PASS  published=14 recomputed=14 mm
+C-381  Suspension           PASS  published=14477.4 recomputed=14477.4 N
+C-382  Suspension           PASS  published=199.5 recomputed=199.5 mm
+C-383  Suspension           PASS  published=159.898 recomputed=159.898 MPa
+C-384  Suspension           PASS  published=101.6 recomputed=101.6 mm
+C-385  Suspension           PASS  published=0.1194 recomputed=0.11936 -
+C-386  Suspension           PASS  published=0.4856 recomputed=0.485586 -
+C-387  Suspension           PASS  published=0.5 recomputed=0.50004 -
+C-388  Suspension           PASS  published=0.675 recomputed=0.674964 -
+C-389  Suspension           PASS  published=0.327 recomputed=0.326998 -
+C-390  Suspension           PASS  published=32060.4 recomputed=32060.4 N
+C-391  Suspension           PASS  published=0.786 recomputed=0.785977 -
+C-392  Suspension           PASS  published=7.002 recomputed=7.00244 kg
+C-393  Suspension           PASS  published=26.7905 recomputed=26.7903 kg
+C-394  Suspension           PASS  published=7.0024 recomputed=7.00244 kg
+C-395  Suspension           PASS  published=267.905 recomputed=267.905 kg
+C-396  Suspension           PASS  published=267.905 recomputed=267.905 kg
+C-397  Suspension           PASS  published=1.7817 recomputed=1.78166 m
+C-398  Suspension           PASS  published=-1.1527 recomputed=-1.15267 m
+C-399  Suspension           PASS  published=2838.6 recomputed=2838.64 N s/m
+C-400  Suspension           PASS  published=8888.7 recomputed=8888.69 N s/m
+C-401  Suspension           PASS  published=true recomputed=true 
+C-402  Suspension           PASS  published=true recomputed=true 
+C-403  Litter isolation     AXIOM published=10 recomputed=- Hz
+C-404  Litter isolation     AXIOM published=115 recomputed=- kg
+C-405  Litter isolation     AXIOM published=0.15 recomputed=- -
+C-406  Litter isolation     PASS  published=113.5 recomputed=113.5 N/mm
+C-407  Litter isolation     PASS  published=2.48 recomputed=2.4849 mm
+C-408  Litter isolation     PASS  published=1.027 recomputed=1.02699 -
+C-409  Litter isolation     PASS  published=0.381 recomputed=0.381181 -
+C-410  Litter isolation     PASS  published=3.48 recomputed=3.4801 -
+C-411  Litter isolation     PASS  published=14.1 recomputed=14.1421 Hz
+C-412  Litter isolation     PASS  published=3.6 recomputed=3.6 km/h
+C-413  Litter isolation     PASS  published=true recomputed=true 
+C-414  Litter isolation     PASS  published=10.1 recomputed=10.0608 g
+C-415  Litter isolation     AXIOM published=6.5 recomputed=- kN (x4)
+C-416  Litter isolation     PASS  published=0.717 recomputed=0.716885 -
+C-417  Litter isolation     PASS  published=0.717 recomputed=0.716885 -
+C-418  Litter isolation     PASS  published=true recomputed=true 
+C-419  Energy and battery   AXIOM published=150 recomputed=- Wh/kg
+C-420  Energy and battery   AXIOM published=0.9 recomputed=- -
+C-421  Energy and battery   AXIOM published=0.25 recomputed=- -
+C-422  Energy and battery   AXIOM published=600 recomputed=- W (150 / 25 / 50 W)
+C-423  Energy and battery   PASS  published=825 recomputed=825 W
+C-424  Energy and battery   PASS  published=825 recomputed=825 W
+C-425  Energy and battery   PASS  published=600 recomputed=600 W
+C-426  Energy and battery   PASS  published=150 recomputed=150 W
+C-427  Energy and battery   PASS  published=25 recomputed=25 W
+C-428  Energy and battery   PASS  published=1425 recomputed=1425 W
+C-429  Energy and battery   PASS  published=1425 recomputed=1425 W
+C-430  Energy and battery   PASS  published=true recomputed=true 
+C-431  Energy and battery   PASS  published=23.41 recomputed=23.4103 kWh
+C-432  Energy and battery   PASS  published=23.41 recomputed=23.4103 kWh
+C-433  Energy and battery   PASS  published=33.8 recomputed=33.7977 kWh
+C-434  Energy and battery   PASS  published=32.51 recomputed=32.5144 kWh
+C-435  Energy and battery   PASS  published=41.31 recomputed=41.3083 kWh
+C-436  Energy and battery   PASS  published=41.31 recomputed=41.3083 kWh
+C-437  Energy and battery   PASS  published=125 recomputed=125 Ah
+C-438  Energy and battery   PASS  published=true recomputed=true 
+C-439  Energy and battery   AXIOM published=3.2 recomputed=- V (3.6 / 2.8)
+C-440  Energy and battery   PASS  published=345.6 recomputed=345.6 V
+C-441  Energy and battery   PASS  published=388.8 recomputed=388.8 V
+C-442  Energy and battery   PASS  published=302.4 recomputed=302.4 V
+C-443  Energy and battery   PASS  published=43.2 recomputed=43.2 kWh
+C-444  Energy and battery   PASS  published=43.2 recomputed=43.2 kWh
+C-445  Energy and battery   PASS  published=125 recomputed=125 Ah
+C-446  Energy and battery   PASS  published=4.58 recomputed=4.57948 %
+C-447  Energy and battery   PASS  published=38.88 recomputed=38.88 kWh
+C-448  Range                PASS  published=45.8 recomputed=45.756 km
+C-449  Range                PASS  published=23.7 recomputed=23.7121 km
+C-450  Range                PASS  published=13.4 recomputed=13.3904 km
+C-451  Range                PASS  published=34.3 recomputed=34.317 km
+C-452  Range                PASS  published=41.6 recomputed=41.5963 km
+C-453  Range                PASS  published=true recomputed=true 
+C-454  Range                PASS  published=true recomputed=true 
+C-455  Range                PASS  published=88.6 recomputed=88.6323 km
+C-456  Range                PASS  published=93.2 recomputed=93.1674 km
+C-457  Range                PASS  published=134.4 recomputed=134.388 km
+C-458  Range                PASS  published=2.67 recomputed=2.66667 h
+C-459  Genset and fuel      AXIOM published=28.5 recomputed=28.5 kW
+C-460  Genset and fuel      AXIOM published=0.3 recomputed=- L/kWh
+C-461  Genset and fuel      AXIOM published=0.95 recomputed=0.95 -
+C-462  Genset and fuel      AXIOM published=0.92 recomputed=0.92 -
+C-463  Genset and fuel      PASS  published=27075 recomputed=27075 W
+C-464  Genset and fuel      PASS  published=897 recomputed=896.739 W
+C-465  Genset and fuel      PASS  published=1549 recomputed=1548.91 W
+C-466  Genset and fuel      PASS  published=13676 recomputed=13677 W
+C-467  Genset and fuel      PASS  published=1826 recomputed=1827.81 W
+C-468  Genset and fuel      PASS  published=-17134 recomputed=-17130.8 W
+C-469  Genset and fuel      PASS  published=2478 recomputed=2479.99 W
+C-470  Genset and fuel      PASS  published=true recomputed=true 
+C-471  Genset and fuel      PASS  published=75.4 recomputed=75.4386 %
+C-472  Genset and fuel      PASS  published=true recomputed=true 
+C-473  Genset and fuel      PASS  published=true recomputed=true 
+C-474  Genset and fuel      PASS  published=2.27 recomputed=2.2696 h
+C-475  Genset and fuel      PASS  published=34 recomputed=34.0439 km
+C-476  Genset and fuel      PASS  published=2.92 recomputed=2.92398 h
+C-477  Genset and fuel      PASS  published=83.3 recomputed=83.3333 kWh
+C-478  Electrical           AXIOM published=0.92 recomputed=- -
+C-479  Electrical           AXIOM published=0.95 recomputed=0.95 -
+C-480  Electrical           PASS  published=143.8 recomputed=143.777 A
+C-481  Electrical           PASS  published=62.9 recomputed=62.9026 A
+C-482  Electrical           PASS  published=143.8 recomputed=143.78 A
+C-483  Electrical           PASS  published=0.8 recomputed=0.8 -
+C-484  Electrical           PASS  published=1.15 recomputed=1.15022 1/h
+C-485  Electrical           PASS  published=0.5 recomputed=0.503221 1/h
+C-486  Electrical           PASS  published=77.3 recomputed=77.2669 A
+C-487  Electrical           AXIOM published=1.25 recomputed=- x I
+C-488  Electrical           PASS  published=200 recomputed=200 A
+C-489  Electrical           PASS  published=true recomputed=true 
+C-490  Electrical           PASS  published=1.391 recomputed=1.39082 -
+C-491  Electrical           PASS  published=95 recomputed=95 A
+C-492  Electrical           PASS  published=100 recomputed=100 A
+C-493  Electrical           PASS  published=125 recomputed=125 A
+C-494  Electrical           PASS  published=160 recomputed=160 A
+C-495  Electrical           PASS  published=250 recomputed=250 A
+C-496  Electrical           AXIOM published=0.82 recomputed=- derate at 50 C
+C-497  Electrical           PASS  published=70 recomputed=70 mm2
+C-498  Electrical           PASS  published=35 recomputed=35 mm2
+C-499  Electrical           PASS  published=25 recomputed=25 mm2
+C-500  Electrical           PASS  published=16 recomputed=16 mm2
+C-501  Electrical           PASS  published=35 recomputed=35 mm2
+C-502  Electrical           PASS  published=25 recomputed=25 mm2
+C-503  Electrical           PASS  published=2.5 recomputed=2.5 mm2
+C-504  Electrical           PASS  published=2.5 recomputed=2.5 mm2
+C-505  Electrical           PASS  published=50 recomputed=50 mm2
+C-506  Electrical           PASS  published=25 recomputed=25 mm2
+C-507  Electrical           PASS  published=95 recomputed=95 mm2
+C-508  Electrical           PASS  published=70 recomputed=70 mm2
+C-509  Electrical           PASS  published=16 recomputed=16 mm2
+C-510  Electrical           PASS  published=true recomputed=true 
+C-511  Electrical           PASS  published=true recomputed=true 
+C-512  Electrical           PASS  published=true recomputed=true 
+C-513  Electrical           PASS  published=true recomputed=true 
+C-514  Electrical           PASS  published=true recomputed=true 
+C-515  Electrical           PASS  published=true recomputed=true 
+C-516  Electrical           PASS  published=true recomputed=true 
+C-517  Electrical           PASS  published=true recomputed=true 
+C-518  Electrical           PASS  published=true recomputed=true 
+C-519  Electrical           PASS  published=0.91 recomputed=0.911458 %
+C-520  Electrical           AXIOM published=1000 recomputed=- uF
+C-521  Electrical           PASS  published=167 recomputed=166.904 ohm
+C-522  Electrical           PASS  published=75.6 recomputed=75.5827 J
+C-523  Electrical           PASS  published=2676 recomputed=2675.63 ohm
+C-524  Electrical           PASS  published=5 recomputed=5.0007 s
+C-525  Electrical           PASS  published=38880 recomputed=38880 ohm
+C-526  Electrical           PASS  published=194400 recomputed=194400 ohm
+C-527  Electrical           PASS  published=34.38 recomputed=34.375 A
+C-528  Electrical           PASS  published=59.38 recomputed=59.375 A
+C-529  Life support         AXIOM published=2 recomputed=- L (200 / 20 bar)
+C-530  Life support         AXIOM published=0.9391 recomputed=- -
+C-531  Life support         AXIOM published=0.9866 recomputed=- -
+C-532  Life support         AXIOM published=1.01325 recomputed=- bar
+C-533  Life support         PASS  published=380.4 recomputed=380.357 L
+C-534  Life support         PASS  published=63.4 recomputed=63.3928 min
+C-535  Life support         PASS  published=25.4 recomputed=25.3571 min
+C-536  Life support         PASS  published=31.7 recomputed=31.6964 min
+C-537  Life support         AXIOM published=0.25 recomputed=- L/min
+C-538  Life support         AXIOM published=0.1 recomputed=- m3
+C-539  Life support         PASS  published=2.05 recomputed=2.05 m3
+C-540  Life support         PASS  published=1020 recomputed=1020 ppm
+C-541  Life support         PASS  published=18.8 recomputed=18.778 min
+C-542  Life support         PASS  published=true recomputed=true 
+C-543  Life support         PASS  published=true recomputed=true 
+C-544  Life support         PASS  published=24.4 recomputed=24.3902 1/h
+C-545  Life support         PASS  published=188 recomputed=187.5 W
+C-546  Life support         PASS  published=true recomputed=true 
+C-547  Life support         PASS  published=2.88 recomputed=2.88 h
+C-548  Life support         PASS  published=2.27 recomputed=2.27368 h
+C-549  Life support         PASS  published=1.05 recomputed=1.04727 h
+C-550  Life support         PASS  published=1.36 recomputed=1.36421 h
+C-551  Life support         PASS  published=true recomputed=true 
+C-552  Life support         PASS  published=0.8 recomputed=0.803721 h
+C-553  Life support         AXIOM published=45 recomputed=- 
+C-554  Life support         AXIOM published=100 recomputed=- 
+C-555  Life support         AXIOM published=200 recomputed=- 
+C-556  Life support         AXIOM published=800 recomputed=- 
+C-557  Life support         AXIOM published=0.5 recomputed=- 
+C-558  Life support         AXIOM published=0.4 recomputed=- 
+C-559  Life support         AXIOM published=8 recomputed=- 
+C-560  Life support         AXIOM published=20 recomputed=- 
+C-561  Life support         AXIOM published=0.9 recomputed=- 
+C-562  Life support         PASS  published=5 recomputed=5 W/m2K
+C-563  Life support         PASS  published=56.5 recomputed=56.5 W/K
+C-564  Life support         PASS  published=15.52 recomputed=15.5246 W/K
+C-565  Life support         PASS  published=202.5 recomputed=202.5 W
+C-566  Life support         PASS  published=53.4 recomputed=53.3652 C
+C-567  Life support         PASS  published=39.5 recomputed=39.4811 C
+C-568  Life support         PASS  published=true recomputed=true 
+C-569  Comms                AXIOM published=0.35 recomputed=- dB/km (4x0.5, 2x0.3 dB)
+C-570  Comms                AXIOM published=0 recomputed=- dBm (-24 dBm)
+C-571  Comms                PASS  published=9.6 recomputed=9.6 dB
+C-572  Comms                PASS  published=14.4 recomputed=14.4 dB
+C-573  Comms                PASS  published=125 recomputed=125 m
+C-574  Comms                PASS  published=true recomputed=true 
+C-575  Threat warning       AXIOM published=30 recomputed=30 m/s
+C-576  Threat warning       AXIOM published=1.5 recomputed=- s
+C-577  Threat warning       AXIOM published=2 recomputed=- s (to 4 s)
+C-578  Threat warning       PASS  published=10 recomputed=10 s
+C-579  Threat warning       PASS  published=8.5 recomputed=8.5 s
+C-580  Threat warning       PASS  published=1 recomputed=1 
+C-581  Threat warning       PASS  published=5 recomputed=5 s
+C-582  Threat warning       PASS  published=3.5 recomputed=3.5 s
+C-583  Threat warning       PASS  published=0 recomputed=0 
+C-584  Threat warning       PASS  published=3.3 recomputed=3.33333 s
+C-585  Threat warning       PASS  published=1.8 recomputed=1.83333 s
+C-586  Threat warning       PASS  published=-1 recomputed=-1 
+C-587  Overwatch mast       AXIOM published=4 recomputed=- m
+C-588  Overwatch mast       AXIOM published=15 recomputed=- m/s
+C-589  Overwatch mast       AXIOM published=1.5 recomputed=- kg etc.
+C-590  Overwatch mast       AXIOM published=2 recomputed=- px (6 px)
+C-591  Overwatch mast       AXIOM published=0.5 recomputed=- m
+C-592  Overwatch mast       AXIOM published=100 recomputed=- mm (tip 60 mm)
+C-593  Overwatch mast       AXIOM published=25 recomputed=- mrad
+C-594  Overwatch mast       PASS  published=1.762 recomputed=1.762 m
+C-595  Overwatch mast       PASS  published=2.262 recomputed=2.262 m
+C-596  Overwatch mast       PASS  published=6.262 recomputed=6.262 m
+C-597  Overwatch mast       PASS  published=310.1 recomputed=310.078 Pa
+C-598  Overwatch mast       PASS  published=119.07 recomputed=119.07 N
+C-599  Overwatch mast       PASS  published=18.6 recomputed=18.6047 N
+C-600  Overwatch mast       PASS  published=282.8 recomputed=282.791 N m
+C-601  Overwatch mast       PASS  published=352.6 recomputed=352.559 N m
+C-602  Overwatch mast       PASS  published=16.38 recomputed=16.3791 MPa
+C-603  Overwatch mast       PASS  published=13.14 recomputed=13.1379 MPa
+C-604  Overwatch mast       PASS  published=0.068 recomputed=0.0682463 -
+C-605  Overwatch mast       PASS  published=1.105 recomputed=1.105 m
+C-606  Overwatch mast       PASS  published=13.7 recomputed=13.7416 -
+C-607  Overwatch mast       PASS  published=2.12 recomputed=2.12325 mrad
+C-608  Overwatch mast       PASS  published=62.2 recomputed=62.2385 mm
+C-609  Overwatch mast       PASS  published=23.4 recomputed=23.3881 mrad
+C-610  Overwatch mast       PASS  published=1.94 recomputed=1.94058 Hz
+C-611  Overwatch mast       PASS  published=28 recomputed=27.9855 mm
+C-612  Overwatch mast       PASS  published=11.7 recomputed=11.685 mrad
+C-613  Overwatch mast       PASS  published=2.73 recomputed=2.73396 Hz
+C-614  Overwatch mast       PASS  published=true recomputed=true 
+C-615  Overwatch mast       PASS  published=33.65 recomputed=33.6539 mrad
+C-616  Overwatch mast       PASS  published=4 recomputed=4 mm
+C-617  Overwatch mast       PASS  published=true recomputed=true 
+C-618  Overwatch mast       AXIOM published=0.1 recomputed=- mrad (base motion <= 2 Hz)
+C-619  Overwatch mast       PASS  published=250 recomputed=250 -
+C-620  Overwatch mast       PASS  published=48 recomputed=47.9588 dB
+C-621  Overwatch mast       PASS  published=true recomputed=true 
+C-622  Overwatch mast       PASS  published=234 recomputed=233.881 -
+C-623  Overwatch mast       PASS  published=47.4 recomputed=47.3799 dB
+C-624  Overwatch mast       PASS  published=false recomputed=false 
+C-625  Overwatch mast       PASS  published=7.8 recomputed=7.797 m
+C-626  Overwatch mast       PASS  published=0 recomputed=0 m
+C-627  Overwatch mast       PASS  published=13.3 recomputed=13.332 m
+C-628  Overwatch mast       PASS  published=0 recomputed=0 m
+C-629  Overwatch mast       PASS  published=16.3 recomputed=16.2795 m
+C-630  Overwatch mast       PASS  published=5.3 recomputed=5.2795 m
+C-631  Overwatch mast       PASS  published=30.3 recomputed=30.297 m
+C-632  Overwatch mast       PASS  published=4.3 recomputed=4.297 m
+C-633  Overwatch mast       PASS  published=31.5 recomputed=31.476 m
+C-634  Overwatch mast       PASS  published=23.5 recomputed=23.476 m
+C-635  Overwatch mast       PASS  published=60.7 recomputed=60.69 m
+C-636  Overwatch mast       PASS  published=40.7 recomputed=40.69 m
+C-637  Overwatch mast       PASS  published=true recomputed=true 
+C-638  Overwatch mast       PASS  published=3.856 recomputed=3.8556 km/sqrt(m)
+C-639  Overwatch mast       PASS  published=4.122 recomputed=4.12181 km/sqrt(m)
+C-640  Overwatch mast       PASS  published=33.1 recomputed=33.062 km
+C-641  Overwatch mast       PASS  published=36.9 recomputed=36.9115 km
+C-642  Overwatch mast       PASS  published=39.5 recomputed=39.46 km
+C-643  Overwatch mast       PASS  published=6750 recomputed=6750 m
+C-644  Overwatch mast       PASS  published=2250 recomputed=2250 m
+C-645  Overwatch mast       PASS  published=438 recomputed=437.5 m
+C-646  Overwatch mast       PASS  published=146 recomputed=145.833 m
+C-647  Overwatch mast       PASS  published=2.44 recomputed=2.44462 deg
+C-648  Overwatch mast       PASS  published=false recomputed=false 
+C-649  Overwatch mast       PASS  published=true recomputed=true 
+C-650  Overwatch mast       PASS  published=7 recomputed=7 s
+C-651  Overwatch mast       PASS  published=2 recomputed=2 s
+C-652  Overwatch mast       AXIOM published=10 recomputed=- s
+C-653  Overwatch mast       PASS  published=0.83 recomputed=0.833333 Wh
+C-654  Overwatch mast       PASS  published=365.8 recomputed=365.754 J
+C-655  Overwatch mast       PASS  published=true recomputed=true 
+C-656  Winch and tow        AXIOM published=0.6 recomputed=- x W
+C-657  Winch and tow        PASS  published=19.6 recomputed=19.62 kN
+C-658  Winch and tow        PASS  published=27.3 recomputed=27.3004 kN
+C-659  Winch and tow        PASS  published=false recomputed=false 
+C-660  Winch and tow        PASS  published=40 recomputed=40 kN
+C-661  Winch and tow        PASS  published=91 recomputed=91.0014 kN
+C-662  Winch and tow        PASS  published=188 recomputed=187.5 A
+C-663  Transport            AXIOM published=2.34 recomputed=- m (x 2.280 m)
+C-664  Transport            PASS  published=4.652 recomputed=4.652 m
+C-665  Transport            PASS  published=2.21 recomputed=2.21 m
+C-666  Transport            PASS  published=2.262 recomputed=2.262 m
+C-667  Transport            PASS  published=true recomputed=true 
+C-668  Transport            PASS  published=0.018 recomputed=0.018 m
+C-669  Transport            PASS  published=false recomputed=false 
+C-670  Transport            PASS  published=false recomputed=false 
+C-671  Capsule stiffeners   PASS  published=9166455 recomputed=9.16646e+06 mm^4
+C-672  Capsule stiffeners   PASS  published=97181 recomputed=97180.8 mm^3
+C-673  Capsule stiffeners   PASS  published=25 recomputed=25 kN/m
+C-674  Capsule stiffeners   PASS  published=13.02 recomputed=13.0208 kN.m
+C-675  Capsule stiffeners   PASS  published=268 recomputed=267.971 MPa
+C-676  Capsule stiffeners   PASS  published=0.391 recomputed=0.390947 -
+C-677  Capsule stiffeners   PASS  published=94.1 recomputed=94.1347 kg
+C-678  Capsule stiffeners   AXIOM published=0.8 recomputed=- (roof field 0.5)
+C-679  Capsule stiffeners   AXIOM published=30 recomputed=- 
+C-680  Capsule stiffeners   PASS  published=3 recomputed=3 -
+C-681  Capsule stiffeners   AXIOM published=7 recomputed=- -
+C-682  Capsule stiffeners   PASS  published=7 recomputed=7 -
+C-683  Capsule stiffeners   PASS  published=7 recomputed=7 -
+C-684  Capsule stiffeners   PASS  published=941875 recomputed=941875 mm^4
+C-685  Capsule stiffeners   PASS  published=15271 recomputed=15271.4 mm^3
+C-686  Capsule stiffeners   PASS  published=31.25 recomputed=31.25 kN/m
+C-687  Capsule stiffeners   PASS  published=2.109 recomputed=2.10938 kN.m
+C-688  Capsule stiffeners   PASS  published=276.3 recomputed=276.251 MPa
+C-689  Capsule stiffeners   PASS  published=117.2 recomputed=117.188 MPa
+C-690  Capsule stiffeners   PASS  published=0.778 recomputed=0.778173 -
+C-691  Capsule stiffeners   PASS  published=true recomputed=true 
+C-692  Capsule stiffeners   PASS  published=19.78 recomputed=19.782 kg
+C-693  Capsule stiffeners   PASS  published=436 recomputed=436 mm
+C-694  Capsule stiffeners   PASS  published=707552 recomputed=707552 mm^4
+C-695  Capsule stiffeners   PASS  published=12143 recomputed=12143.3 mm^3
+C-696  Capsule stiffeners   PASS  published=25 recomputed=25 kN/m
+C-697  Capsule stiffeners   PASS  published=1.688 recomputed=1.6875 kN.m
+C-698  Capsule stiffeners   PASS  published=277.9 recomputed=277.93 MPa
+C-699  Capsule stiffeners   PASS  published=93.8 recomputed=93.75 MPa
+C-700  Capsule stiffeners   PASS  published=0.783 recomputed=0.782902 -
+C-701  Capsule stiffeners   PASS  published=true recomputed=true 
+C-702  Capsule stiffeners   PASS  published=2.54 recomputed=2.5434 kg
+C-703  Capsule stiffeners   PASS  published=336 recomputed=336 mm
+C-704  Capsule stiffeners   PASS  published=116.5 recomputed=116.46 kg
+C-705  Capsule stiffeners   PASS  published=27.2 recomputed=27.24 kg
+C-706  Capsule stiffeners   PASS  published=2.2 recomputed=2.24 kg
+C-707  Capsule stiffeners   PASS  published=true recomputed=true 
+C-708  Capsule stiffeners   AXIOM published=0.4 recomputed=- sqrt(E/fy) (web 1.35)
+C-709  Capsule stiffeners   AXIOM published=0.8 recomputed=- m
+C-710  Capsule stiffeners   PASS  published=1340 recomputed=1340 mm2
+C-711  Capsule stiffeners   PASS  published=9166455 recomputed=9.16646e+06 mm^4
+C-712  Capsule stiffeners   PASS  published=true recomputed=true 
+C-713  Capsule stiffeners   PASS  published=24.322 recomputed=24.3218 -
+C-714  Capsule stiffeners   PASS  published=8.75 recomputed=8.75 -
+C-715  Capsule stiffeners   PASS  published=9.729 recomputed=9.72871 -
+C-716  Capsule stiffeners   PASS  published=0.899 recomputed=0.899399 -
+C-717  Capsule stiffeners   PASS  published=21.667 recomputed=21.6667 -
+C-718  Capsule stiffeners   PASS  published=32.834 recomputed=32.8344 -
+C-719  Capsule stiffeners   PASS  published=0.66 recomputed=0.659877 -
+C-720  Capsule stiffeners   PASS  published=true recomputed=true 
+C-721  Capsule stiffeners   PASS  published=true recomputed=true 
+C-722  Capsule stiffeners   PASS  published=13.37 recomputed=13.3731 mm
+C-723  Capsule stiffeners   PASS  published=0.5 recomputed=0.5 m
+C-724  Capsule stiffeners   PASS  published=8 recomputed=8 -
+C-725  Capsule stiffeners   PASS  published=0.196 recomputed=0.195936 kg
+C-726  Capsule stiffeners   PASS  published=true recomputed=true 
+C-727  Battery packaging    AXIOM published=160 recomputed=- Wh/L
+C-728  Battery packaging    PASS  published=124.5 recomputed=124.531 L
+C-729  Battery packaging    PASS  published=146.3 recomputed=146.25 L
+C-730  Battery packaging    PASS  published=347 recomputed=346.901 Wh/L
+C-731  Battery packaging    PASS  published=160 recomputed=159.538 Wh/L
+C-732  Battery packaging    PASS  published=65.6 recomputed=65.6 kg
+C-733  Hull local checks (F PASS  published=0.6456 recomputed=0.645652 -
+C-734  Hull local checks (F PASS  published=0.1822 recomputed=0.182113 -
+C-735  Hull local checks (F PASS  published=0.2129 recomputed=0.212837 -
+C-736  Hull local checks (F PASS  published=0.1519 recomputed=0.151955 -
+C-737  Hull local checks (F PASS  published=0.3063 recomputed=0.306292 -
+C-738  Hull local checks (F PASS  published=0.7009 recomputed=0.700872 -
+C-739  Hull local checks (F PASS  published=0.7269 recomputed=0.726863 -
+C-740  Hull local checks (F PASS  published=true recomputed=true 
+C-741  Hull local checks (F PASS  published=true recomputed=true 
+C-742  Hull local checks (F PASS  published=true recomputed=true 
+C-743  Hull local checks (F PASS  published=true recomputed=true 
+C-744  Hull local checks (F PASS  published=14.757 recomputed=14.7566 -
+C-745  Hull local checks (F PASS  published=true recomputed=true 
+C-746  Hull local checks (F PASS  published=true recomputed=true 
+C-747  Hull local checks (F PASS  published=8 recomputed=8 -
+C-748  Hull local checks (F PASS  published=true recomputed=true 
+C-749  Hull local checks (F PASS  published=898 recomputed=898.2 mm
+C-750  Hull local checks (F PASS  published=162.273 recomputed=162.273 kg
+C-751  Hull local checks (F PASS  published=0.5707 recomputed=0.570845 -
+C-752  Hull local checks (F PASS  published=0.0283 recomputed=0.0283099 -
+C-753  Hull local checks (F PASS  published=true recomputed=true 
+C-754  Hull local checks (F PASS  published=0.1162 recomputed=0.116087 -
+C-755  Hull local checks (F PASS  published=true recomputed=true 
+C-756  Hull local checks (F PASS  published=true recomputed=true 
+C-757  Hull local checks (F PASS  published=true recomputed=true 
+C-758  Hull local checks (F PASS  published=4031.4 recomputed=4031.73 mm2
+C-759  Hull local checks (F PASS  published=13365.2 recomputed=13367.6 mm2
+C-760  Hull local checks (F PASS  published=10183022 recomputed=1.0186e+07 mm4
+C-761  Hull local checks (F PASS  published=true recomputed=true 
+C-762  Hull local checks (F PASS  published=true recomputed=true 
+C-763  Hull local checks (F PASS  published=0.5418 recomputed=0.54169 -
+C-764  Hull local checks (F PASS  published=0.5347 recomputed=0.534507 -
+C-765  Hull local checks (F PASS  published=0.661 recomputed=0.660845 -
+C-766  Hull local checks (F PASS  published=0.7973 recomputed=0.797324 -
+C-767  Hull local checks (F PASS  published=216.21 recomputed=216.206 kN
+C-768  Hull local checks (F PASS  published=0.4183 recomputed=0.418267 -
+C-769  Hull local checks (F PASS  published=0.6409 recomputed=0.640956 -
+C-770  Hull local checks (F PASS  published=0.7262 recomputed=0.72619 -
+C-771  Hull local checks (F PASS  published=0.6051 recomputed=0.605158 -
+C-772  Hull local checks (F PASS  published=0.6602 recomputed=0.660204 -
+C-773  Hull local checks (F PASS  published=0.6233 recomputed=0.623331 -
+C-774  Hull local checks (F PASS  published=0.6051 recomputed=0.605158 -
+C-775  Hull local checks (F PASS  published=true recomputed=true 
+C-776  Hull local checks (F PASS  published=true recomputed=true 
+C-777  Hull local checks (F PASS  published=true recomputed=true 
+C-778  Mobility             AXIOM published=0.08 recomputed=- -
+C-779  Mobility             PASS  published=3.306 recomputed=3.306 m2
+C-780  Mobility             PASS  published=true recomputed=true 
+C-781  Mobility             PASS  published=12.4 recomputed=12.4482 kg
+C-782  Genset variant       AXIOM published=265 recomputed=- kg (17.9 kW at x = +1.961 m)
+C-783  Genset variant       PASS  published=125 recomputed=125 Ah
+C-784  Genset variant       PASS  published=false recomputed=false 
+C-785  Genset variant       PASS  published=41.26 recomputed=41.258 kWh
+C-786  Genset variant       PASS  published=4632 recomputed=4632.16 kg
+C-787  Genset variant       PASS  published=13.7 recomputed=13.7451 kPa
+C-788  Genset variant       PASS  published=8.37 recomputed=8.36569 %
+C-789  Genset variant       PASS  published=0.0416 recomputed=0.0415825 m
+C-790  Genset variant       PASS  published=4804.6 recomputed=4804.61 N
+C-791  Genset variant       PASS  published=489.8 recomputed=489.767 kg
+C-792  Genset variant       PASS  published=true recomputed=true 
+C-793  Genset variant       PASS  published=0.2496 recomputed=0.249557 m
+C-794  Genset variant       PASS  published=-10.06 recomputed=-10.0623 deg
+C-795  Genset variant       PASS  published=21337 recomputed=21337 N
+C-796  Genset variant       PASS  published=1040.3 recomputed=1040.26 MPa
+C-797  Genset variant       PASS  published=23.67 recomputed=23.6674 kW
+C-798  Genset variant       PASS  published=-8214 recomputed=-8211.34 W
+C-799  Genset variant       PASS  published=-7562 recomputed=-7559.16 W
+C-800  Genset variant       PASS  published=true recomputed=true 
+C-801  Genset variant       PASS  published=9.26 recomputed=9.25846 km/h
+C-802  Genset variant       PASS  published=28.13 recomputed=28.1225 kW
+C-803  Genset variant       PASS  published=9.2 recomputed=9.2 km/h
+C-804  Genset variant       PASS  published=1590.7 recomputed=1592.24 W
+C-805  Genset variant       PASS  published=28.5 recomputed=28.5 kW
+C-806  Front module         AXIOM published=236.67 recomputed=- MPa (115 MPa Al HAZ; util <= 0.8)
+C-807  Front module         PASS  published=1.02 recomputed=1.02 m
+C-808  Front module         PASS  published=2.301 recomputed=2.301 m
+C-809  Front module         PASS  published=107866 recomputed=107866 mm3
+C-810  Front module         PASS  published=70669 recomputed=70668.6 mm3
+C-811  Front module         PASS  published=5.819 recomputed=5.81905 kg
+C-812  Front module         PASS  published=0.2427 recomputed=0.242675 -
+C-813  Front module         PASS  published=0.1274 recomputed=0.127358 -
+C-814  Front module         PASS  published=0.1914 recomputed=0.191378 -
+C-815  Front module         PASS  published=0.0877 recomputed=0.087687 -
+C-816  Front module         PASS  published=true recomputed=true 
+C-817  Front module         PASS  published=0.6734 recomputed=0.673367 -
+C-818  Front module         PASS  published=0.2397 recomputed=0.239665 -
+C-819  Front module         PASS  published=0.1255 recomputed=0.125494 -
+C-820  Front module         PASS  published=0.1888 recomputed=0.188775 -
+C-821  Front module         PASS  published=0.0866 recomputed=0.0865992 -
+C-822  Front module         PASS  published=true recomputed=true 
+C-823  Front module         PASS  published=0.6591 recomputed=0.659066 -
+C-824  Front module         PASS  published=0.085 recomputed=0.085 m
+C-825  Front module         PASS  published=0.2 recomputed=0.2 m
+C-826  Front module         PASS  published=0.7212 recomputed=0.721172 -
+C-827  Front module         PASS  published=3.11 recomputed=3.10966 -
+C-828  Front module         PASS  published=true recomputed=true 
+C-829  Front module         PASS  published=0.7212 recomputed=0.721172 -
+C-830  Front module         PASS  published=3.11 recomputed=3.10966 -
+C-831  Front module         PASS  published=true recomputed=true 
+C-832  Front module         PASS  published=0.7926 recomputed=0.792559 -
+C-833  Front module         PASS  published=2.439 recomputed=2.43895 -
+C-834  Front module         PASS  published=true recomputed=true 
+C-835  Front module         AXIOM published=6 recomputed=- mm 6082-T6
+C-836  Front module         PASS  published=0.1073 recomputed=0.107309 -
+C-837  Front module         PASS  published=0.2723 recomputed=0.272286 -
+C-838  Front module         PASS  published=0.0084 recomputed=0.00836317 -
+C-839  Front module         PASS  published=true recomputed=true 
+C-840  Front module         PASS  published=80 recomputed=80 mm
+C-841  Front module         PASS  published=29.43 recomputed=29.43 kN
+C-842  Front module         AXIOM published=0.13 recomputed=- m (y_f 0.2 m, h 0.115 m, bolts at +0.05 / +0.14 m)
+C-843  Front module         PASS  published=0.88 recomputed=0.88 m
+C-844  Front module         PASS  published=1152 recomputed=1152 mm2
+C-845  Front module         PASS  published=25190.4 recomputed=25190.4 mm3
+C-846  Front module         PASS  published=0.7548 recomputed=0.754791 -
+C-847  Front module         PASS  published=26.304 recomputed=26.3037 kg
+C-848  Front module         PASS  published=0.6295 recomputed=0.629504 -
+C-849  Front module         PASS  published=0.2594 recomputed=0.259403 -
+C-850  Front module         PASS  published=0.7868 recomputed=0.786829 -
+C-851  Front module         PASS  published=0.2571 recomputed=0.257089 -
+C-852  Front module         PASS  published=0.19 recomputed=0.190045 -
+C-853  Front module         PASS  published=0.6111 recomputed=0.61115 -
+C-854  Front module         PASS  published=0.2757 recomputed=0.275742 -
+C-855  Front module         PASS  published=0.7587 recomputed=0.758733 -
+C-856  Front module         PASS  published=0.2733 recomputed=0.273313 -
+C-857  Front module         PASS  published=0.1646 recomputed=0.164584 -
+C-858  Front module         PASS  published=0.6111 recomputed=0.61115 -
+C-859  Front module         PASS  published=0.2757 recomputed=0.275742 -
+C-860  Front module         PASS  published=0.7587 recomputed=0.758733 -
+C-861  Front module         PASS  published=0.2733 recomputed=0.273313 -
+C-862  Front module         PASS  published=0.1646 recomputed=0.164584 -
+C-863  Front module         PASS  published=0.5 recomputed=0.5 m
+C-864  Front module         PASS  published=true recomputed=true 
+C-865  Front module         AXIOM published=25 recomputed=- deg
+C-866  Front module         PASS  published=0.1498 recomputed=0.149766 -
+C-867  Front module         PASS  published=0.4663 recomputed=0.466266 -
+C-868  Front module         PASS  published=0.4679 recomputed=0.467913 -
+C-869  Front module         PASS  published=0.149 recomputed=0.149014 -
+C-870  Front module         PASS  published=0.4655 recomputed=0.465513 -
+C-871  Front module         PASS  published=0.4672 recomputed=0.46716 -
+C-872  Front module         PASS  published=true recomputed=true 
+C-873  Front module         PASS  published=0.1489 recomputed=0.148943 -
+C-874  Front module         PASS  published=0.0652 recomputed=0.0651894 -
+C-875  Front module         PASS  published=0.505 recomputed=0.504989 -
+C-876  Front module         PASS  published=0.2109 recomputed=0.210869 -
+C-877  Front module         PASS  published=0.505 recomputed=0.504989 -
+C-878  Front module         PASS  published=0.2109 recomputed=0.210869 -
+C-879  Front module         PASS  published=0.1482 recomputed=0.14819 -
+C-880  Front module         PASS  published=0.0649 recomputed=0.0649175 -
+C-881  Front module         PASS  published=0.5042 recomputed=0.504236 -
+C-882  Front module         PASS  published=0.2106 recomputed=0.210597 -
+C-883  Front module         PASS  published=0.5042 recomputed=0.504236 -
+C-884  Front module         PASS  published=0.2106 recomputed=0.210597 -
+C-885  Front module         AXIOM published=470 recomputed=- MPa (beta_w 0.9, gamma_M2 1.25)
+C-886  Front module         PASS  published=0.7123 recomputed=0.712279 -
+C-887  Front module         PASS  published=3 recomputed=3 mm
+C-888  Front module         PASS  published=0.3321 recomputed=0.332075 -
+C-889  Front module         PASS  published=3 recomputed=3 mm
+C-890  Front module         PASS  published=0.0459 recomputed=0.0458491 -
+C-891  Front module         PASS  published=3 recomputed=3 mm
+C-892  Front module         PASS  published=true recomputed=true 
+C-893  Front module         PASS  published=1876.2 recomputed=1876.16 N.m
+C-894  Winch and tow        PASS  published=0.7768 recomputed=0.776794 -
+C-895  Winch and tow        PASS  published=32.02 recomputed=32.0214 mm
+C-896  Winch and tow        PASS  published=24.02 recomputed=24.0214 mm
+C-897  Winch and tow        PASS  published=true recomputed=true 
+C-898  Winch and tow        PASS  published=true recomputed=true 
+C-899  Winch and tow        PASS  published=0.2602 recomputed=0.260175 -
+C-900  Winch and tow        PASS  published=0.7384 recomputed=0.73845 -
+C-901  Winch and tow        PASS  published=8 recomputed=8 mm
+C-902  Winch and tow        PASS  published=91 recomputed=91.0014 kN
+C-903  Winch and tow        PASS  published=2.36 recomputed=2.36 m
+C-904  Winch and tow        PASS  published=0.096 recomputed=0.096 m
+C-905  Winch and tow        AXIOM published=10 recomputed=- deg
+C-906  Winch and tow        PASS  published=true recomputed=true 
+C-907  Winch and tow        PASS  published=0.2374 recomputed=0.237375 -
+C-908  Winch and tow        PASS  published=0.1561 recomputed=0.156095 -
+C-909  Winch and tow        PASS  published=0.7444 recomputed=0.744428 -
+C-910  Winch and tow        PASS  published=0.3635 recomputed=0.363552 -
+C-911  Winch and tow        PASS  published=0.7444 recomputed=0.744428 -
+C-912  Winch and tow        PASS  published=0.3635 recomputed=0.363552 -
+C-913  Winch and tow        PASS  published=0.2366 recomputed=0.236622 -
+C-914  Winch and tow        PASS  published=0.1558 recomputed=0.155823 -
+C-915  Winch and tow        PASS  published=0.7436 recomputed=0.743675 -
+C-916  Winch and tow        PASS  published=0.3633 recomputed=0.36328 -
+C-917  Winch and tow        PASS  published=0.7436 recomputed=0.743675 -
+C-918  Winch and tow        PASS  published=0.3633 recomputed=0.36328 -
+C-919  Winch and tow        PASS  published=11.1 recomputed=11.1159 deg
+C-920  Winch and tow        PASS  published=true recomputed=true 
+C-921  Winch and tow        PASS  published=true recomputed=true 
+C-922  Transport            AXIOM published=1.961 recomputed=1.961 m (fuel +1.461 / +0.095 m, bobbin -0.781 m)
+C-923  Transport            PASS  published=true recomputed=true 
+C-924  Transport            PASS  published=1.711 recomputed=1.711 m
+C-925  Transport            PASS  published=1.886 recomputed=1.886 m
+C-926  Transport            PASS  published=0.735 recomputed=0.735 m
+C-927  Transport            PASS  published=1.03 recomputed=1.03 m
+C-928  Transport            PASS  published=2.261 recomputed=2.261 m
+C-929  Transport            PASS  published=40.3 recomputed=40.2726 deg
+C-930  Transport            PASS  published=52 recomputed=52.0079 deg
+C-931  Transport            PASS  published=2.006 recomputed=2.006 m
+C-932  Battery packaging    PASS  published=124.5 recomputed=124.5 L
+C-933  Battery packaging    PASS  published=270.8 recomputed=270.781 L
+C-934  Battery packaging    PASS  published=41941.7 recomputed=41941.7 Wh
+C-935  Battery packaging    PASS  published=633.5 recomputed=631.748 Wh
+C-936  Battery packaging    PASS  published=8.3264 recomputed=8.32639 Wh/kg
+C-937  Battery packaging    PASS  published=76.1 recomputed=76.0834 kg
+C-938  Battery packaging    PASS  published=204.2 recomputed=204.209 Wh/L
+C-939  Battery packaging    PASS  published=false recomputed=false 
+C-940  Transport            PASS  published=0.13 recomputed=0.13 m
+C-941  Genset and fuel      PASS  published=28.18 recomputed=28.1758 L
+C-942  Comms                AXIOM published=7.5 recomputed=- mm (x 4)
+C-943  Comms                AXIOM published=100 recomputed=- kpsi
+C-944  Comms                PASS  published=30 recomputed=30 mm
+C-945  Comms                PASS  published=0.6895 recomputed=0.689476 GPa
+C-946  Comms                PASS  published=8.461 recomputed=8.46114 N
+C-947  Comms                AXIOM published=0.5 recomputed=- N (upper bound)
+C-948  Comms                PASS  published=0.0591 recomputed=0.0590937 -
+C-949  Comms                PASS  published=4.167 recomputed=4.16667 m/s
+C-950  Comms                PASS  published=true recomputed=true 
+C-951  Life support         PASS  published=3.466 recomputed=3.46591 m
+C-952  Blast SDOF           AXIOM published=6.6 recomputed=- kg TNT (ASSUMED)
+C-953  Blast SDOF           PASS  published=9.956 recomputed=9.95598 -
+C-954  Blast SDOF           PASS  published=0.52016 recomputed=0.520159 ms
+C-955  Blast SDOF           PASS  published=1766 recomputed=1766 kPa
+C-956  Blast SDOF           PASS  published=1008.54 recomputed=1008.54 kPa
+C-957  Blast SDOF           PASS  published=2.0521 recomputed=2.05208 -
+C-958  Blast SDOF           PASS  published=1.16995 recomputed=1.16995 ms
+C-959  Blast SDOF           PASS  published=247 recomputed=247 kPa
+C-960  Blast SDOF           PASS  published=207.876 recomputed=207.876 kPa
+C-961  Blast SDOF           PASS  published=0.2886 recomputed=0.288558 -
+C-962  Blast SDOF           PASS  published=2.47221 recomputed=2.47221 ms
+C-963  Blast SDOF           PASS  published=31.216 recomputed=31.216 kPa
+C-964  Blast SDOF           PASS  published=29.231 recomputed=29.2309 kPa
+C-965  Blast SDOF           PASS  published=0.0985 recomputed=0.0985479 -
+C-966  Blast SDOF           PASS  published=3.46785 recomputed=3.46785 ms
+C-967  Blast SDOF           PASS  published=11.432 recomputed=11.432 kPa
+C-968  Blast SDOF           PASS  published=9.983 recomputed=9.9829 kPa
+C-969  Blast SDOF           AXIOM published=44.1 recomputed=- kPa (first pair; KG 37.6 kPa)
+C-970  Blast SDOF           PASS  published=16 recomputed=16 -
+C-971  Blast SDOF           PASS  published=1.1729 recomputed=1.17287 -
+C-972  Blast SDOF           PASS  published=1.2717 recomputed=1.27174 -
+C-973  Blast SDOF           PASS  published=1.1917 recomputed=1.19167 -
+C-974  Blast SDOF           PASS  published=1.1798 recomputed=1.17978 -
+C-975  Blast SDOF           PASS  published=1.11 recomputed=1.11 -
+C-976  Blast SDOF           PASS  published=1.1476 recomputed=1.1476 -
+C-977  Blast SDOF           PASS  published=1.1964 recomputed=1.19643 -
+C-978  Blast SDOF           PASS  published=1.124 recomputed=1.12397 -
+C-979  Blast SDOF           PASS  published=1.0125 recomputed=1.01245 -
+C-980  Blast SDOF           PASS  published=1.1954 recomputed=1.1954 -
+C-981  Blast SDOF           PASS  published=1.2392 recomputed=1.23923 -
+C-982  Blast SDOF           PASS  published=1.2177 recomputed=1.21769 -
+C-983  Blast SDOF           PASS  published=0.9396 recomputed=0.939638 -
+C-984  Blast SDOF           PASS  published=1.1 recomputed=1.1 -
+C-985  Blast SDOF           PASS  published=1.1382 recomputed=1.13821 -
+C-986  Blast SDOF           PASS  published=1.2 recomputed=1.2 -
+C-987  Blast SDOF           PASS  published=0.9396 recomputed=0.939638 -
+C-988  Blast SDOF           PASS  published=1.2717 recomputed=1.27174 -
+C-989  Blast SDOF           PASS  published=1.1523 recomputed=1.15229 -
+C-990  Blast SDOF           PASS  published=1.3 recomputed=1.3 -
+C-991  Blast SDOF           PASS  published=0.9519 recomputed=0.951936 -
+C-992  Blast SDOF           PASS  published=0.9613 recomputed=0.961276 -
+C-993  Blast SDOF           PASS  published=true recomputed=true 
+C-994  Blast SDOF           PASS  published=5.3311 recomputed=5.33112 m/kg^(1/3)
+C-995  Blast SDOF           PASS  published=26.058 recomputed=26.0583 kPa
+C-996  Blast SDOF           PASS  published=33.876 recomputed=33.8758 kPa
+C-997  Blast SDOF           PASS  published=77.017 recomputed=77.0167 kPa
+C-998  Blast SDOF           PASS  published=4.83192 recomputed=4.83192 ms
+C-999  Blast SDOF           PASS  published=186.069 recomputed=186.069 Pa.s
+C-1000  Blast SDOF           PASS  published=10.6622 recomputed=10.6622 m/kg^(1/3)
+C-1001  Blast SDOF           PASS  published=9.186 recomputed=9.18581 kPa
+C-1002  Blast SDOF           PASS  published=11.942 recomputed=11.9416 kPa
+C-1003  Blast SDOF           PASS  published=25.069 recomputed=25.0694 kPa
+C-1004  Blast SDOF           PASS  published=6.63498 recomputed=6.63498 ms
+C-1005  Blast SDOF           PASS  published=83.168 recomputed=83.1676 Pa.s
+C-1006  Blast SDOF           PASS  published=31.9867 recomputed=31.9867 m/kg^(1/3)
+C-1007  Blast SDOF           PASS  published=2.67 recomputed=2.6703 kPa
+C-1008  Blast SDOF           PASS  published=3.471 recomputed=3.4714 kPa
+C-1009  Blast SDOF           PASS  published=7.044 recomputed=7.04424 kPa
+C-1010  Blast SDOF           PASS  published=7.72543 recomputed=7.72543 ms
+C-1011  Blast SDOF           PASS  published=27.21 recomputed=27.2099 Pa.s
+C-1012  Blast SDOF           PASS  published=0.5 recomputed=0.5 m
+C-1013  Blast SDOF           PASS  published=0.4368 recomputed=0.43679 m/kg^(1/3)
+C-1014  Blast SDOF           PASS  published=5076 recomputed=5076 kPa
+C-1015  Blast SDOF           PASS  published=6598.8 recomputed=6598.8 kPa
+C-1016  Blast SDOF           PASS  published=48947.8 recomputed=48947.8 kPa
+C-1017  Blast SDOF           PASS  published=0.11547 recomputed=0.115471 ms
+C-1018  Blast SDOF           PASS  published=2826.02 recomputed=2826.02 Pa.s
+C-1019  Blast SDOF           PASS  published=0.6 recomputed=0.6 m
+C-1020  Blast SDOF           PASS  published=0.756 recomputed=0.755953 m/kg^(1/3)
+C-1021  Blast SDOF           PASS  published=1814.37 recomputed=1814.37 kPa
+C-1022  Blast SDOF           PASS  published=2358.68 recomputed=2358.68 kPa
+C-1023  Blast SDOF           PASS  published=15597.7 recomputed=15597.7 kPa
+C-1024  Blast SDOF           PASS  published=0.20043 recomputed=0.200429 ms
+C-1025  Blast SDOF           PASS  published=1563.11 recomputed=1563.11 Pa.s
+C-1026  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1027  Blast SDOF           PASS  published=0.504 recomputed=0.503968 m/kg^(1/3)
+C-1028  Blast SDOF           PASS  published=3947.1 recomputed=3947.1 kPa
+C-1029  Blast SDOF           PASS  published=5131.23 recomputed=5131.23 kPa
+C-1030  Blast SDOF           PASS  published=37311 recomputed=37311 kPa
+C-1031  Blast SDOF           PASS  published=0.06618 recomputed=0.0661824 ms
+C-1032  Blast SDOF           PASS  published=1234.67 recomputed=1234.67 Pa.s
+C-1033  Blast SDOF           PASS  published=0.5241 recomputed=0.524148 m/kg^(1/3)
+C-1034  Blast SDOF           PASS  published=3675.94 recomputed=3675.94 kPa
+C-1035  Blast SDOF           PASS  published=4778.72 recomputed=4778.72 kPa
+C-1036  Blast SDOF           PASS  published=34524.1 recomputed=34524.1 kPa
+C-1037  Blast SDOF           PASS  published=0.09613 recomputed=0.0961311 ms
+C-1038  Blast SDOF           PASS  published=1659.42 recomputed=1659.42 Pa.s
+C-1039  Blast SDOF           PASS  published=0.416 recomputed=0.416017 m/kg^(1/3)
+C-1040  Blast SDOF           PASS  published=5514.37 recomputed=5514.37 kPa
+C-1041  Blast SDOF           PASS  published=7168.68 recomputed=7168.68 kPa
+C-1042  Blast SDOF           PASS  published=53476.9 recomputed=53476.9 kPa
+C-1043  Blast SDOF           PASS  published=0.16314 recomputed=0.163137 ms
+C-1044  Blast SDOF           PASS  published=4362.03 recomputed=4362.03 Pa.s
+C-1045  Blast SDOF           PASS  published=0.3467 recomputed=0.346681 m/kg^(1/3)
+C-1046  Blast SDOF           PASS  published=7420.24 recomputed=7420.24 kPa
+C-1047  Blast SDOF           PASS  published=9646.32 recomputed=9646.32 kPa
+C-1048  Blast SDOF           PASS  published=73206.4 recomputed=73206.4 kPa
+C-1049  Blast SDOF           PASS  published=0.27133 recomputed=0.271334 ms
+C-1050  Blast SDOF           PASS  published=9931.7 recomputed=9931.7 Pa.s
+C-1051  Blast SDOF           PASS  published=1.9995 recomputed=2 -
+C-1052  Blast SDOF           PASS  published=0.0025 recomputed=0.0025 m
+C-1053  Blast SDOF           PASS  published=0.00531249 recomputed=0.0053125 m
+C-1054  Blast SDOF           PASS  published=1087.9 recomputed=1087.9 kPa
+C-1055  Blast SDOF           PASS  published=0.042151 recomputed=0.0421513 m
+C-1056  Blast SDOF           PASS  published=0.580499 recomputed=0.580499 -
+C-1057  Blast SDOF           PASS  published=0.628407 recomputed=0.628431 -
+C-1058  Blast SDOF           PASS  published=4.092 recomputed=4.09184 mm
+C-1059  Blast SDOF           PASS  published=true recomputed=true 
+C-1060  Blast SDOF           PASS  published=1.478 recomputed=1.47754 mm
+C-1061  Blast SDOF           PASS  published=true recomputed=true 
+C-1062  Blast SDOF           PASS  published=0.432 recomputed=0.431724 mm
+C-1063  Blast SDOF           PASS  published=true recomputed=true 
+C-1064  Blast SDOF           PASS  published=139.144 recomputed=139.142 mm
+C-1065  Blast SDOF           PASS  published=false recomputed=false 
+C-1066  Blast SDOF           PASS  published=55.948 recomputed=55.9468 mm
+C-1067  Blast SDOF           PASS  published=false recomputed=false 
+C-1068  Blast SDOF           PASS  published=42.213 recomputed=42.2117 mm
+C-1069  Blast SDOF           PASS  published=false recomputed=false 
+C-1070  Blast SDOF           PASS  published=60.654 recomputed=60.6522 mm
+C-1071  Blast SDOF           PASS  published=false recomputed=false 
+C-1072  Blast SDOF           PASS  published=304.609 recomputed=304.63 mm
+C-1073  Blast SDOF           PASS  published=false recomputed=false 
+C-1074  Blast SDOF           PASS  published=1490.52 recomputed=1490.52 mm
+C-1075  Blast SDOF           PASS  published=false recomputed=false 
+C-1076  Blast SDOF           PASS  published=689.489 recomputed=689.489 kPa
+C-1077  Blast SDOF           PASS  published=0.076072 recomputed=0.0760718 m
+C-1078  Blast SDOF           PASS  published=0.580499 recomputed=0.580499 -
+C-1079  Blast SDOF           PASS  published=0.617164 recomputed=0.617184 -
+C-1080  Blast SDOF           PASS  published=8.964 recomputed=8.96419 mm
+C-1081  Blast SDOF           PASS  published=true recomputed=true 
+C-1082  Blast SDOF           PASS  published=3.475 recomputed=3.4747 mm
+C-1083  Blast SDOF           PASS  published=true recomputed=true 
+C-1084  Blast SDOF           PASS  published=1.043 recomputed=1.04329 mm
+C-1085  Blast SDOF           PASS  published=true recomputed=true 
+C-1086  Blast SDOF           PASS  published=221.356 recomputed=221.358 mm
+C-1087  Blast SDOF           PASS  published=false recomputed=false 
+C-1088  Blast SDOF           PASS  published=92.43 recomputed=92.4294 mm
+C-1089  Blast SDOF           PASS  published=false recomputed=false 
+C-1090  Blast SDOF           PASS  published=71.23 recomputed=71.2277 mm
+C-1091  Blast SDOF           PASS  published=false recomputed=false 
+C-1092  Blast SDOF           PASS  published=99.674 recomputed=99.6733 mm
+C-1093  Blast SDOF           PASS  published=false recomputed=false 
+C-1094  Blast SDOF           PASS  published=478.022 recomputed=478.053 mm
+C-1095  Blast SDOF           PASS  published=false recomputed=false 
+C-1096  Blast SDOF           PASS  published=2327.36 recomputed=2327.36 mm
+C-1097  Blast SDOF           PASS  published=false recomputed=false 
+C-1098  Blast SDOF           PASS  published=1623.85 recomputed=1623.85 kPa
+C-1099  Blast SDOF           PASS  published=0.05974 recomputed=0.0597398 m
+C-1100  Blast SDOF           PASS  published=0.580499 recomputed=0.580499 -
+C-1101  Blast SDOF           PASS  published=0.564845 recomputed=0.564859 -
+C-1102  Blast SDOF           PASS  published=3.923 recomputed=3.92344 mm
+C-1103  Blast SDOF           PASS  published=true recomputed=true 
+C-1104  Blast SDOF           PASS  published=1.413 recomputed=1.41287 mm
+C-1105  Blast SDOF           PASS  published=true recomputed=true 
+C-1106  Blast SDOF           PASS  published=0.412 recomputed=0.412431 mm
+C-1107  Blast SDOF           PASS  published=true recomputed=true 
+C-1108  Blast SDOF           PASS  published=102.819 recomputed=102.82 mm
+C-1109  Blast SDOF           PASS  published=false recomputed=false 
+C-1110  Blast SDOF           PASS  published=52.028 recomputed=52.0277 mm
+C-1111  Blast SDOF           PASS  published=false recomputed=false 
+C-1112  Blast SDOF           PASS  published=41.129 recomputed=41.1274 mm
+C-1113  Blast SDOF           PASS  published=false recomputed=false 
+C-1114  Blast SDOF           PASS  published=55.272 recomputed=55.2714 mm
+C-1115  Blast SDOF           PASS  published=false recomputed=false 
+C-1116  Blast SDOF           PASS  published=202.454 recomputed=202.464 mm
+C-1117  Blast SDOF           PASS  published=false recomputed=false 
+C-1118  Blast SDOF           PASS  published=919.278 recomputed=919.27 mm
+C-1119  Blast SDOF           PASS  published=false recomputed=false 
+C-1120  Blast SDOF           PASS  published=4182.42 recomputed=4182.42 kPa
+C-1121  Blast SDOF           PASS  published=0.013711 recomputed=0.0137106 m
+C-1122  Blast SDOF           PASS  published=0.580499 recomputed=0.580499 -
+C-1123  Blast SDOF           PASS  published=0.60976 recomputed=0.609779 -
+C-1124  Blast SDOF           PASS  published=0.453 recomputed=0.45317 mm
+C-1125  Blast SDOF           PASS  published=true recomputed=true 
+C-1126  Blast SDOF           PASS  published=0.152 recomputed=0.151938 mm
+C-1127  Blast SDOF           PASS  published=true recomputed=true 
+C-1128  Blast SDOF           PASS  published=0.043 recomputed=0.0431704 mm
+C-1129  Blast SDOF           PASS  published=true recomputed=true 
+C-1130  Blast SDOF           PASS  published=36.56 recomputed=36.5599 mm
+C-1131  Blast SDOF           PASS  published=false recomputed=false 
+C-1132  Blast SDOF           PASS  published=15.577 recomputed=15.5772 mm
+C-1133  Blast SDOF           PASS  published=false recomputed=false 
+C-1134  Blast SDOF           PASS  published=12.265 recomputed=12.2643 mm
+C-1135  Blast SDOF           PASS  published=true recomputed=true 
+C-1136  Blast SDOF           PASS  published=16.893 recomputed=16.8923 mm
+C-1137  Blast SDOF           PASS  published=false recomputed=false 
+C-1138  Blast SDOF           PASS  published=77.62 recomputed=77.6203 mm
+C-1139  Blast SDOF           PASS  published=false recomputed=false 
+C-1140  Blast SDOF           PASS  published=359.045 recomputed=359.208 mm
+C-1141  Blast SDOF           PASS  published=false recomputed=false 
+C-1142  Blast SDOF           PASS  published=37396.4 recomputed=37396.4 kPa
+C-1143  Blast SDOF           PASS  published=0.000955 recomputed=0.000954835 m
+C-1144  Blast SDOF           PASS  published=0.580499 recomputed=0.580499 -
+C-1145  Blast SDOF           PASS  published=0.649545 recomputed=0.649582 -
+C-1146  Blast SDOF           PASS  published=0.004 recomputed=0.00389572 mm
+C-1147  Blast SDOF           PASS  published=true recomputed=true 
+C-1148  Blast SDOF           PASS  published=0.001 recomputed=0.00127135 mm
+C-1149  Blast SDOF           PASS  published=true recomputed=true 
+C-1150  Blast SDOF           PASS  published=0 recomputed=0.000357578 mm
+C-1151  Blast SDOF           PASS  published=true recomputed=true 
+C-1152  Blast SDOF           PASS  published=2.228 recomputed=2.22661 mm
+C-1153  Blast SDOF           PASS  published=true recomputed=true 
+C-1154  Blast SDOF           PASS  published=0.631 recomputed=0.631562 mm
+C-1155  Blast SDOF           PASS  published=true recomputed=true 
+C-1156  Blast SDOF           PASS  published=0.937 recomputed=0.936579 mm
+C-1157  Blast SDOF           PASS  published=true recomputed=true 
+C-1158  Blast SDOF           PASS  published=1.108 recomputed=1.10769 mm
+C-1159  Blast SDOF           PASS  published=true recomputed=true 
+C-1160  Blast SDOF           PASS  published=3.869 recomputed=3.86937 mm
+C-1161  Blast SDOF           PASS  published=true recomputed=true 
+C-1162  Blast SDOF           PASS  published=18.358 recomputed=18.3565 mm
+C-1163  Blast SDOF           PASS  published=false recomputed=false 
+C-1164  Blast SDOF           PASS  published=5856.13 recomputed=5856.13 kPa
+C-1165  Blast SDOF           PASS  published=0.014499 recomputed=0.0144991 m
+C-1166  Blast SDOF           PASS  published=0.580499 recomputed=0.580499 -
+C-1167  Blast SDOF           PASS  published=0.60113 recomputed=0.601147 -
+C-1168  Blast SDOF           PASS  published=0.343 recomputed=0.342968 mm
+C-1169  Blast SDOF           PASS  published=true recomputed=true 
+C-1170  Blast SDOF           PASS  published=0.115 recomputed=0.114924 mm
+C-1171  Blast SDOF           PASS  published=true recomputed=true 
+C-1172  Blast SDOF           PASS  published=0.033 recomputed=0.0326464 mm
+C-1173  Blast SDOF           PASS  published=true recomputed=true 
+C-1174  Blast SDOF           PASS  published=23.584 recomputed=23.5818 mm
+C-1175  Blast SDOF           PASS  published=false recomputed=false 
+C-1176  Blast SDOF           PASS  published=11.837 recomputed=11.8373 mm
+C-1177  Blast SDOF           PASS  published=true recomputed=true 
+C-1178  Blast SDOF           PASS  published=9.439 recomputed=9.43905 mm
+C-1179  Blast SDOF           PASS  published=true recomputed=true 
+C-1180  Blast SDOF           PASS  published=12.67 recomputed=12.6702 mm
+C-1181  Blast SDOF           PASS  published=true recomputed=true 
+C-1182  Blast SDOF           PASS  published=46.239 recomputed=46.241 mm
+C-1183  Blast SDOF           PASS  published=false recomputed=false 
+C-1184  Blast SDOF           PASS  published=203.563 recomputed=203.561 mm
+C-1185  Blast SDOF           PASS  published=false recomputed=false 
+C-1186  Blast SDOF           PASS  published=1155.91 recomputed=1155.91 kPa
+C-1187  Blast SDOF           PASS  published=0.10081 recomputed=0.101066 m
+C-1188  Blast SDOF           PASS  published=0.580499 recomputed=0.580499 -
+C-1189  Blast SDOF           PASS  published=0.537759 recomputed=0.537771 -
+C-1190  Blast SDOF           PASS  published=7.608 recomputed=7.60779 mm
+C-1191  Blast SDOF           PASS  published=true recomputed=true 
+C-1192  Blast SDOF           PASS  published=2.894 recomputed=2.89363 mm
+C-1193  Blast SDOF           PASS  published=true recomputed=true 
+C-1194  Blast SDOF           PASS  published=0.862 recomputed=0.862473 mm
+C-1195  Blast SDOF           PASS  published=true recomputed=true 
+C-1196  Blast SDOF           PASS  published=150.638 recomputed=150.64 mm
+C-1197  Blast SDOF           PASS  published=false recomputed=false 
+C-1198  Blast SDOF           PASS  published=80.148 recomputed=80.1486 mm
+C-1199  Blast SDOF           PASS  published=false recomputed=false 
+C-1200  Blast SDOF           PASS  published=63.329 recomputed=63.3267 mm
+C-1201  Blast SDOF           PASS  published=false recomputed=false 
+C-1202  Blast SDOF           PASS  published=85.112 recomputed=85.1107 mm
+C-1203  Blast SDOF           PASS  published=false recomputed=false 
+C-1204  Blast SDOF           PASS  published=284.021 recomputed=284.041 mm
+C-1205  Blast SDOF           PASS  published=false recomputed=false 
+C-1206  Blast SDOF           PASS  published=1244.9 recomputed=1244.89 mm
+C-1207  Blast SDOF           PASS  published=false recomputed=false 
+C-1208  Blast SDOF           PASS  published=0.761905 recomputed=0.761905 -
+C-1209  Blast SDOF           PASS  published=46167.6 recomputed=46167.6 N.m
+C-1210  Blast SDOF           PASS  published=295473 recomputed=295473 N
+C-1211  Blast SDOF           PASS  published=2.679 recomputed=2.67882 mm
+C-1212  Blast SDOF           PASS  published=true recomputed=true 
+C-1213  Blast SDOF           PASS  published=0.978 recomputed=0.978175 mm
+C-1214  Blast SDOF           PASS  published=true recomputed=true 
+C-1215  Blast SDOF           PASS  published=0.287 recomputed=0.287024 mm
+C-1216  Blast SDOF           PASS  published=true recomputed=true 
+C-1217  Blast SDOF           PASS  published=251.685 recomputed=251.686 mm
+C-1218  Blast SDOF           PASS  published=false recomputed=false 
+C-1219  Blast SDOF           PASS  published=79.364 recomputed=79.3679 mm
+C-1220  Blast SDOF           PASS  published=false recomputed=false 
+C-1221  Blast SDOF           PASS  published=50.897 recomputed=50.8948 mm
+C-1222  Blast SDOF           PASS  published=false recomputed=false 
+C-1223  Blast SDOF           PASS  published=89.094 recomputed=89.0935 mm
+C-1224  Blast SDOF           PASS  published=false recomputed=false 
+C-1225  Blast SDOF           PASS  published=598.039 recomputed=597.834 mm
+C-1226  Blast SDOF           PASS  published=false recomputed=false 
+C-1227  Blast SDOF           PASS  published=3392.37 recomputed=3386.77 mm
+C-1228  Blast SDOF           PASS  published=false recomputed=false 
+C-1229  Blast SDOF           PASS  published=0.761905 recomputed=0.761905 -
+C-1230  Blast SDOF           PASS  published=8418.82 recomputed=8418.83 N.m
+C-1231  Blast SDOF           PASS  published=149668 recomputed=149668 N
+C-1232  Blast SDOF           PASS  published=0.363 recomputed=0.363018 mm
+C-1233  Blast SDOF           PASS  published=true recomputed=true 
+C-1234  Blast SDOF           PASS  published=0.123 recomputed=0.122642 mm
+C-1235  Blast SDOF           PASS  published=true recomputed=true 
+C-1236  Blast SDOF           PASS  published=0.035 recomputed=0.034945 mm
+C-1237  Blast SDOF           PASS  published=true recomputed=true 
+C-1238  Blast SDOF           PASS  published=109.532 recomputed=109.41 mm
+C-1239  Blast SDOF           PASS  published=false recomputed=false 
+C-1240  Blast SDOF           PASS  published=33.63 recomputed=33.6302 mm
+C-1241  Blast SDOF           PASS  published=false recomputed=false 
+C-1242  Blast SDOF           PASS  published=20.633 recomputed=20.6328 mm
+C-1243  Blast SDOF           PASS  published=false recomputed=false 
+C-1244  Blast SDOF           PASS  published=36.657 recomputed=36.6561 mm
+C-1245  Blast SDOF           PASS  published=false recomputed=false 
+C-1246  Blast SDOF           PASS  published=274.377 recomputed=274.39 mm
+C-1247  Blast SDOF           PASS  published=false recomputed=false 
+C-1248  Blast SDOF           PASS  published=1530.2 recomputed=1526.94 mm
+C-1249  Blast SDOF           PASS  published=false recomputed=false 
+C-1250  Blast SDOF           PASS  published=0.761905 recomputed=0.761905 -
+C-1251  Blast SDOF           PASS  published=6299.48 recomputed=6299.48 N.m
+C-1252  Blast SDOF           PASS  published=111991 recomputed=111991 N
+C-1253  Blast SDOF           PASS  published=0.745 recomputed=0.745056 mm
+C-1254  Blast SDOF           PASS  published=true recomputed=true 
+C-1255  Blast SDOF           PASS  published=0.254 recomputed=0.254284 mm
+C-1256  Blast SDOF           PASS  published=true recomputed=true 
+C-1257  Blast SDOF           PASS  published=0.073 recomputed=0.0727348 mm
+C-1258  Blast SDOF           PASS  published=true recomputed=true 
+C-1259  Blast SDOF           PASS  published=314.592 recomputed=314.59 mm
+C-1260  Blast SDOF           PASS  published=false recomputed=false 
+C-1261  Blast SDOF           PASS  published=96.055 recomputed=96.0566 mm
+C-1262  Blast SDOF           PASS  published=false recomputed=false 
+C-1263  Blast SDOF           PASS  published=56.806 recomputed=56.8023 mm
+C-1264  Blast SDOF           PASS  published=false recomputed=false 
+C-1265  Blast SDOF           PASS  published=103.598 recomputed=103.528 mm
+C-1266  Blast SDOF           PASS  published=false recomputed=false 
+C-1267  Blast SDOF           PASS  published=791.786 recomputed=790.404 mm
+C-1268  Blast SDOF           PASS  published=false recomputed=false 
+C-1269  Blast SDOF           PASS  published=4371.16 recomputed=4371.05 mm
+C-1270  Blast SDOF           PASS  published=false recomputed=false 
+C-1271  Blast SDOF           PASS  published=2.3322 recomputed=2.33206 -
+C-1272  Blast SDOF           PASS  published=false recomputed=false 
+C-1273  Blast SDOF           PASS  published=3.9057 recomputed=3.90581 -
+C-1274  Blast SDOF           PASS  published=false recomputed=false 
+C-1275  Blast SDOF           PASS  published=8.4372 recomputed=8.43726 -
+C-1276  Blast SDOF           PASS  published=false recomputed=false 
+C-1277  Blast SDOF           PASS  published=0.6 recomputed=0.6 m
+C-1278  Blast SDOF           PASS  published=true recomputed=true 
+C-1279  Blast SDOF           PASS  published=2.9148 recomputed=2.91471 -
+C-1280  Blast SDOF           PASS  published=false recomputed=false 
+C-1281  Blast SDOF           PASS  published=4.7026 recomputed=4.70252 -
+C-1282  Blast SDOF           PASS  published=false recomputed=false 
+C-1283  Blast SDOF           PASS  published=9.2981 recomputed=9.29826 -
+C-1284  Blast SDOF           PASS  published=false recomputed=false 
+C-1285  Blast SDOF           PASS  published=0.6 recomputed=0.6 m
+C-1286  Blast SDOF           PASS  published=true recomputed=true 
+C-1287  Blast SDOF           PASS  published=2.1173 recomputed=2.11729 -
+C-1288  Blast SDOF           PASS  published=false recomputed=false 
+C-1289  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1290  Blast SDOF           PASS  published=true recomputed=true 
+C-1291  Blast SDOF           PASS  published=1.1863 recomputed=1.18611 -
+C-1292  Blast SDOF           PASS  published=false recomputed=false 
+C-1293  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1294  Blast SDOF           PASS  published=true recomputed=true 
+C-1295  Blast SDOF           PASS  published=0.2236 recomputed=0.223557 -
+C-1296  Blast SDOF           PASS  published=true recomputed=true 
+C-1297  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1298  Blast SDOF           PASS  published=true recomputed=true 
+C-1299  Blast SDOF           PASS  published=1.4305 recomputed=1.43043 -
+C-1300  Blast SDOF           PASS  published=false recomputed=false 
+C-1301  Blast SDOF           PASS  published=8.7485 recomputed=8.74859 -
+C-1302  Blast SDOF           PASS  published=false recomputed=false 
+C-1303  Blast SDOF           PASS  published=0.5 recomputed=0.5 m
+C-1304  Blast SDOF           PASS  published=true recomputed=true 
+C-1305  Blast SDOF           PASS  published=2.4946 recomputed=2.49764 -
+C-1306  Blast SDOF           PASS  published=false recomputed=false 
+C-1307  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1308  Blast SDOF           PASS  published=true recomputed=true 
+C-1309  Blast SDOF           PASS  published=4.9407 recomputed=4.94073 -
+C-1310  Blast SDOF           PASS  published=false recomputed=false 
+C-1311  Blast SDOF           PASS  published=10.3616 recomputed=10.3617 -
+C-1312  Blast SDOF           PASS  published=false recomputed=false 
+C-1313  Blast SDOF           PASS  published=31.9171 recomputed=31.9048 -
+C-1314  Blast SDOF           PASS  published=false recomputed=false 
+C-1315  Blast SDOF           PASS  published=0.6 recomputed=0.6 m
+C-1316  Blast SDOF           PASS  published=true recomputed=true 
+C-1317  Blast SDOF           PASS  published=25.416 recomputed=25.3879 -
+C-1318  Blast SDOF           PASS  published=false recomputed=false 
+C-1319  Blast SDOF           PASS  published=355.072 recomputed=354.324 -
+C-1320  Blast SDOF           PASS  published=false recomputed=false 
+C-1321  Blast SDOF           PASS  published=0.5 recomputed=0.5 m
+C-1322  Blast SDOF           PASS  published=true recomputed=true 
+C-1323  Blast SDOF           PASS  published=27.1379 recomputed=27.138 -
+C-1324  Blast SDOF           PASS  published=false recomputed=false 
+C-1325  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1326  Blast SDOF           PASS  published=true recomputed=true 
+C-1327  Blast SDOF           PASS  published=1.1136 recomputed=1.1136 kg
+C-1328  Blast SDOF           PASS  published=false recomputed=false 
+C-1329  Blast SDOF           PASS  published=0.09 recomputed=0.09 kg
+C-1330  Blast SDOF           PASS  published=false recomputed=false 
+C-1331  Blast SDOF           PASS  published=0.0488 recomputed=0.0488 kg
+C-1332  Blast SDOF           PASS  published=false recomputed=false 
+C-1333  Blast SDOF           PASS  published=true recomputed=true 
+C-1334  Blast SDOF           AXIOM published=12 recomputed=- deg support rotation (no ductility limit set)
+C-1335  Blast SDOF           AXIOM published=12 recomputed=- ductility (theta <= 10 deg)
+C-1336  Blast SDOF           AXIOM published=6 recomputed=- deg plates (mu <= 10); stiffeners mu <= 3, theta <= 3 deg
+C-1337  Blast SDOF           PASS  published=true recomputed=true 
+C-1338  Blast SDOF           PASS  published=true recomputed=true 
+C-1339  Blast SDOF           PASS  published=true recomputed=true 
+C-1340  Blast SDOF           PASS  published=true recomputed=true 
+C-1341  Blast SDOF           PASS  published=1.1661 recomputed=1.16603 -
+C-1342  Blast SDOF           PASS  published=false recomputed=false 
+C-1343  Blast SDOF           PASS  published=1.9529 recomputed=1.9529 -
+C-1344  Blast SDOF           PASS  published=false recomputed=false 
+C-1345  Blast SDOF           PASS  published=4.2186 recomputed=4.21863 -
+C-1346  Blast SDOF           PASS  published=false recomputed=false 
+C-1347  Blast SDOF           PASS  published=0.6 recomputed=0.6 m
+C-1348  Blast SDOF           PASS  published=true recomputed=true 
+C-1349  Blast SDOF           PASS  published=true recomputed=true 
+C-1350  Blast SDOF           PASS  published=0.12 recomputed=0.12 kg
+C-1351  Blast SDOF           PASS  published=1.4574 recomputed=1.45735 -
+C-1352  Blast SDOF           PASS  published=false recomputed=false 
+C-1353  Blast SDOF           PASS  published=2.3513 recomputed=2.35126 -
+C-1354  Blast SDOF           PASS  published=false recomputed=false 
+C-1355  Blast SDOF           PASS  published=4.6491 recomputed=4.64913 -
+C-1356  Blast SDOF           PASS  published=false recomputed=false 
+C-1357  Blast SDOF           PASS  published=0.6 recomputed=0.6 m
+C-1358  Blast SDOF           PASS  published=true recomputed=true 
+C-1359  Blast SDOF           PASS  published=true recomputed=true 
+C-1360  Blast SDOF           PASS  published=0.09 recomputed=0.09 kg
+C-1361  Blast SDOF           PASS  published=1.0586 recomputed=1.05865 -
+C-1362  Blast SDOF           PASS  published=false recomputed=false 
+C-1363  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1364  Blast SDOF           PASS  published=true recomputed=true 
+C-1365  Blast SDOF           PASS  published=true recomputed=true 
+C-1366  Blast SDOF           PASS  published=0.0622 recomputed=0.0622 kg
+C-1367  Blast SDOF           PASS  published=0.5931 recomputed=0.593055 -
+C-1368  Blast SDOF           PASS  published=true recomputed=true 
+C-1369  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1370  Blast SDOF           PASS  published=true recomputed=true 
+C-1371  Blast SDOF           PASS  published=true recomputed=true 
+C-1372  Blast SDOF           PASS  published=0.3135 recomputed=0.3135 kg
+C-1373  Blast SDOF           PASS  published=0.1118 recomputed=0.111778 -
+C-1374  Blast SDOF           PASS  published=true recomputed=true 
+C-1375  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1376  Blast SDOF           PASS  published=true recomputed=true 
+C-1377  Blast SDOF           PASS  published=true recomputed=true 
+C-1378  Blast SDOF           PASS  published=1.0855 recomputed=1.0855 kg
+C-1379  Blast SDOF           PASS  published=0.7153 recomputed=0.715214 -
+C-1380  Blast SDOF           PASS  published=true recomputed=true 
+C-1381  Blast SDOF           PASS  published=4.3743 recomputed=4.3743 -
+C-1382  Blast SDOF           PASS  published=false recomputed=false 
+C-1383  Blast SDOF           PASS  published=0.5 recomputed=0.5 m
+C-1384  Blast SDOF           PASS  published=true recomputed=true 
+C-1385  Blast SDOF           PASS  published=true recomputed=true 
+C-1386  Blast SDOF           PASS  published=1.1136 recomputed=1.1136 kg
+C-1387  Blast SDOF           PASS  published=1.2473 recomputed=1.24882 -
+C-1388  Blast SDOF           PASS  published=false recomputed=false 
+C-1389  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1390  Blast SDOF           PASS  published=true recomputed=true 
+C-1391  Blast SDOF           PASS  published=true recomputed=true 
+C-1392  Blast SDOF           PASS  published=0.0488 recomputed=0.0488 kg
+C-1393  Blast SDOF           PASS  published=1.2352 recomputed=1.23518 -
+C-1394  Blast SDOF           PASS  published=false recomputed=false 
+C-1395  Blast SDOF           PASS  published=2.5904 recomputed=2.59042 -
+C-1396  Blast SDOF           PASS  published=false recomputed=false 
+C-1397  Blast SDOF           PASS  published=7.9793 recomputed=7.97621 -
+C-1398  Blast SDOF           PASS  published=false recomputed=false 
+C-1399  Blast SDOF           PASS  published=0.6 recomputed=0.6 m
+C-1400  Blast SDOF           PASS  published=true recomputed=true 
+C-1401  Blast SDOF           PASS  published=true recomputed=true 
+C-1402  Blast SDOF           PASS  published=0.1079 recomputed=0.1079 kg
+C-1403  Blast SDOF           PASS  published=6.354 recomputed=6.34698 -
+C-1404  Blast SDOF           PASS  published=false recomputed=false 
+C-1405  Blast SDOF           PASS  published=88.7679 recomputed=88.5811 -
+C-1406  Blast SDOF           PASS  published=false recomputed=false 
+C-1407  Blast SDOF           PASS  published=0.5 recomputed=0.5 m
+C-1408  Blast SDOF           PASS  published=true recomputed=true 
+C-1409  Blast SDOF           PASS  published=true recomputed=true 
+C-1410  Blast SDOF           PASS  published=0.0556 recomputed=0.0556 kg
+C-1411  Blast SDOF           PASS  published=6.7845 recomputed=6.7845 -
+C-1412  Blast SDOF           PASS  published=false recomputed=false 
+C-1413  Blast SDOF           PASS  published=0.4 recomputed=0.4 m
+C-1414  Blast SDOF           PASS  published=true recomputed=true 
+C-1415  Blast SDOF           PASS  published=true recomputed=true 
+C-1416  Blast SDOF           PASS  published=0.0207 recomputed=0.0207 kg
+C-1417  Blast SDOF           PASS  published=true recomputed=true 
+C-1418  Blast SDOF           PASS  published=0.0556 recomputed=0.0556 kg
+C-1419  Blast SDOF           PASS  published=0.1505 recomputed=0.1505 kg
+C-1420  Blast SDOF           PASS  published=false recomputed=false 
+C-1421  Blast SDOF           PASS  published=false recomputed=false 
+C-1422  Blast SDOF           PASS  published=true recomputed=true 
+C-1423  Blast SDOF           PASS  published=true recomputed=true 
+C-1424  Blast SDOF           PASS  published=0.09 recomputed=0.09 kg
+C-1425  Blast SDOF           PASS  published=0.2137 recomputed=0.2137 kg
+C-1426  Blast SDOF           PASS  published=false recomputed=false 
+C-1427  Blast SDOF           PASS  published=false recomputed=false 
+C-1428  Blast SDOF           PASS  published=true recomputed=true 
+C-1429  Blast SDOF           PASS  published=true recomputed=true 
+C-1430  Blast SDOF           PASS  published=0.0207 recomputed=0.0207 kg
+C-1431  Blast SDOF           PASS  published=0.0489 recomputed=0.0489 kg
+C-1432  Blast SDOF           PASS  published=false recomputed=false 
+C-1433  Blast SDOF           PASS  published=false recomputed=false 
+C-1434  Blast SDOF           PASS  published=true recomputed=true 
+C-1435  Blast SDOF           PASS  published=true recomputed=true 
+C-1436  Blast SDOF           PASS  published=0.0488 recomputed=0.0488 kg
+C-1437  Blast SDOF           PASS  published=0.2508 recomputed=0.2508 kg
+C-1438  Blast SDOF           PASS  published=false recomputed=false 
+C-1439  Blast SDOF           PASS  published=false recomputed=false 
+C-1440  Blast SDOF           PASS  published=true recomputed=true 
+C-1441  Blast SDOF           PASS  published=true recomputed=true 
+C-1442  Mobility             AXIOM published=0.43 recomputed=- m (step 0.01 m to (OAW max - gap) / 2; contact step 0.05 m; L/C <= 1.8; MMP <= 50 kPa)
+C-1443  Mobility             PASS  published=0.59 recomputed=0.59 m
+C-1444  Mobility             PASS  published=2.7 recomputed=2.7 m
+C-1445  Mobility             PASS  published=false recomputed=false 
+C-1446  Mobility             PASS  published=2.7 recomputed=2.7 m
+C-1447  Mobility             PASS  published=false recomputed=false 
+C-1448  Mobility             PASS  published=2.7 recomputed=2.7 m
+C-1449  Mobility             PASS  published=false recomputed=false 
+C-1450  Mobility             PASS  published=2.75 recomputed=2.75 m
+C-1451  Mobility             PASS  published=false recomputed=false 
+C-1452  Mobility             PASS  published=2.75 recomputed=2.75 m
+C-1453  Mobility             PASS  published=false recomputed=false 
+C-1454  Mobility             PASS  published=2.75 recomputed=2.75 m
+C-1455  Mobility             PASS  published=false recomputed=false 
+C-1456  Mobility             PASS  published=2.8 recomputed=2.8 m
+C-1457  Mobility             PASS  published=false recomputed=false 
+C-1458  Mobility             PASS  published=2.8 recomputed=2.8 m
+C-1459  Mobility             PASS  published=false recomputed=false 
+C-1460  Mobility             PASS  published=2.8 recomputed=2.8 m
+C-1461  Mobility             PASS  published=false recomputed=false 
+C-1462  Mobility             PASS  published=2.85 recomputed=2.85 m
+C-1463  Mobility             PASS  published=false recomputed=false 
+C-1464  Mobility             PASS  published=2.85 recomputed=2.85 m
+C-1465  Mobility             PASS  published=false recomputed=false 
+C-1466  Mobility             PASS  published=2.85 recomputed=2.85 m
+C-1467  Mobility             PASS  published=false recomputed=false 
+C-1468  Mobility             PASS  published=2.9 recomputed=2.9 m
+C-1469  Mobility             PASS  published=false recomputed=false 
+C-1470  Mobility             PASS  published=2.9 recomputed=2.9 m
+C-1471  Mobility             PASS  published=false recomputed=false 
+C-1472  Mobility             PASS  published=2.95 recomputed=2.95 m
+C-1473  Mobility             PASS  published=true recomputed=true 
+C-1474  Mobility             PASS  published=true recomputed=true 
+C-1475  Mobility             PASS  published=false recomputed=false 
+C-1476  Mobility             PASS  published=2.95 recomputed=2.95 m
+C-1477  Mobility             PASS  published=true recomputed=true 
+C-1478  Mobility             PASS  published=true recomputed=true 
+C-1479  Mobility             PASS  published=true recomputed=true 
+C-1480  Mobility             PASS  published=false recomputed=false 
+C-1481  Mobility             PASS  published=2.95 recomputed=2.95 m
+C-1482  Mobility             PASS  published=true recomputed=true 
+C-1483  Mobility             PASS  published=true recomputed=true 
+C-1484  Mobility             PASS  published=true recomputed=true 
+C-1485  Mobility             PASS  published=false recomputed=false 
+C-1486  Mobility             PASS  published=0.57 recomputed=0.57 m
+C-1487  Mobility             PASS  published=2.9 recomputed=2.9 m
+C-1488  Mobility             PASS  published=4638.19 recomputed=4638.19 kg
+C-1489  Mobility             PASS  published=true recomputed=true 
+C-1490  Mobility             PASS  published=true recomputed=true 
+C-1491  Mobility             PASS  published=12.4 recomputed=12.4522 kg
+C-1492  Mobility             PASS  published=true recomputed=true 
+C-1493  Genset and fuel      AXIOM published=9.5 recomputed=- kg/kW (step 0.5 kW from 20 kW)
+C-1494  Genset and fuel      PASS  published=270.75 recomputed=270.75 kg
+C-1495  Genset and fuel      PASS  published=true recomputed=true 
+C-1496  Genset and fuel      PASS  published=1826.1 recomputed=1827.81 W
+C-1497  Genset and fuel      PASS  published=1826 recomputed=1827.81 W
+C-1498  Genset and fuel      PASS  published=true recomputed=true 
+C-1499  Genset and fuel      PASS  published=true recomputed=true 
+C-1500  Battery packaging    PASS  published=145.47 recomputed=145.469 L
+C-1501  Battery packaging    PASS  published=0.65 recomputed=0.65 m
+C-1502  Battery packaging    PASS  published=56.25 recomputed=56.25 L
+C-1503  Battery packaging    PASS  published=-1.941 recomputed=-1.941 m
+C-1504  Battery packaging    AXIOM published=125 recomputed=- Ah (LF125 200.7 x 33.25 x 172.0 mm, 2.39 kg; LF160 173.9 x 53.9 x 153.5 mm, 3.0 kg)
+C-1505  Battery packaging    PASS  published=true recomputed=true 
+C-1506  Battery packaging    PASS  published=25 recomputed=25 cells
+C-1507  Suspension           AXIOM published=795 recomputed=- kg per 127 mm width
+C-1508  Suspension           PASS  published=0.3949 recomputed=0.394897 -
+C-1509  Suspension           PASS  published=6.893 recomputed=6.89288 -
+C-1510  Suspension           PASS  published=39806367 recomputed=3.98064e+07 km
+C-1511  Suspension           PASS  published=240.6 recomputed=240.638 MPa
+C-1512  Transport            PASS  published=4.748 recomputed=4.748 m
+C-1513  Transport            PASS  published=true recomputed=true 
+C-1514  Transport            PASS  published=26.8 recomputed=26.7749 deg
+C-1515  Transport            PASS  published=31.1 recomputed=31.0699 deg
+C-1516  Transport            PASS  published=26.8 recomputed=26.7749 deg
+C-1517  Transport            PASS  published=0.895 recomputed=0.895 m
+C-1518  Stability            AXIOM published=0.3 recomputed=- (grade 0.6)
+C-1519  Stability            PASS  published=4638 recomputed=4638.19 kg
+C-1520  Stability            PASS  published=0.8473 recomputed=0.847311 m
+C-1521  Stability            PASS  published=0.878 recomputed=0.87803 -
+C-1522  Stability            PASS  published=1.562 recomputed=1.56179 -
+C-1523  Stability            PASS  published=0.968 recomputed=0.967767 -
+C-1524  Stability            PASS  published=4638 recomputed=4638.19 kg
+C-1525  Stability            PASS  published=0.8564 recomputed=0.856374 m
+C-1526  Stability            PASS  published=0.867 recomputed=0.867339 -
+C-1527  Stability            PASS  published=1.544 recomputed=1.54396 -
+C-1528  Stability            PASS  published=0.958 recomputed=0.957526 -
+
+D-01  Casualty carriage    OK    Loaded litter at the lower (loading) rail height passes the rear door: lower bed + 300 mm casualty <= sill + door height
+D-02  Mass budget          OK    Module mounts: every utilisation <= 0.8 (bolts, V-plate bearing and punching, seat plate, box, riser, riser joint and welds); hull V-plate local bending: separate check (plate_fe.json module_mount_seats)
+D-03  Mass budget          OK    Rear tow frame: every utilisation <= 0.8 (plan portal, tie bases FIXED (ASSUMED), one eye at 2 W / both at W, 0 / +-10 deg; lug Tables 3.9 / 3.10 and base; lug-to-cap weld; cap bending / wall bearing; cap-to-tie, tie-to-backing and beam-to-tie welds), FIXED and SPRING bases (FINAL PASS); hull rear end plate: plate_fe.json tow_base
+D-04  Mass budget          OK    Rear tow frame analysed for both the FIXED and the SPRING (FE stiffness) base
+D-05  Capsule plates       OK    Every design plate field within small-deflection validity (w/t <= 1.0)
+D-06  Shear mounts         OK    Slip capacity per mount >= 1.25 x 10 g lateral load per mount
+D-07  Mass distribution    OK    No road-wheel lift-off: every static wheel load > 0
+D-08  Suspension           OK    Fixed-to-fixed: every pair of non-joined fixed parts >= 10 mm (ASSUMED assembly / weld-access rule, side view, every station and the frame; published 2D minimum, not re-implemented here)
+D-09  Suspension           OK    Eye gaps: nominal >= 5 mm and worst-case tolerance stack > 0 (no eye-to-plate contact)
+D-10  Suspension           OK    Eye pins at the bearing bore (lower and upper): EN 1993-1-8 Table 3.10 bending / shear / bearing <= 0.8 (published)
+D-11  Suspension           OK    Idler offset rule: station-1 fixed parts >= 10 mm from the idler boss ring and stub axle at the published offset (the smallest clearing 5 mm step is reported and is <= the offset)
+D-12  Suspension           OK    3 g state: no contact of moving or fixed parts with the band (information values, not the 35 mm rule)
+D-13  Suspension           OK    Station selection: lightest passing key of the recorded search at the converged loads (selection.search, not re-run here)
+D-14  Suspension           OK    Track loop: wheel >= 35 mm under the top run at the bump stop; top run outer (with guard) >= 30 mm under the cage bottom frame
+D-15  Suspension           OK    Arm angle <= 35 deg either side of horizontal over the travel
+D-16  Suspension           OK    Coil-over class: stroke to the bump stop <= 150 mm, to 3 g <= 150 mm, eye-to-eye <= 500 mm, l_reb >= 2 stroke + 80 mm dead length
+D-17  Suspension           OK    Spring Wahl shear at the bump stop <= 0.95 x 0.65 Rm (design limit)
+D-18  Suspension           OK    Spring at 3 g: shear <= 0.65 Rm (rule) and length > solid length
+D-19  Suspension           OK    Spring buckling (EN 13906-1 9.3, nu 1): buckling-resistant or s_K >= the deflection at 3 g
+D-20  Suspension           OK    Wheel rate within 0.80 .. 1.50 x the published rate over the travel
+D-21  Suspension           OK    Internal bumper: strain <= 0.60, stress <= 2.5 MPa, fits the spring ID, damper body holds the stroke to 3 g, coil-over force at 3 g <= the eye design force
+D-22  Suspension           OK    Arm utilisation <= 0.8 (x fy / 1.5)
+D-23  Suspension           OK    Pivot: every utilisation <= 0.8, bushing pressure <= 0.75 x allowable
+D-24  Suspension           OK    Spherical eye bearings GE 17 ES: C0 / P0 >= 2 (ASSUMED s0), bearing OD + 2 x 5 mm wall <= 40 mm eye
+D-25  Suspension           OK    Lug, saddle and upper bracket utilisations <= 0.8 (EN 1993-1-8 ch. 7 joint formulas as implemented in suspension_rules.py; to be checked against the standard text)
+D-26  Suspension           OK    Station clearances (structural.py 2D model with the real upper bracket; published minima, not re-implemented in proofs): over the travel rebound .. bump stop band >= 35 mm (whole loop, both wraps, top run) and moving parts >= 15 mm (neighbours incl.); 3 g overload state (reported, outside the rule): moving parts >= 15 mm and no band contact
+D-27  Suspension           OK    Track-module coil-over suspension (design B family) meets every rule at the published loads
+D-28  Energy and battery   OK    Pack energy >= 1.03 x sized energy (108s x selected Ah)
+D-29  Genset and fuel      OK    Firm-field genset balance with hotel and cooling kit >= 1500 W (V4 requirement; was not checked before V4b)
+D-30  Electrical           OK    Fuse rule never falls below 1.25 I (ceiling to standard list, all I up to 320 A)
+D-31  Electrical           OK    Fuse protects cable, IEC 60364-4-43 433.1 I_B <= I_n <= I_z: HV bus (main fuse)
+D-32  Electrical           OK    Fuse protects cable, IEC 60364-4-43 433.1 I_B <= I_n <= I_z: Inverter feed (inverter fuse)
+D-33  Electrical           OK    Fuse protects cable, IEC 60364-4-43 433.1 I_B <= I_n <= I_z: Genset DC (genset fuse)
+D-34  Electrical           OK    Fuse protects cable, IEC 60364-4-43 433.1 I_B <= I_n <= I_z: DC-DC HV in (16 A fuse)
+D-35  Electrical           OK    Fuse protects cable, IEC 60364-4-43 433.1 I_B <= I_n <= I_z: 24 V main (aux main fuse)
+D-36  Electrical           OK    Fuse protects cable, IEC 60364-4-43 433.1 I_B <= I_n <= I_z: Winch 24 V (winch fuse)
+D-37  Overwatch mast       OK    Gimbal stabilisation requirement stated for the full gust slope and residual inside EO narrow half-FOV
+D-38  Overwatch mast       OK    Mast/hull-bounce coupling excluded: mast-up-on-move prohibited by interlock (FM-MST-022)
+D-39  Transport            OK    Container transport rule: mast kit removed (FM-ICD-038); vehicle alone OAH <= 2.280 m
+D-40  Capsule stiffeners   OK    Side-wall stiffener utilisation with DLF 2 <= 0.8 (S355)
+D-41  Capsule stiffeners   OK    Structure-factor allocation closes without drawing on the gross margin
+D-42  Capsule stiffeners   OK    Hatch L stiffener local buckling: flange b_f/t_f <= 0.4 sqrt(E/fy) and web h_w/t_w <= 1.35 sqrt(E/fy) (approx.)
+D-43  Capsule stiffeners   OK    Hatch L stiffener tripping: bracket spacing <= 0.80 m (horizontals) and unbraced verticals <= 0.80 m
+D-44  Battery packaging    OK    Pack fits: required density with rear bay <= assumed lower bound
+D-45  Plate FE cross-check OK    FE validates against Timoshenko clamped square plate within 1 % (w, edge and centre moment, every engine)
+D-46  Plate FE cross-check OK    Every published plate result agrees with FE within 10 %
+D-47  Plate FE cross-check OK    Every design plate field is within small-deflection validity (w/t <= 1.0)
+D-48  Hull local checks (F OK    Hull rear end plate at the tow-frame tie bases (backing + chord): every check <= 0.8 (plate_fe.json tow_base)
+D-49  Hull local checks (F OK    Hull V plate at the module-mount seats (D-49) under the owner's design case (LAT 2 g x gross on one module, kept): with the hull hard points (knee box, bulkheads, tapped blocks) the V plate (box wall + local bending) and every hard-point check <= 0.8 (plate_fe.json module_mount_seats, hull_hard_points)
+D-50  Genset variant       OK    Variant: nominal GP <= 15 kPa
+D-51  Genset variant       OK    Variant: arm angle at full bump <= 35 deg (same arms and coil-overs)
+D-52  Genset variant       OK    Variant: no road-wheel lift-off
+D-53  Genset variant       OK    Variant (17.9 kW set): firm-field genset balance >= 1500 W at the published operating limit (cooling kit shed, cruise <= 9.2 km/h)
+D-54  Front module         OK    Front module: no part of the winch cradle below the deck underside; local ground clearance >= 0.500 m
+D-55  Front module         OK    Winch cradle (channels, top plate, end bolts) under 1.5 x 2 t at the fairlead height, 0 and +-30 deg: utilisation <= 0.8
+D-56  Front module         OK    Module rails and rail-to-hull bolts under the winch-cradle reaction (0 and +-25 deg winch procedure limit, baseline and 265 kg variant): utilisation <= 0.8
+D-57  Front module         OK    Module rails and rail-to-hull bolts under the fairlead pull at 0 and +-25 deg (winch procedure limit, baseline and 265 kg variant): utilisation <= 0.8
+D-58  Front module         OK    Guard welds (front post base, guard rail to post, aft post base) utilisation <= 0.8 (EN 1993-1-8 directional method)
+D-59  Front module         OK    Front module: rails, bolts, adapter flats, deck (inertial), guard members and welds utilisation <= 0.8 (baseline and 265 kg variant; 4 g / 1+2 g / 1+1 g / winch at the fairlead)
+D-60  Winch and tow        OK    Tow eye lug (2 W each): bearing utilisation <= 0.8 and EN 1993-1-8 Type A geometry met
+D-61  Winch and tow        OK    Tow-eye lug weld to the hull plate (2 W each, axial and 30 deg in-plane): utilisation <= 0.8 (EN 1993-1-8 directional method)
+D-62  Winch and tow        OK    Front tow eyes at the rail tips (2 W axial + lateral at 0 and +-10 deg, towing procedure limit): rails and rail-to-hull bolts utilisation <= 0.8
+D-63  Winch and tow        OK    Towing procedure limit (10 deg) within the rail capacity angle of the front tow eyes
+D-64  Transport            OK    OAW 2.210 m <= 2.25 m owner bound (side standoff option i) and passes the 20 ft container door 2.340 m
+D-65  Transport            OK    OAH 2.262 m <= 2.262 m owner bound (roof standoff option ii; 20 ft door 2.280 m with the mast removed)
+D-66  Genset and fuel      OK    Fuel tank internal volume >= 25 L x 1.05 ullage
+D-67  Comms                OK    Fibre fairlead roller radius >= 30 mm (4 x G.657.A2 7.5 mm)
+D-68  Comms                OK    Fibre guide tube bend radius >= 30 mm
+D-69  Comms                OK    Fibre unwinding tension (stationary bobbin, ASSUMED < 0.5 N at 4.17 m/s) below the fibre proof-test load
+D-70  Life support         OK    Exhaust to ventilation intake separation > 3 m
+D-71  Blast SDOF           OK    Kinney-Graham peak incident overpressure validated against measured data (Wang et al. 2022) and the uncertainty factor (max measured/KG rounded up to 0.05) applied to the incident pressure of every SDOF case
+D-72  Blast SDOF           OK    SDOF integrator reproduces DLF 2, I/(m omega) and the elastic-plastic impulse solution within 0.5 %
+D-73  Blast SDOF           OK    Blast thresholds published: moderate-damage and heavy-damage / no-breach charge per element and per face (worst burst distance standoff..3 m), added cases e15_side / f3_side / f3_roof, and a protection statement per face
+D-74  Mobility             OK    Nominal ground pressure <= 15 kPa with >= 3 % margin (FM-SYS-011, V4b rule)
+D-75  Mobility             OK    Baseline target: nominal ground pressure margin >= 8 % to 15 kPa (baseline genset)
+D-76  Mobility             OK    Requirements at the selected design: GP margin >= 8 % to 15 kPa (FM-SYS-011), MMP <= 50 kPa (FM-SYS-012), L/C <= 1.80, OAW = gap + 2 w <= 2.25 m
+D-77  Battery packaging    OK    Rear bay inside the track end (rear extremity unchanged by the bay) and the pack fits 160 Wh/L in the bays
+D-78  Suspension           OK    Wheel end: tyre load <= catalogue capacity at 25 km/h, bearings s0 >= 2 and L10 >= 10 000 km (ASSUMED requirement), spindle <= 0.8 x fy / 1.5
+D-79  Stability            OK    Mast stowed: static tipping >= 30 % side slope and >= 60 % grade (MIL-DTL-62013E para 3.5.15, ASSUMED applicable)
+D-80  Stability            OK    Mast deployed: static tipping >= 30 % side slope and >= 60 % grade (MIL-DTL-62013E para 3.5.15, ASSUMED applicable)
+D-81  Genset variant       OK    Variant pack (packaging-limited) covers its sized energy and FM-SYS-009 40 km contingency
+D-82  Front module         OK    Winch rope procedure limit (25 deg) within the rail capacity angle
+D-83  Front module         OK    Low-profile winch clears the genset skid
+
+1528 claims: 1384 PASS, 0 FAIL, 144 AXIOM (assumed inputs); 83 design-rule checks, 0 FLAG

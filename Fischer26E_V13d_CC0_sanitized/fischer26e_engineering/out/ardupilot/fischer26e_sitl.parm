@@ -1,0 +1,5 @@
+# Fischer 26E SITL overlay — simulator only, never load on an aircraft
+SIM_RATE_HZ,400    # physics step of ardupilot/sim26e.py (4x the 100 Hz loop)
+LOG_DISARMED,0
+ARSPD_TYPE,2    # SITL analog pitot fed by the JSON airspeed
+BATT_MONITOR,4    # SITL analog voltage+current fed by the JSON battery fields

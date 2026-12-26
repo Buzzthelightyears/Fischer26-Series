@@ -1,0 +1,123 @@
+HEURISTIC audit of docs/*.md and 00_README.md for stale headline numbers.
+Current values: gross 4638 kg, battery sized 41.31 kWh -> pack 108s 125 Ah 43.2 kWh (+4.58 %), 38.88 usable, 288.0 kg, hotel 825.0 W (1425.0 W with the cooling kit, genset on), GP 13.8 kPa, MMP 47.9 kPa,
+  genset balance hard/firm/mud 13676/1826/-17134 W (firm >= 1500.0 W), contingency range 41.6 km, stiffeners 116.5 kg, structure factor 1.04
+  x_cg +0.044 m, wheel loads [491.9, 477.9, 463.8, 449.7, 435.7] kg (front -> rear; max 491.9, min 435.7), pitch 0.226 deg nose-down, peak local GP 14.6 kPa, track contact 2.9 m, track-module suspension: 0.345 m trailing arm (33.27 / -10.14 deg), coil-over MR 0.565, 54SiCr6 spring 19.5 x 114 mm x 6.34 coils (tau_k 1042 MPa, util 0.94, compliant True), sprocket raise 0.22 m, genset 28.5 kW / 270.75 kg
+  envelope 4.652 x 2.21 x 2.262 m, clearance 0.5 m, genset 28.5 kW, ranges 45.8/23.7/13.4 km (reserve 34.3), cruise 11.85/23.7/42.66 kW, sensor 6.262 m
+  V5: track 0.57 x 2.9 m (OAL 4.652 m, OAW 2.21 m, OAH 2.262 m), GP margin 8.25 % (target 8.0 %, met True), suspension 267.905 kg (arms 95.72, coil-overs 99.41, pivots 72.775), front-module rails RHS 90x190x4 (delta 5.819 kg), front module guard+deck 56.4 kg (deck 6 mm), front-module max utilisation 0.7926, tow-eye rails 0.7444, winch cradle 80x40x8 channels 26.304 kg (util 0.7868), cage standoff side/roof/end 0.6/0.5/0.4 m, approach angle 52.0 deg (CAD V5 40.3)
+  V5 MASS RECOVERY: spring rule tau_k <= 0.65 Rm (Rm 1700 MPa) = 1105 MPa, spring tau_k 1042 MPa (util 0.943); rails RHS 90x190x4 (governing baseline tow+10, util 0.7444); towing procedure limit 10 deg (rail capacity 11.1 deg); winch rails at 0 / +-25 deg; track contact 2.9 m (L/C 1.768, steps 2.95 m 9.66 %, 2.90 m 8.25 %, 2.85 m 6.78 %)
+  V5 MARGINS: spring tau_k 1042 MPa vs design limit 1049.75 MPa (0.95 x rule, util 0.9927); wheel rate 0.8868..1.1035 x (floor 0.8); bushing util 0.675 (<= 0.75); wheel-to-top-run 64.3 mm, band-to-beam 39.3 mm (>= 35); sprocket raise 0.22 m
+  V5 blast: uncertainty factor 1.30; Protection limit (SDOF screening, UFC 3-340-02 moderate-damage limits, incident pressure x 1.30 model-uncertainty factor, every burst distance at or beyond the cage): roof plate fields survive 1.11 kg TNT eq. at the 0.50 m roof cage standoff (threat 1.5 kg); side-wall plate fields survive 0.09 kg at the 0.60 m side standoff (threat 0.5 kg); end-wall and rear-door fields survive 0.049 kg at the 0.40 m end standoff (threat 0.5 kg). Larger FPV HE warheads take the plates beyond the moderate-damage limits (deformation beyond moderate damage; this SDOF cannot say whether a plate ruptures). Stiffeners: roof 0.056 kg, side 0.108 kg, front end wall 0.021 kg; the roof stiffeners are weaker than the roof plates (face limit 0.056 kg), the end stiffeners are weaker than the end plates (face limit 0.021 kg).
+  V5 FINAL protection statement, roof: Roof (8 mm Armox 600T, 7 transverse stiffeners, roof cage standoff 0.50 m), SDOF screening with the incident pressure x 1.30 and the worst burst distance from the cage out to 3 m. Largest charge survived without exceeding moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg): 0.056 kg TNT eq. (plate fields 1.11 kg, stiffeners 0.056 kg). Largest charge survived without exceeding the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg): 0.15 kg TNT eq. (plate fields 1.71 kg, stiffeners 0.15 kg). Reference threat 1.5 kg FPV HE top attack on the roof cage (1.5 kg at 0.50 m): plate fields beyond moderate damage but within the no-breach threshold; stiffeners beyond the no-breach threshold. 3 kg TNT eq. on the roof cage, 0.50 m: beyond the no-breach threshold. This is an SDOF screening model, not a test: it does not predict fracture of the Armox 600T (a low-elongation armour steel), of the welds or of the fasteners, ignores fragments, and the damage thresholds are approximate (PDC-TR 06-08 / UFC 3-340-02 response categories).
+  V5 FINAL protection statement, sides: Side walls (6 mm Armox 600T, T and hatch-frame stiffeners, side cage standoff 0.60 m), SDOF screening with the incident pressure x 1.30 and the worst burst distance from the cage out to 3 m. Largest charge survived without exceeding moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg): 0.090 kg TNT eq. (plate fields 0.090 kg, stiffeners 0.11 kg). Largest charge survived without exceeding the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg): 0.21 kg TNT eq. (plate fields 0.21 kg, stiffeners 0.36 kg). Reference threat 0.5 kg at the side cage (0.5 kg at 0.60 m): beyond the no-breach threshold. 1.5 kg FPV HE (TNT eq.) at the side cage, 0.60 m: beyond the no-breach threshold. 3 kg TNT eq. at the side cage, 0.60 m: beyond the no-breach threshold. This is an SDOF screening model, not a test: it does not predict fracture of the Armox 600T (a low-elongation armour steel), of the welds or of the fasteners, ignores fragments, and the damage thresholds are approximate (PDC-TR 06-08 / UFC 3-340-02 response categories).
+  V5 FINAL protection statement, ends: End walls (front and rear, 6 mm Armox 600T, front end-wall stiffener, end cage standoff 0.40 m), SDOF screening with the incident pressure x 1.30 and the worst burst distance from the cage out to 3 m. Largest charge survived without exceeding moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg): 0.021 kg TNT eq. (plate fields 0.062 kg, stiffeners 0.021 kg). Largest charge survived without exceeding the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg): 0.049 kg TNT eq. (plate fields 0.42 kg, stiffeners 0.049 kg). Reference threat 0.5 kg at the end cage (0.5 kg at 0.40 m): beyond the no-breach threshold. This is an SDOF screening model, not a test: it does not predict fracture of the Armox 600T (a low-elongation armour steel), of the welds or of the fasteners, ignores fragments, and the damage thresholds are approximate (PDC-TR 06-08 / UFC 3-340-02 response categories).
+  V5 FINAL protection statement, rear_door: Rear door (6 mm effective, latched edges, end cage standoff 0.40 m), SDOF screening with the incident pressure x 1.30 and the worst burst distance from the cage out to 3 m. Largest charge survived without exceeding moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg): 0.049 kg TNT eq. (plate fields 0.049 kg). Largest charge survived without exceeding the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg): 0.25 kg TNT eq. (plate fields 0.25 kg). Reference threat 0.5 kg at the end cage (0.5 kg at 0.40 m): beyond the no-breach threshold. This is an SDOF screening model, not a test: it does not predict fracture of the Armox 600T (a low-elongation armour steel), of the welds or of the fasteners, ignores fragments, and the damage thresholds are approximate (PDC-TR 06-08 / UFC 3-340-02 response categories).
+  V5 variant genset_265kg_variant: gross 4632 kg, GP 13.7 kPa, x_cg +0.042 m, peak wheel 489.8 kg, arm -10.06 deg, spring util 0.943, firm balance -8214 W with kit / -7562 W kit shed; operating limit: with the 17.9 kW catalogue set: cooling kit shed, firm-field cruise <= 9.2 km/h (1590.7 W)
+
+docs/01_System_Requirements_Specification.md:89: tow / winch angle: found 26.8 deg (current 10 deg)
+    | FM-SYS-005 | The vehicle shall negotiate a 400 mm vertical step and an 800 mm trench. | DI, T-MOB-03/04. No calculation supports this; geometry only (500 mm clearance, also under the front module (FM-SYS-144); 2.90 m c
+docs/01_System_Requirements_Specification.md:156: genset power: found 17.9 kW (current 11.85 kW)
+    | FM-SYS-043 | Cell air temperature shall be held between 10 °C and 40 °C: heating by litter heating pads plus filtered ventilation; cooling by the hot-weather cooling kit (doc 06 section 2a), which runs only while the g
+docs/01_System_Requirements_Specification.md:168: overall width: found 2250 mm (current 2210 mm)
+    | FM-SYS-054 | (V5) Overall width shall not exceed 2.25 m and overall height (mast kit removed) shall not exceed 2.262 m. | OAW 2.210 m (track outer faces 1.64 + 0.57 m; side cage 2.162 m), OAH 2.262 m (roof cage standof
+docs/01_System_Requirements_Specification.md:168: overall height: found 2250 mm (current 2262 mm)
+    | FM-SYS-054 | (V5) Overall width shall not exceed 2.25 m and overall height (mast kit removed) shall not exceed 2.262 m. | OAW 2.210 m (track outer faces 1.64 + 0.57 m; side cage 2.162 m), OAH 2.262 m (roof cage standof
+docs/01_System_Requirements_Specification.md:284: overall width: found 2250 mm (current 2210 mm)
+    3. FPV HE protection limit (FM-SYS-028): no face meets moderate damage against its reference threat; at the no-breach threshold only the roof plate fields survive 1.5 kg (the roof stiffeners do not), and the side walls, 
+docs/01_System_Requirements_Specification.md:284: overall width: found 2262 mm (current 2210 mm)
+    3. FPV HE protection limit (FM-SYS-028): no face meets moderate damage against its reference threat; at the no-breach threshold only the roof plate fields survive 1.5 kg (the roof stiffeners do not), and the side walls, 
+docs/01_System_Requirements_Specification.md:294: cruise power: found 17.9 kW (current 11.85 kW)
+    13. Cell air temperature (FM-SYS-043): cooling exists only while the genset runs, and not on firm-field cruise with the 17.9 kW variant set. The 39.5 °C at +45 °C ambient is a steady-state, sensible-heat calculation with
+docs/02_Capsule_Structure_and_Armour.md:211: spring stress: found 400 MPa (current 1042 MPa)
+    | Pin diameter, single shear at 400 MPa | 8.3 mm | |
+docs/03_Chassis_Suspension_and_Running_Gear.md:30: track contact length: found 1640 mm (current 2900 mm)
+    | Track width / contact length / centres | 570 / 2900 / 1640 mm (L/C 1.768); inner gap between the bands 1070 mm (held) | `vehicle`, `performance.length_to_centres`, `chassis.track_inner_gap_m` |
+docs/03_Chassis_Suspension_and_Running_Gear.md:69: road-wheel load: found 239.9 kg (current 491.9 kg)
+    | Road wheels | 239.9  kg| 10 x 23.991 kg: A356 hub 6.026 kg + press-on tyre 17.965 kg (rubber 10.191, steel band 7.774), D 360 x 199 mm; CALCULATED: rubber annulus D 360 / 270 x 199 mm at 1150 kg/m3 + steel base band 6 
+docs/03_Chassis_Suspension_and_Running_Gear.md:74: suspension masses: found 26.791 kg (current 95.72 kg)
+    | Suspension stations | 267.9  kg| 10 x 26.791 kg coil-over station (arm, saddle, lug, spring, damper, spherical bearings, pins, upper bracket, pivot) | SIZED (structural.py suspension) |
+docs/03_Chassis_Suspension_and_Running_Gear.md:81: structure factor allowance: found 64.3 kg (current 27.2 kg)
+    | Fasteners and welds allowance | 64.3  kg| 5 % of the itemised lines other than the bands (1285.7 kg): fasteners, welds, small brackets | ASSUMED |
+docs/03_Chassis_Suspension_and_Running_Gear.md:96: road arm: found 480 mm (current 345 mm)
+    | V4 transverse torsion bars, 0.48 m road arms | replaced in V5 | the bars crossed the hull under the capsule and split the battery bays |
+docs/03_Chassis_Suspension_and_Running_Gear.md:96: torsion spring (retired): found 480 mm (current retired mm)
+    | V4 transverse torsion bars, 0.48 m road arms | replaced in V5 | the bars crossed the hull under the capsule and split the battery bays |
+docs/03_Chassis_Suspension_and_Running_Gear.md:115: coil spring: found 150 mm (current 19.5 mm)
+    | Coil-over class | stroke <= 150 mm, eye-to-eye <= 500 mm (long-travel motorcycle / ATV class, ASSUMED) | `damper.class_` |
+docs/03_Chassis_Suspension_and_Running_Gear.md:185: spring stress: found 1102.9 MPa (current 1042 MPa)
+    | Corrected shear tau_k at the bump stop / at 3 g | 1042.0 / 1102.9 MPa |
+docs/03_Chassis_Suspension_and_Running_Gear.md:198: coil spring: found 150 mm (current 19.5 mm)
+    `chassis.suspension.damper`: long-travel motorcycle / ATV coil-over damper, ASSUMED (stroke <= 150 mm, eye-to-eye <= 500 mm); 2.5 kg each. No part is selected.
+docs/03_Chassis_Suspension_and_Running_Gear.md:264: sprocket raise: found 64.3 mm (current 220 mm)
+    | Wheel top to the top run at the bump stop | 64.3 mm | >= 35 mm |
+docs/03_Chassis_Suspension_and_Running_Gear.md:271: coil spring: found 5 mm (current 19.5 mm)
+    Selection (`chassis.suspension.selection.search`): raise: the smallest 10 mm step at or above the wheel-rule raise at which a compliant station exists; station: the lightest compliant key (L, f, e, alpha, dz) and spring 
+docs/03_Chassis_Suspension_and_Running_Gear.md:276: structure factor allowance: found 1.5 kg (current 27.2 kg)
+    | Arm fittings (ASSUMED allowance) | 1.500  kg|
+docs/03_Chassis_Suspension_and_Running_Gear.md:339: battery mass: found 154.67 kg (current 288 kg)
+    | Battery, rear bay (58 of 108 cells) | 154.67  kg| -1.616 | -249.94 |
+docs/03_Chassis_Suspension_and_Running_Gear.md:374: genset power: found 17.9 kW (current 11.85 kW)
+    **FM-CHS-019** (V5 final) With the 265 kg / 17.9 kW genset variant the vehicle shall stay within 15 kPa nominal ground pressure, the 35 deg arm angle, the spring stress design limit and no wheel lift-off on the baseline 
+docs/04_Powertrain_and_Electrical.md:235: genset adapter bars: found 33 kg (current 8 kg)
+    Front module masses (`bom.csv`): genset 270.75 kg (ASSUMED), adapter flats 8 kg, fuel system and 25 L fuel 33 kg, winch 35 kg on a 26.3 kg cradle, cooling kit 14 kg, FPV net cover 10 kg, genset guard and deck 56.4 kg, on
+docs/04_Powertrain_and_Electrical.md:235: winch cradle: found 14 kg (current 26.304 kg)
+    Front module masses (`bom.csv`): genset 270.75 kg (ASSUMED), adapter flats 8 kg, fuel system and 25 L fuel 33 kg, winch 35 kg on a 26.3 kg cradle, cooling kit 14 kg, FPV net cover 10 kg, genset guard and deck 56.4 kg, on
+docs/04_Powertrain_and_Electrical.md:235: winch cradle: found 10 kg (current 26.304 kg)
+    Front module masses (`bom.csv`): genset 270.75 kg (ASSUMED), adapter flats 8 kg, fuel system and 25 L fuel 33 kg, winch 35 kg on a 26.3 kg cradle, cooling kit 14 kg, FPV net cover 10 kg, genset guard and deck 56.4 kg, on
+docs/04_Powertrain_and_Electrical.md:243: genset power: found 17.9 kW (current 11.85 kW)
+    Variant `genset_265kg_variant` (`spec.json` `variants`, `electrical.json` `variant_genset_balance`): a 265 kg, 17.9 kW catalogue-class set (for example Fischer Panda AGT-DC 18000; fits 870 x 540 x 675 mm) at the same pos
+docs/04_Powertrain_and_Electrical.md:255: genset power: found 28.13 kW (current 11.85 kW)
+    | Genset needed for +1500 W at 15 km/h with the kit | 28.5 kW meets it (genset rule) | 28.13 kW |
+docs/04_Powertrain_and_Electrical.md:259: genset power: found 17.9 kW (current 11.85 kW)
+    Operating limit (`variant_genset_balance.operating_limit`): with the 17.9 kW catalogue set: cooling kit shed, firm-field cruise <= 9.2 km/h; at the limit the balance is +1590.7 W (>= 1500 W: yes). Basis: traction power o
+docs/04_Powertrain_and_Electrical.md:261: genset power: found 17.9 kW (current 11.85 kW)
+    **FM-ELE-029** (V5, re-baseline) The genset procurement requirement shall stay at 28.5 kW or more (`variant_genset_balance.procurement_gen_kw_min`, the genset-rule rating rounded). If a 17.9 kW catalogue set (up to 265 k
+docs/05_Control_Autonomy_and_Communications.md:179: genset power: found 17.9 kW (current 11.85 kW)
+    | FM-SW-019 | (V5) When the genset fitted is configured as the 17.9 kW variant set (doc 04 FM-ELE-029), the VC shall shed the cooling kit whenever the genset runs on firm-field cruise and shall limit the cruise speed com
+docs/07_Standoff_Cage.md:27: overall height: found 2210 mm (current 2262 mm)
+    | Cage envelope (L x W x H) | 3.362 / 2.162 / 1.562 m; width 0.962 m capsule + 2 x 0.60 m; top at 2.262 m above ground = OAH. The overall width of the vehicle is 2.210 m, set by the track outer faces | `cage.envelope_m`,
+docs/07_Standoff_Cage.md:28: overall width: found 2250 mm (current 2210 mm)
+    | Owner bounds | OAW <= 2.25 m, OAH <= 2.262 m (D-51, D-52); OAH is at its bound | `params.cage_oaw_max_m`, `cage_oah_max_m` |
+docs/07_Standoff_Cage.md:28: overall width: found 2262 mm (current 2210 mm)
+    | Owner bounds | OAW <= 2.25 m, OAH <= 2.262 m (D-51, D-52); OAH is at its bound | `params.cage_oaw_max_m`, `cage_oah_max_m` |
+docs/07_Standoff_Cage.md:129: spring stress: found 300 MPa (current 1042 MPa)
+    | Double-shear capacity, 12 mm pin at 300 MPa | 67.9 kN |
+docs/09_Interface_Control_Document.md:18: sprocket raise: found 120 mm (current 220 mm)
+    V5 final changes in this document (re-baseline): track 0.57 x 2.90 m on 1.64 m centres; suspension design B inside the bolt-on track modules (doc 03 section 3); sprocket/idler raised 0.22 m, idler 120 mm forward of the s
+docs/09_Interface_Control_Document.md:28: stiffener mass: found 180 kg (current 116.5 kg)
+    | Capsule: armour 707.8 kg (structure factor 1.04) + explicit S355 stiffeners 116.5 kg + fit-out 180.0 kg; 1.00 m internal height | 1004.3 kg (mount and lifting loads use 1004.5 kg, `capsule.mounts.m_capsule_kg`) | prote
+docs/09_Interface_Control_Document.md:30: genset adapter bars: found 33 kg (current 8 kg)
+    | Genset module: genset 270.75 kg, 28.5 kW, ASSUMED (genset rule; no unit selected; may not exist in the envelope) + 2 S355 adapter flats 8 kg + fuel system and fuel 33 kg | 311.75 kg | sacrificial, front module ahead of
+docs/09_Interface_Control_Document.md:34: winch cradle: found 61.3 kg (current 26.304 kg)
+    | Winch module (2 t low-profile winch, 30 m rope, fairleads, ground anchor stake kit) 35 kg + winch cradle 26.3 kg | 61.3 kg | front module, on the cradle between the module rails |
+docs/09_Interface_Control_Document.md:98: genset power: found 17.9 kW (current 11.85 kW)
+    | FM-ICD-012c | **Operating limit with the 17.9 kW / 265 kg variant set** (`electrical.json` `variant_genset_balance.operating_limit`): with the 17.9 kW catalogue set: cooling kit shed, firm-field cruise <= 9.2 km/h; bal
+docs/10_Test_and_Acceptance_Plan.md:194: overall width: found 2262 mm (current 2210 mm)
+    | T-MASS-01 | Static wheel-load and CG weigh: (a) four platform scales, gross mass and splits; (b) wheel-load pads under each road wheel: load per station; (c) inclinometer on the capsule roof and hull height at the fron
+docs/10_Test_and_Acceptance_Plan.md:194: overall width: found 2250 mm (current 2210 mm)
+    | T-MASS-01 | Static wheel-load and CG weigh: (a) four platform scales, gross mass and splits; (b) wheel-load pads under each road wheel: load per station; (c) inclinometer on the capsule roof and hull height at the fron
+docs/10_Test_and_Acceptance_Plan.md:194: overall height: found 2250 mm (current 2262 mm)
+    | T-MASS-01 | Static wheel-load and CG weigh: (a) four platform scales, gross mass and splits; (b) wheel-load pads under each road wheel: load per station; (c) inclinometer on the capsule roof and hull height at the fron
+docs/10_Test_and_Acceptance_Plan.md:291: road-wheel load: found 492 kg (current 491.9 kg)
+    | T-RW-01 | **Road-wheel load test.** Two production road wheels (A356 hub, press-on tyre, 2 x SKF 32009 X, spindle) on a wheel test rig: (a) static load to the catalogue rolling capacity 1246 kg and to the 3 g design lo
+docs/11_Manufacturing_and_Assembly.md:18: sprocket raise: found 120 mm (current 220 mm)
+    V5 final changes (re-baseline): the track modules carry design-B suspension stations (steps 3.9c, 3.9d), press-on-tyre road wheels with taper-roller hub bearings (3.9d), and are carried on bolted module-to-hull mounts th
+docs/11_Manufacturing_and_Assembly.md:113: suspension masses: found 26.791 kg (current 95.72 kg)
+    | FM-MFG-027 | Mass report: capsule weighed alone; chassis lines weighed where possible against `spec.json` `chassis.lines` (one suspension station 26.791 kg, one road wheel 23.99 kg, one module mount 7.988 kg, rear tow 
+docs/11_Manufacturing_and_Assembly.md:113: suspension masses: found 23.99 kg (current 95.72 kg)
+    | FM-MFG-027 | Mass report: capsule weighed alone; chassis lines weighed where possible against `spec.json` `chassis.lines` (one suspension station 26.791 kg, one road wheel 23.99 kg, one module mount 7.988 kg, rear tow 
+docs/12_Safety_and_Hazard_Log.md:43: genset power: found 17.9 kW (current 11.85 kW)
+    | FM-HAZ-09 | Hypothermia or hyperthermia of casualty in the cell | Heating or ventilation failure; -30 °C or +50 °C ambient; cooling kit off (genset stopped in the silent zone, genset lost, kit failed, or kit shed under
+docs/12_Safety_and_Hazard_Log.md:68: genset power: found 17.9 kW (current 11.85 kW)
+    | FM-HAZ-35 | Variant genset (17.9 kW / 265 kg) run without its operating limit: on firm-field cruise at 15 km/h the genset balance is negative (-8214 W with the cooling kit, -7562 W without), so the battery drains on th
+docs/13_Threat_Warning_and_Evasion.md:79: stiffener mass: found 1.5 kg (current 116.5 kg)
+    | Roof (8 mm, 7 stiffeners, 0.50 m cage standoff) | 1.5 kg top attack on the roof cage | 0.15 (plates 1.71, stiffeners 0.15) | plates within no-breach; stiffeners beyond |
+docs/16_Overwatch_Mast_and_Fischer26E-LE_Gimbal.md:42: structure factor allowance: found 2.3 kg (current 27.2 kg)
+    | Stub post | **500 mm**, 100 x 3 mm 6061-T6 (stub section equals the mast base section), flange-bolted to the 8 mm capsule roof between two roof stiffeners (doc 09 FM-ICD-037); top at 2.262 m, the cage roof plane (`geom
+docs/17_Blast_Response_Screening.md:356: stiffener mass: found 7.7 kg (current 116.5 kg)
+    | Roof stiffeners 3 x (105 x 4 + 30 x 5) at 0.625 m to 7 x (60 x 4 + 40 x 4) at 0.3125 m | Roof plate field 8.98 deg (V5 first pass, 1.5 kg at 1.0 m) to 1.11 kg moderate / 1.71 kg no breach | Roof stiffeners 12.08 to 19.
+docs/17_Blast_Response_Screening.md:359: overall height: found 2280 mm (current 2262 mm)
+    | Roof cage standoff above 0.50 m | not computed | not computed | Not possible within OAH <= 2.262 m (20 ft door 2.280 m, clearance 0.018 m) |
+00_README.md:172: sprocket raise: found 120 mm (current 220 mm)
+    Tracked hybrid-electric; 2 NATO litters stacked in an armoured capsule (internal 2500 x 900 x 1000 mm; 6 mm Armox 600T walls, 8 mm roof, 10 mm UHMWPE liner; S355 stiffeners outside the armour); aluminium slat cage with s
+
+53 suspected stale mentions (heuristic; review each by hand).

@@ -1,0 +1,652 @@
+{
+  "deps": {
+    "aj": [
+      "fcs",
+      "nav",
+      "ops",
+      "pd",
+      "relay",
+      "sd",
+      "sys"
+    ],
+    "ardu": [
+      "dyn",
+      "fcs",
+      "modes",
+      "nav",
+      "ops",
+      "pd",
+      "prop",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "cell": [
+      "env",
+      "flutter",
+      "ops",
+      "pd",
+      "relay",
+      "sd",
+      "sys"
+    ],
+    "cost": [
+      "aj",
+      "cell",
+      "ftp",
+      "mfg",
+      "ops",
+      "pd",
+      "sd"
+    ],
+    "dwg": [
+      "lam",
+      "loft",
+      "pd",
+      "sd"
+    ],
+    "dyn": [
+      "isr",
+      "pd",
+      "sd"
+    ],
+    "env": [
+      "install",
+      "pd",
+      "sd"
+    ],
+    "fcs": [
+      "dyn",
+      "env",
+      "flutter",
+      "isr",
+      "pd",
+      "prop",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "flutter": [
+      "lam",
+      "pd",
+      "sd"
+    ],
+    "ftp": [
+      "flutter",
+      "lam",
+      "modes",
+      "nav",
+      "ops",
+      "pd",
+      "rec",
+      "sd",
+      "sys",
+      "wind"
+    ],
+    "gcs": [
+      "aj",
+      "icd",
+      "modes",
+      "nav",
+      "ops",
+      "pd",
+      "sd",
+      "sys"
+    ],
+    "hard": [
+      "aj",
+      "isr",
+      "modes",
+      "nav",
+      "pd",
+      "relay",
+      "ro",
+      "sd",
+      "sys"
+    ],
+    "icd": [
+      "ardu",
+      "install",
+      "modes",
+      "nav",
+      "ops",
+      "pd",
+      "rec",
+      "relay",
+      "sd",
+      "sys"
+    ],
+    "install": [
+      "lam",
+      "pd",
+      "prop",
+      "sd"
+    ],
+    "isr": [
+      "pd",
+      "sd"
+    ],
+    "lam": [
+      "pd",
+      "sd"
+    ],
+    "loft": [
+      "env",
+      "install",
+      "pd",
+      "prop",
+      "rec",
+      "sd"
+    ],
+    "mass": [
+      "pd",
+      "sd"
+    ],
+    "mfg": [
+      "dyn",
+      "env",
+      "flutter",
+      "install",
+      "isr",
+      "lam",
+      "loft",
+      "ops",
+      "pd",
+      "prop",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "modes": [
+      "fcs",
+      "nav",
+      "ops",
+      "pd",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "nav": [
+      "fcs",
+      "isr",
+      "ops",
+      "pd",
+      "rec",
+      "relay",
+      "sd",
+      "sys"
+    ],
+    "ops": [
+      "env",
+      "pd",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "pd": [],
+    "prop": [
+      "pd",
+      "sd"
+    ],
+    "rec": [
+      "pd",
+      "sd"
+    ],
+    "relay": [
+      "ops",
+      "pd",
+      "sys"
+    ],
+    "ro": [
+      "env",
+      "isr",
+      "mfg",
+      "ops",
+      "pd",
+      "rec",
+      "relay",
+      "sd",
+      "sys"
+    ],
+    "sd": [
+      "pd"
+    ],
+    "sig": [
+      "pd",
+      "sd"
+    ],
+    "sora": [
+      "ftp",
+      "ops",
+      "pd",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "sys": [
+      "pd",
+      "sd"
+    ],
+    "wind": [
+      "ops",
+      "pd",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "wire": [
+      "ardu",
+      "icd",
+      "loft",
+      "pd",
+      "sys"
+    ]
+  },
+  "failures": [],
+  "modules": {
+    "aj": {
+      "bytes": 20845,
+      "file": "fischer26e_aj.py",
+      "seconds": 74.478,
+      "selfcheck": "PASS",
+      "sha256": "64af47227853b4bef5e163053825933b05852bc920e67d0a32cf77899c23fa50",
+      "source_mtime": 1793571890.0,
+      "status": "OK",
+      "stdout": "out/build/aj.stdout.txt"
+    },
+    "ardu": {
+      "bytes": 7239,
+      "file": "fischer26e_ardu.py",
+      "seconds": 71.831,
+      "selfcheck": "PASS",
+      "sha256": "0e5f0b15a2fd8f5d00a925734f69c05cb1820ba4d7d1ad152ca33a57aa8ce6dd",
+      "source_mtime": 1793555694.0,
+      "status": "OK",
+      "stdout": "out/build/ardu.stdout.txt"
+    },
+    "cell": {
+      "bytes": 14085,
+      "file": "fischer26e_cell.py",
+      "seconds": 63.141,
+      "selfcheck": "PASS",
+      "sha256": "58f12a17572d5525e0a112a2103eaef1ecb45b79f42cf06e18a875a22b1ea462",
+      "source_mtime": 1793609061.0,
+      "status": "OK",
+      "stdout": "out/build/cell.stdout.txt"
+    },
+    "cost": {
+      "bytes": 6001,
+      "file": "fischer26e_cost.py",
+      "seconds": 81.03,
+      "selfcheck": "PASS",
+      "sha256": "972e43cb1393bf81238878904ba9f16b18d42539448cf6847f7996189495e606",
+      "source_mtime": 1793698890.7681658,
+      "status": "OK",
+      "stdout": "out/build/cost.stdout.txt"
+    },
+    "dwg": {
+      "bytes": 3046,
+      "file": "fischer26e_dwg.py",
+      "seconds": 36.918,
+      "selfcheck": "PASS",
+      "sha256": "b8d306b7316e22742fb242ebca67028fc4eb528dd6d54829396d26143735ccc6",
+      "source_mtime": 1793698905.089906,
+      "status": "OK",
+      "stdout": "out/build/dwg.stdout.txt"
+    },
+    "dyn": {
+      "bytes": 29957,
+      "file": "fischer26e_dyn.py",
+      "seconds": 13.722,
+      "selfcheck": "PASS",
+      "sha256": "4e666cf87d00c4bbbb90b21b00f9b91b365ca23e37a5f9105467e14a62c0ba3f",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/dyn.stdout.txt"
+    },
+    "env": {
+      "bytes": 38925,
+      "file": "fischer26e_env.py",
+      "seconds": 21.936,
+      "selfcheck": "PASS",
+      "sha256": "24884de5b73188f57310be502e630968922b1956ea640f11d2ac3f5c72d5f826",
+      "source_mtime": 1793698863.6171477,
+      "status": "OK",
+      "stdout": "out/build/env.stdout.txt"
+    },
+    "fcs": {
+      "bytes": 51048,
+      "file": "fischer26e_fcs.py",
+      "seconds": 66.342,
+      "selfcheck": "PASS",
+      "sha256": "fa5bed251c4f821277fc4b04b9712b2deed44127c561534a81911b3f8dce7933",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/fcs.stdout.txt"
+    },
+    "flutter": {
+      "bytes": 23217,
+      "file": "fischer26e_flutter.py",
+      "seconds": 20.744,
+      "selfcheck": "PASS",
+      "sha256": "145623082ef6635e10459d1551d4f035f5d55ca53c22a8342fa6948e51694242",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/flutter.stdout.txt"
+    },
+    "ftp": {
+      "bytes": 9854,
+      "file": "fischer26e_ftp.py",
+      "seconds": 79.624,
+      "selfcheck": "PASS",
+      "sha256": "9940dc2fa30e36f5d7f9818d861de5fb255f1124f772db7313627db5408dd2f1",
+      "source_mtime": 1793556646.0,
+      "status": "OK",
+      "stdout": "out/build/ftp.stdout.txt"
+    },
+    "gcs": {
+      "bytes": 6899,
+      "file": "fischer26e_gcs.py",
+      "seconds": 72.258,
+      "selfcheck": "PASS",
+      "sha256": "2faabe7873aa9ac6bc0dadf89194d7fce3af310a876c38a64ccd8a25147d9c9a",
+      "source_mtime": 1793698890.7605276,
+      "status": "OK",
+      "stdout": "out/build/gcs.stdout.txt"
+    },
+    "hard": {
+      "bytes": 13876,
+      "file": "fischer26e_hard.py",
+      "seconds": 105.838,
+      "selfcheck": "PASS",
+      "sha256": "71e6bf69492e964719a74edcf24cd92769481e646bedf8d44af2a413ecc11a6e",
+      "source_mtime": 1793598001.0,
+      "status": "OK",
+      "stdout": "out/build/hard.stdout.txt"
+    },
+    "icd": {
+      "bytes": 9044,
+      "file": "fischer26e_icd.py",
+      "seconds": 71.79,
+      "selfcheck": "PASS",
+      "sha256": "fce1cb790f9ea7681d57c1f4177f7c4c015ba6cb49fbde87d8b9d2ad862ab41c",
+      "source_mtime": 1793572013.0,
+      "status": "OK",
+      "stdout": "out/build/icd.stdout.txt"
+    },
+    "install": {
+      "bytes": 30760,
+      "file": "fischer26e_install.py",
+      "seconds": 20.513,
+      "selfcheck": "PASS",
+      "sha256": "4f28456ee3c03488d1a151466fb533ff8a92831905c82e78483c746fcae25486",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/install.stdout.txt"
+    },
+    "isr": {
+      "bytes": 35816,
+      "file": "fischer26e_isr.py",
+      "seconds": 22.657,
+      "selfcheck": "PASS",
+      "sha256": "f8d1f3a3b7ad087103a3043481d90ae53c570c4c2dcc59e63415fe857b350efb",
+      "source_mtime": 1793698878.2387881,
+      "status": "OK",
+      "stdout": "out/build/isr.stdout.txt"
+    },
+    "lam": {
+      "bytes": 43457,
+      "file": "fischer26e_lam.py",
+      "seconds": 4.683,
+      "selfcheck": "PASS",
+      "sha256": "fca92acecdbd5308a18410041be82f25951f832fd5ba7e28acd6369937685f5b",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/lam.stdout.txt"
+    },
+    "loft": {
+      "bytes": 29779,
+      "file": "fischer26e_loft.py",
+      "seconds": 36.869,
+      "selfcheck": "PASS",
+      "sha256": "4a496fa23497c6368038b77cdb048bc377b9be11a4027da0dfe335c1812f2d45",
+      "source_mtime": 1793698905.0994473,
+      "status": "OK",
+      "stdout": "out/build/loft.stdout.txt"
+    },
+    "mass": {
+      "bytes": 38538,
+      "file": "fischer26e_mass.py",
+      "seconds": 62.446,
+      "selfcheck": "PASS",
+      "sha256": "7c638fb4ec6cbcc95e3088dbdb7ae51119dad43c59a7fec59e8b5cdbbfaad3ec",
+      "source_mtime": 1793698890.7666416,
+      "status": "OK",
+      "stdout": "out/build/mass.stdout.txt"
+    },
+    "mfg": {
+      "bytes": 59012,
+      "file": "fischer26e_mfg.py",
+      "seconds": 55.193,
+      "selfcheck": "PASS",
+      "sha256": "315fdb939a91d790fcf094d20606485faae5e82ace6458fd7d04e5af80142db3",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/mfg.stdout.txt"
+    },
+    "modes": {
+      "bytes": 20724,
+      "file": "fischer26e_modes.py",
+      "seconds": 72.868,
+      "selfcheck": "PASS",
+      "sha256": "32bd38d14ed598f70b6224c800ec061c12af306d8d36a693e828994a5999fa16",
+      "source_mtime": 1793572013.0,
+      "status": "OK",
+      "stdout": "out/build/modes.stdout.txt"
+    },
+    "nav": {
+      "bytes": 20907,
+      "file": "fischer26e_nav.py",
+      "seconds": 75.633,
+      "selfcheck": "PASS",
+      "sha256": "1ae5a3191a74de53f2ad222bd1094dd584e6a2319faf0613c54284b980a387ef",
+      "source_mtime": 1793572013.0,
+      "status": "OK",
+      "stdout": "out/build/nav.stdout.txt"
+    },
+    "ops": {
+      "bytes": 37190,
+      "file": "fischer26e_ops.py",
+      "seconds": 56.783,
+      "selfcheck": "PASS",
+      "sha256": "0cbca67f5dd268c8b94784b48914a2569ace19fca758049fcfb6dbbddb12dcc9",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/ops.stdout.txt"
+    },
+    "pd": {
+      "bytes": 25048,
+      "file": "fischer26e_pd.py",
+      "seconds": 13.374,
+      "selfcheck": "PASS",
+      "sha256": "88ee8af05d752a2c6644120c2e24cff3c39321e53d5d1300630cf62cf1a553ee",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/pd.stdout.txt"
+    },
+    "prop": {
+      "bytes": 66626,
+      "file": "fischer26e_prop.py",
+      "seconds": 21.042,
+      "selfcheck": "PASS",
+      "sha256": "e1e7078b576168e0faeeef6e5754d5e6043f01a03c3de8f8f3af6657dbef7ade",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/prop.stdout.txt"
+    },
+    "rec": {
+      "bytes": 30857,
+      "file": "fischer26e_rec.py",
+      "seconds": 21.061,
+      "selfcheck": "PASS",
+      "sha256": "c4d58a01bc4e9b0d60924b01fb9fac629db0b3fe57a68c177c3c8fdc910af25e",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/rec.stdout.txt"
+    },
+    "relay": {
+      "bytes": 28198,
+      "file": "fischer26e_relay.py",
+      "seconds": 56.316,
+      "selfcheck": "PASS",
+      "sha256": "c810a8e231bbf4933ad48d12ec18589432ad79f072a0f98fe3752d8d152f9b3c",
+      "source_mtime": 1793698863.662869,
+      "status": "OK",
+      "stdout": "out/build/relay.stdout.txt"
+    },
+    "ro": {
+      "bytes": 27548,
+      "file": "fischer26e_ro.py",
+      "seconds": 97.915,
+      "selfcheck": "PASS",
+      "sha256": "ac1289b12b59d966d5e2449e0a640feb86274fefbe025c399e757ef0babbea64",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/ro.stdout.txt"
+    },
+    "sd": {
+      "bytes": 11881,
+      "file": "fischer26e_sd.py",
+      "seconds": 4.162,
+      "selfcheck": "PASS",
+      "sha256": "828852163d463321998649b98996563f3874c63973bab4b5c319721b5c6edc36",
+      "source_mtime": 1791400809.0,
+      "status": "OK",
+      "stdout": "out/build/sd.stdout.txt"
+    },
+    "sig": {
+      "bytes": 24341,
+      "file": "fischer26e_sig.py",
+      "seconds": 58.344,
+      "selfcheck": "PASS",
+      "sha256": "de3e9c2fd9b99bcbae1a7c615111a66d0c9e6b934cc37a6cc47576b5676fa98e",
+      "source_mtime": 1793698890.769519,
+      "status": "OK",
+      "stdout": "out/build/sig.stdout.txt"
+    },
+    "sora": {
+      "bytes": 8209,
+      "file": "fischer26e_sora.py",
+      "seconds": 78.169,
+      "selfcheck": "PASS",
+      "sha256": "a2e12bbd9eac11f60cd8ebbf729dbbc9cc9416e66525445ebbff1f57179708f4",
+      "source_mtime": 1793698890.7634876,
+      "status": "OK",
+      "stdout": "out/build/sora.stdout.txt"
+    },
+    "sys": {
+      "bytes": 45641,
+      "file": "fischer26e_sys.py",
+      "seconds": 54.68,
+      "selfcheck": "PASS",
+      "sha256": "2d9803c6b2b48b5dcbb831abeb71e3b073a43343383cc7212be635c38c046da5",
+      "source_mtime": 1793642279.6447089,
+      "status": "OK",
+      "stdout": "out/build/sys.stdout.txt"
+    },
+    "wind": {
+      "bytes": 12829,
+      "file": "fischer26e_wind.py",
+      "seconds": 62.164,
+      "selfcheck": "PASS",
+      "sha256": "b20482081ea9cacc4615bb3ccf0b264b384589aef6a93540af69b6dfbae5cc2f",
+      "source_mtime": 1793555212.0,
+      "status": "OK",
+      "stdout": "out/build/wind.stdout.txt"
+    },
+    "wire": {
+      "bytes": 4744,
+      "file": "fischer26e_wire.py",
+      "seconds": 70.478,
+      "selfcheck": "PASS",
+      "sha256": "cd2e17aadee98f829a4958a6588c0bf0ef7e9d2f72114c4d4bf58910ff65c61d",
+      "source_mtime": 1793698890.7534802,
+      "status": "OK",
+      "stdout": "out/build/wire.stdout.txt"
+    }
+  },
+  "ok": true,
+  "order": [
+    "pd",
+    "sd",
+    "isr",
+    "lam",
+    "mass",
+    "prop",
+    "rec",
+    "sig",
+    "sys",
+    "dyn",
+    "flutter",
+    "install",
+    "env",
+    "fcs",
+    "loft",
+    "ops",
+    "dwg",
+    "mfg",
+    "relay",
+    "wind",
+    "cell",
+    "nav",
+    "ro",
+    "aj",
+    "modes",
+    "ardu",
+    "ftp",
+    "hard",
+    "cost",
+    "icd",
+    "sora",
+    "gcs",
+    "wire"
+  ],
+  "pages": {
+    "aj": "out/Fischer26E - Chapter AJ.md",
+    "ardu": "out/Fischer26E - Chapter ARDU.md",
+    "cell": "out/Fischer26E - Chapter CELL.md",
+    "cost": "out/Fischer26E - Chapter COST.md",
+    "dwg": "out/Fischer26E - Chapter DWG.md",
+    "dyn": "out/Fischer26E - Chapter DYN.md",
+    "env": "out/Fischer26E - Chapter ENV.md",
+    "fcs": "out/Fischer26E - Chapter FCS.md",
+    "flutter": "out/Fischer26E - Chapter FLUTTER.md",
+    "ftp": "out/Fischer26E - Chapter FTP.md",
+    "gcs": "out/Fischer26E - Chapter GCS.md",
+    "hard": "out/Fischer26E - Chapter HARD.md",
+    "icd": "out/Fischer26E - Chapter ICD.md",
+    "install": "out/Fischer26E - Chapter INSTALL.md",
+    "isr": "out/Fischer26E - Chapter ISR.md",
+    "lam": "out/Fischer26E - Chapter LAM.md",
+    "loft": "out/Fischer26E - Chapter LOFT.md",
+    "mass": "out/Fischer26E - Chapter MASS.md",
+    "mfg": "out/Fischer26E - Chapter MFG.md",
+    "modes": "out/Fischer26E - Chapter MODES.md",
+    "nav": "out/Fischer26E - Chapter NAV.md",
+    "ops": "out/Fischer26E - Chapter OPS.md",
+    "pd": "out/Fischer26E - Chapter PD.md",
+    "prop": "out/Fischer26E - Chapter PROP.md",
+    "rec": "out/Fischer26E - Chapter REC.md",
+    "relay": "out/Fischer26E - Chapter RELAY.md",
+    "ro": "out/Fischer26E - Chapter RO.md",
+    "sd": "out/Fischer26E - Chapter SD.md",
+    "sig": "out/Fischer26E - Chapter SIG.md",
+    "sora": "out/Fischer26E - Chapter SORA.md",
+    "sys": "out/Fischer26E - Chapter SYS.md",
+    "wind": "out/Fischer26E - Chapter WIND.md",
+    "wire": "out/Fischer26E - Chapter WIRE.md"
+  },
+  "root": "/tmp/claude-0/-home-claude/91ef2654-5705-5297-a48e-8671f11a4647/scratchpad/f26/fischer26e_engineering",
+  "schema": 1,
+  "warnings": []
+}

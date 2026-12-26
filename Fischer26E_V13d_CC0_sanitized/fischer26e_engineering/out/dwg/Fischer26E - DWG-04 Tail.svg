@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="891" viewBox="0 0 420.0 297.0">
+<rect x="0" y="0" width="420.0" height="297.0" fill="#fff"/>
+<polygon points="25.00,246.79 355.34,246.79 355.34,253.04 25.00,253.04" stroke="#000" stroke-width="0.5" fill="#eee"/>
+<polygon points="300.79,247.18 355.34,247.18 355.34,252.64 300.79,252.64" stroke="#000" stroke-width="0.5" fill="#ddd"/>
+<circle cx="28.75" cy="249.91" r="0.75" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="32.50" cy="249.91" r="0.75" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="36.25" cy="249.91" r="0.75" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="40.00" cy="249.91" r="0.75" stroke="#000" stroke-width="0.4" fill="none"/>
+<polygon points="25.00,36.88 355.34,36.88 355.34,43.12 25.00,43.12" stroke="#000" stroke-width="0.5" fill="#eee"/>
+<polygon points="300.79,37.27 355.34,37.27 355.34,42.73 300.79,42.73" stroke="#000" stroke-width="0.5" fill="#ddd"/>
+<circle cx="28.75" cy="40.00" r="0.75" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="32.50" cy="40.00" r="0.75" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="36.25" cy="40.00" r="0.75" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="40.00" cy="40.00" r="0.75" stroke="#000" stroke-width="0.4" fill="none"/>
+<polygon points="302.77,40.00 349.41,40.00 349.41,249.91 302.77,249.91" stroke="#000" stroke-width="0.5" fill="#f2f5fa"/>
+<line x1="333.09" y1="40.00" x2="333.09" y2="249.91" stroke="#000" stroke-width="0.35" stroke-dasharray="3,2"/>
+<text x="334.34" y="144.96" font-family="monospace" font-size="2.4" text-anchor="start" transform="rotate(-90.0 334.34 144.96)">elevator hinge 35% c</text>
+<line x1="25.00" y1="32.00" x2="25.00" y2="25.00" stroke="#000" stroke-width="0.25"/>
+<line x1="355.34" y1="32.00" x2="355.34" y2="25.00" stroke="#000" stroke-width="0.25"/>
+<line x1="25.00" y1="27.00" x2="355.34" y2="27.00" stroke="#000" stroke-width="0.25"/>
+<polygon points="25.00,27.00 27.50,26.10 27.50,27.90" stroke="#000" stroke-width="0" fill="#000"/>
+<polygon points="355.34,27.00 352.84,26.10 352.84,27.90" stroke="#000" stroke-width="0" fill="#000"/>
+<text x="190.17" y="25.80" font-family="monospace" font-size="2.8" text-anchor="middle">boom 2643 (OD 50, wall per lam)</text>
+<line x1="302.77" y1="261.91" x2="302.77" y2="255.91" stroke="#000" stroke-width="0.25"/>
+<line x1="349.41" y1="261.91" x2="349.41" y2="255.91" stroke="#000" stroke-width="0.25"/>
+<line x1="302.77" y1="257.91" x2="349.41" y2="257.91" stroke="#000" stroke-width="0.25"/>
+<polygon points="302.77,257.91 305.27,257.01 305.27,258.81" stroke="#000" stroke-width="0" fill="#000"/>
+<polygon points="349.41,257.91 346.91,257.01 346.91,258.81" stroke="#000" stroke-width="0" fill="#000"/>
+<text x="326.09" y="256.71" font-family="monospace" font-size="2.8" text-anchor="middle">h-tail chord 373</text>
+<line x1="361.34" y1="40.00" x2="367.34" y2="40.00" stroke="#000" stroke-width="0.25"/>
+<line x1="361.34" y1="249.91" x2="367.34" y2="249.91" stroke="#000" stroke-width="0.25"/>
+<line x1="365.34" y1="40.00" x2="365.34" y2="249.91" stroke="#000" stroke-width="0.25"/>
+<polygon points="365.34,40.00 364.44,42.50 366.24,42.50" stroke="#000" stroke-width="0" fill="#000"/>
+<polygon points="365.34,249.91 364.44,247.41 366.24,247.41" stroke="#000" stroke-width="0" fill="#000"/>
+<text x="366.84" y="144.96" font-family="monospace" font-size="2.8" text-anchor="start" transform="rotate(-90.0 366.84 144.96)">h-tail span = boom spacing 1679</text>
+<polygon points="300.00,150.00 354.56,150.00 338.19,62.71 313.64,62.71" stroke="#000" stroke-width="0.5" fill="#e8e8e8"/>
+<line x1="335.46" y1="150.00" x2="335.46" y2="67.08" stroke="#000" stroke-width="0.35" stroke-dasharray="3,2"/>
+<line x1="358.56" y1="62.71" x2="363.56" y2="62.71" stroke="#000" stroke-width="0.25"/>
+<line x1="358.56" y1="150.00" x2="363.56" y2="150.00" stroke="#000" stroke-width="0.25"/>
+<line x1="361.56" y1="62.71" x2="361.56" y2="150.00" stroke="#000" stroke-width="0.25"/>
+<polygon points="361.56,62.71 360.66,65.21 362.46,65.21" stroke="#000" stroke-width="0" fill="#000"/>
+<polygon points="361.56,150.00 360.66,147.50 362.46,147.50" stroke="#000" stroke-width="0" fill="#000"/>
+<text x="363.06" y="106.36" font-family="monospace" font-size="2.8" text-anchor="start" transform="rotate(-90.0 363.06 106.36)">fin height 698</text>
+<line x1="300.00" y1="160.00" x2="300.00" y2="154.00" stroke="#000" stroke-width="0.25"/>
+<line x1="354.56" y1="160.00" x2="354.56" y2="154.00" stroke="#000" stroke-width="0.25"/>
+<line x1="300.00" y1="156.00" x2="354.56" y2="156.00" stroke="#000" stroke-width="0.25"/>
+<polygon points="300.00,156.00 302.50,155.10 302.50,156.90" stroke="#000" stroke-width="0" fill="#000"/>
+<polygon points="354.56,156.00 352.06,155.10 352.06,156.90" stroke="#000" stroke-width="0" fill="#000"/>
+<text x="327.28" y="154.80" font-family="monospace" font-size="2.8" text-anchor="middle">fin root chord 436</text>
+<text x="290.00" y="52.71" font-family="monospace" font-size="2.4" text-anchor="start">FIN (each; NACA 0010) S 0.305 m2; h-tail S 0.627 m2, arm 2114 to the wing MAC c/4; tail z 200 above the boom; rudder 35% c</text>
+<text x="25.00" y="250.00" font-family="monospace" font-size="2.6" text-anchor="start">boom roots: 4 x M6 each into the wing (sd 4d); boom nose 50 ahead of the wing LE †; tail-on-booms first mode per flutter (GVT pending)</text>
+<polygon points="10.00,10.00 410.00,10.00 410.00,287.00 10.00,287.00" stroke="#000" stroke-width="0.7" fill="none"/>
+<polygon points="260.00,253.00 410.00,253.00 410.00,287.00 260.00,287.00" stroke="#000" stroke-width="0.5" fill="none"/>
+<line x1="260.00" y1="264.00" x2="410.00" y2="264.00" stroke="#000" stroke-width="0.35"/>
+<line x1="260.00" y1="275.00" x2="410.00" y2="275.00" stroke="#000" stroke-width="0.35"/>
+<line x1="260.00" y1="281.00" x2="410.00" y2="281.00" stroke="#000" stroke-width="0.2"/>
+<text x="262.00" y="260.50" font-family="monospace" font-size="4.5" text-anchor="start" font-weight="bold">FISCHER 26E</text>
+<text x="320.00" y="260.50" font-family="monospace" font-size="3.5" text-anchor="start">DWG 04   REV 13</text>
+<text x="262.00" y="271.50" font-family="monospace" font-size="3.2" text-anchor="start">BOOMS, FINS AND HORIZONTAL TAIL</text>
+<text x="262.00" y="279.50" font-family="monospace" font-size="2.4" text-anchor="start">SCALE 1:8   DIMENSIONS mm   SHEET A3   generated by fischer26e_dwg.py</text>
+<text x="262.00" y="283.00" font-family="monospace" font-size="1.75" text-anchor="start">Invented and designed by Jan Fischer. Rights owner: Jan Fischer / Fischer Ventures EOOD, Bulgaria. (c) 2026, all rights reserved.</text>
+<text x="262.00" y="285.50" font-family="monospace" font-size="1.8" text-anchor="start">TRL 2: ANALYSIS, NOT A RELEASED DRAWING   † = rests on an ASSUMED symbol   all rights reserved; not for distribution without the owner'</text>
+<text x="12.00" y="257.00" font-family="monospace" font-size="2.0" text-anchor="start">NOTE 1: GENERAL TOLERANCES ISO 2768-mK unless stated (ASSUMED default, R-DWG-1); OML +/-1.0 mm to the loft; incidence +/-0.1 deg</text>
+<text x="12.00" y="261.20" font-family="monospace" font-size="2.0" text-anchor="start">NOTE 2: MATERIALS: UD200 / TW200 carbon-epoxy, PMI foam, 51 kg/m^3 class (Rohacell 51 WF) core (lam); ply schedule per lam, ply-drop drawing pending (R-DWG-3)</text>
+<text x="12.00" y="265.40" font-family="monospace" font-size="2.0" text-anchor="start">NOTE 3: SURFACE: OML Ra 1.6 um painted (ASSUMED); bonded joints per sd; fasteners per sd joint table; no sharp edges &lt; R0.5 on laminate</text>
+<text x="12.00" y="285.00" font-family="monospace" font-size="2.0" text-anchor="start">symbols: pd.BOOM_D, pd.BOOM_SPACING, loft.X_BOOM_0, loft.X_BOOM_1, pd.C_HT, pd.B_HT, pd.C_VT, pd.B_VT, pd.TC_TAIL, sd.N_BOOM_BOLT, sd.D_BOOM_BOLT, pd.FRAC_ELEVATOR_C, pd.FRAC_RUDDER_C</text>
+</svg>

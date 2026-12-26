@@ -1,0 +1,4150 @@
+{
+  "scope": "SDOF far-field/near-field idealisation; NOT a validated blast FE. Ignores fragments (the AEP-55 artillery levels are fragment levels; case (a) is only their blast companion), clearing, confinement, the cage and net, oblique incidence (normal reflection everywhere), membrane action, strain rate. Does NOT cover the mine case.",
+  "load_model": "Kinney & Graham (1985) closed forms; incident pressure x 1.30 model-uncertainty factor (Wang et al. 2022 validation); ideal-gas Rankine-Hugoniot normal reflection from the factored incident pressure (non-conservative at high overpressure: real-gas factors exceed 8); triangular pulse with the free-air duration",
+  "response_model": "Biggs / UFC 3-340-02 equivalent SDOF, elastic-perfectly-plastic, K_LM elastic then plastic, central differences",
+  "assumptions": {
+    "p0_kpa": 101.325,
+    "E_pa": 210000000000.0,
+    "fy_plate_mpa": 1500.0,
+    "fy_stiff_mpa": 355.0,
+    "rho": 7850.0,
+    "liner_kg_m2": 10.0,
+    "eff_flange_t": 40,
+    "dt_per_T": 100,
+    "dt_per_td": 100,
+    "run_T_after_td": 2.0,
+    "limits": {
+      "plate": {
+        "mu": 10.0,
+        "theta_deg": 6.0,
+        "source": "UFC 3-340-02 / PDC-TR 06-08 steel plates, moderate damage (owner values, approximate)"
+      },
+      "stiffener": {
+        "mu": 3.0,
+        "theta_deg": 3.0,
+        "source": "PDC-TR 06-08 compact hot-rolled steel beams, moderate damage (approximate)"
+      }
+    },
+    "limits_heavy": {
+      "plate": {
+        "mu": null,
+        "theta_deg": 12.0,
+        "source": "PDC-TR 06-08 (Rev 1, 2008) / UFC 3-340-02 (2008) response categories, steel plates, heavy damage / no breach (owner value, APPROXIMATE)"
+      },
+      "stiffener": {
+        "mu": 12.0,
+        "theta_deg": 10.0,
+        "source": "PDC-TR 06-08 heavy damage for compact steel members (mu 12, theta 10 deg), APPROXIMATE: value to be verified against the document (coordinator decision, conservative; replaces the owner's mu 20)"
+      }
+    },
+    "envelope_R_max_m": 3.0,
+    "envelope_dR_m": 0.05,
+    "formula_points_Z": [
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ]
+  },
+  "cases": [
+    {
+      "W_kg": 6.6,
+      "R_m": 10.0,
+      "Z": 5.3311,
+      "ps_kg_kpa": 26.058,
+      "uncertainty_factor": 1.3,
+      "ps_kpa": 33.876,
+      "pr_kpa": 77.017,
+      "pr_over_ps": 2.2735,
+      "td_ms": 4.83192,
+      "impulse_pa_s": 186.069,
+      "label": "(a) 155 mm HE shell, 6.6 kg TNT eq. (ASSUMED), 10 m from a vertical face",
+      "faces": [
+        "side",
+        "end"
+      ],
+      "id": "a10"
+    },
+    {
+      "W_kg": 6.6,
+      "R_m": 20.0,
+      "Z": 10.6622,
+      "ps_kg_kpa": 9.186,
+      "uncertainty_factor": 1.3,
+      "ps_kpa": 11.942,
+      "pr_kpa": 25.069,
+      "pr_over_ps": 2.0993,
+      "td_ms": 6.63498,
+      "impulse_pa_s": 83.168,
+      "label": "(a) 155 mm HE shell, 6.6 kg TNT eq. (ASSUMED), 20 m from a vertical face",
+      "faces": [
+        "side",
+        "end"
+      ],
+      "id": "a20"
+    },
+    {
+      "W_kg": 6.6,
+      "R_m": 60.0,
+      "Z": 31.9867,
+      "ps_kg_kpa": 2.67,
+      "uncertainty_factor": 1.3,
+      "ps_kpa": 3.471,
+      "pr_kpa": 7.044,
+      "pr_over_ps": 2.0292,
+      "td_ms": 7.72543,
+      "impulse_pa_s": 27.21,
+      "label": "(a) 155 mm HE shell, 6.6 kg TNT eq. (ASSUMED), 60 m from a vertical face",
+      "faces": [
+        "side",
+        "end"
+      ],
+      "id": "a60"
+    },
+    {
+      "W_kg": 1.5,
+      "R_m": 0.5,
+      "Z": 0.4368,
+      "ps_kg_kpa": 5076.003,
+      "uncertainty_factor": 1.3,
+      "ps_kpa": 6598.804,
+      "pr_kpa": 48947.805,
+      "pr_over_ps": 7.4177,
+      "td_ms": 0.11547,
+      "impulse_pa_s": 2826.017,
+      "label": "(b) FPV warhead 1.5 kg TNT eq. on the roof net/cage, at the roof cage standoff 0.50 m",
+      "faces": [
+        "roof"
+      ],
+      "id": "b"
+    },
+    {
+      "W_kg": 0.5,
+      "R_m": 0.6,
+      "Z": 0.756,
+      "ps_kg_kpa": 1814.37,
+      "uncertainty_factor": 1.3,
+      "ps_kpa": 2358.681,
+      "pr_kpa": 15597.652,
+      "pr_over_ps": 6.6129,
+      "td_ms": 0.20043,
+      "impulse_pa_s": 1563.112,
+      "label": "(c) 0.5 kg TNT eq. on the side cage, at the side cage standoff 0.60 m",
+      "faces": [
+        "side"
+      ],
+      "id": "c"
+    },
+    {
+      "W_kg": 0.5,
+      "R_m": 0.4,
+      "Z": 0.504,
+      "ps_kg_kpa": 3947.102,
+      "uncertainty_factor": 1.3,
+      "ps_kpa": 5131.233,
+      "pr_kpa": 37311.024,
+      "pr_over_ps": 7.2714,
+      "td_ms": 0.06618,
+      "impulse_pa_s": 1234.667,
+      "label": "(c) 0.5 kg TNT eq. on the end cage (front end wall, rear end wall, rear door), at the end cage standoff 0.40 m",
+      "faces": [
+        "end"
+      ],
+      "id": "c_end"
+    },
+    {
+      "W_kg": 1.5,
+      "R_m": 0.6,
+      "Z": 0.5241,
+      "ps_kg_kpa": 3675.938,
+      "uncertainty_factor": 1.3,
+      "ps_kpa": 4778.72,
+      "pr_kpa": 34524.115,
+      "pr_over_ps": 7.2246,
+      "td_ms": 0.09613,
+      "impulse_pa_s": 1659.421,
+      "label": "(e) 1.5 kg FPV HE (TNT eq.) at the side cage, 0.60 m",
+      "faces": [
+        "side"
+      ],
+      "id": "e15_side"
+    },
+    {
+      "W_kg": 3.0,
+      "R_m": 0.6,
+      "Z": 0.416,
+      "ps_kg_kpa": 5514.369,
+      "uncertainty_factor": 1.3,
+      "ps_kpa": 7168.68,
+      "pr_kpa": 53476.936,
+      "pr_over_ps": 7.4598,
+      "td_ms": 0.16314,
+      "impulse_pa_s": 4362.026,
+      "label": "(f) 3 kg TNT eq. at the side cage, 0.60 m",
+      "faces": [
+        "side"
+      ],
+      "id": "f3_side"
+    },
+    {
+      "W_kg": 3.0,
+      "R_m": 0.5,
+      "Z": 0.3467,
+      "ps_kg_kpa": 7420.245,
+      "uncertainty_factor": 1.3,
+      "ps_kpa": 9646.318,
+      "pr_kpa": 73206.372,
+      "pr_over_ps": 7.589,
+      "td_ms": 0.27133,
+      "impulse_pa_s": 9931.699,
+      "label": "(f) 3 kg TNT eq. on the roof cage, 0.50 m",
+      "faces": [
+        "roof"
+      ],
+      "id": "f3_roof"
+    }
+  ],
+  "case_definitions": [
+    {
+      "id": "a10",
+      "label": "(a) 155 mm HE shell, 6.6 kg TNT eq. (ASSUMED), 10 m from a vertical face",
+      "W": 6.6,
+      "R": 10.0,
+      "faces": [
+        "side",
+        "end"
+      ]
+    },
+    {
+      "id": "a20",
+      "label": "(a) 155 mm HE shell, 6.6 kg TNT eq. (ASSUMED), 20 m from a vertical face",
+      "W": 6.6,
+      "R": 20.0,
+      "faces": [
+        "side",
+        "end"
+      ]
+    },
+    {
+      "id": "a60",
+      "label": "(a) 155 mm HE shell, 6.6 kg TNT eq. (ASSUMED), 60 m from a vertical face",
+      "W": 6.6,
+      "R": 60.0,
+      "faces": [
+        "side",
+        "end"
+      ]
+    },
+    {
+      "id": "b",
+      "label": "(b) FPV warhead 1.5 kg TNT eq. on the roof net/cage, at the roof cage standoff 0.50 m",
+      "W": 1.5,
+      "R": 0.5,
+      "faces": [
+        "roof"
+      ],
+      "envelope": true
+    },
+    {
+      "id": "c",
+      "label": "(c) 0.5 kg TNT eq. on the side cage, at the side cage standoff 0.60 m",
+      "W": 0.5,
+      "R": 0.6,
+      "faces": [
+        "side"
+      ],
+      "envelope": true
+    },
+    {
+      "id": "c_end",
+      "label": "(c) 0.5 kg TNT eq. on the end cage (front end wall, rear end wall, rear door), at the end cage standoff 0.40 m",
+      "W": 0.5,
+      "R": 0.4,
+      "faces": [
+        "end"
+      ],
+      "envelope": true
+    },
+    {
+      "id": "e15_side",
+      "label": "(e) 1.5 kg FPV HE (TNT eq.) at the side cage, 0.60 m",
+      "W": 1.5,
+      "R": 0.6,
+      "faces": [
+        "side"
+      ],
+      "envelope": true
+    },
+    {
+      "id": "f3_side",
+      "label": "(f) 3 kg TNT eq. at the side cage, 0.60 m",
+      "W": 3.0,
+      "R": 0.6,
+      "faces": [
+        "side"
+      ],
+      "envelope": true
+    },
+    {
+      "id": "f3_roof",
+      "label": "(f) 3 kg TNT eq. on the roof cage, 0.50 m",
+      "W": 3.0,
+      "R": 0.5,
+      "faces": [
+        "roof"
+      ],
+      "envelope": true
+    }
+  ],
+  "standoffs_m": {
+    "roof": 0.5,
+    "side": 0.6,
+    "end": 0.4
+  },
+  "threats_kg": {
+    "roof": 1.5,
+    "side": 0.5,
+    "end": 0.5
+  },
+  "kinney_graham_validation": {
+    "reference": "Wang et al., \"Experimental and Empirical Study for Prediction of Blast Loads\", Applied Sciences 2022, 12(5), 2691, https://www.mdpi.com/2076-3417/12/5/2691",
+    "tables": "Table 4 (measured peak incident overpressure, average of 5 shots); Tables 5, 7, 9, 11 (Kinney-Graham predictions)",
+    "explosive": "Semtex 10-SE",
+    "charges_kg": [
+      0.1,
+      0.2,
+      0.3,
+      0.4
+    ],
+    "R_m": [
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "measured_kpa": [
+      [
+        44.1,
+        23.4,
+        14.3,
+        10.5
+      ],
+      [
+        66.6,
+        31.1,
+        20.1,
+        13.6
+      ],
+      [
+        81.3,
+        41.6,
+        25.9,
+        17.9
+      ],
+      [
+        93.4,
+        46.2,
+        28.0,
+        20.4
+      ]
+    ],
+    "kg_kpa": [
+      [
+        37.6,
+        18.4,
+        12.0,
+        8.9
+      ],
+      [
+        60.0,
+        27.1,
+        16.8,
+        12.1
+      ],
+      [
+        80.3,
+        34.8,
+        20.9,
+        14.7
+      ],
+      [
+        99.4,
+        42.0,
+        24.6,
+        17.0
+      ]
+    ],
+    "arrangement": "charges suspended 1.25 m above the ground, pressure gauges at 1.25 m (paper section 2)",
+    "factor_step": 0.05,
+    "pairs": [
+      {
+        "charge_kg": 0.1,
+        "R_m": 2.0,
+        "measured_kpa": 44.1,
+        "kg_paper_kpa": 37.6,
+        "ratio": 1.1729,
+        "Z_semtex": 4.309,
+        "tnt_eq_factor_reproducing_paper": 0.9561,
+        "Z_tnt_eq": 4.374
+      },
+      {
+        "charge_kg": 0.1,
+        "R_m": 3.0,
+        "measured_kpa": 23.4,
+        "kg_paper_kpa": 18.4,
+        "ratio": 1.2717,
+        "Z_semtex": 6.463,
+        "tnt_eq_factor_reproducing_paper": 0.9579,
+        "Z_tnt_eq": 6.557
+      },
+      {
+        "charge_kg": 0.1,
+        "R_m": 4.0,
+        "measured_kpa": 14.3,
+        "kg_paper_kpa": 12.0,
+        "ratio": 1.1917,
+        "Z_semtex": 8.618,
+        "tnt_eq_factor_reproducing_paper": 0.9613,
+        "Z_tnt_eq": 8.732
+      },
+      {
+        "charge_kg": 0.1,
+        "R_m": 5.0,
+        "measured_kpa": 10.5,
+        "kg_paper_kpa": 8.9,
+        "ratio": 1.1798,
+        "Z_semtex": 10.772,
+        "tnt_eq_factor_reproducing_paper": 0.9576,
+        "Z_tnt_eq": 10.929
+      },
+      {
+        "charge_kg": 0.2,
+        "R_m": 2.0,
+        "measured_kpa": 66.6,
+        "kg_paper_kpa": 60.0,
+        "ratio": 1.11,
+        "Z_semtex": 3.42,
+        "tnt_eq_factor_reproducing_paper": 0.9546,
+        "Z_tnt_eq": 3.473
+      },
+      {
+        "charge_kg": 0.2,
+        "R_m": 3.0,
+        "measured_kpa": 31.1,
+        "kg_paper_kpa": 27.1,
+        "ratio": 1.1476,
+        "Z_semtex": 5.13,
+        "tnt_eq_factor_reproducing_paper": 0.9519,
+        "Z_tnt_eq": 5.215
+      },
+      {
+        "charge_kg": 0.2,
+        "R_m": 4.0,
+        "measured_kpa": 20.1,
+        "kg_paper_kpa": 16.8,
+        "ratio": 1.1964,
+        "Z_semtex": 6.84,
+        "tnt_eq_factor_reproducing_paper": 0.9546,
+        "Z_tnt_eq": 6.947
+      },
+      {
+        "charge_kg": 0.2,
+        "R_m": 5.0,
+        "measured_kpa": 13.6,
+        "kg_paper_kpa": 12.1,
+        "ratio": 1.124,
+        "Z_semtex": 8.55,
+        "tnt_eq_factor_reproducing_paper": 0.9556,
+        "Z_tnt_eq": 8.68
+      },
+      {
+        "charge_kg": 0.3,
+        "R_m": 2.0,
+        "measured_kpa": 81.3,
+        "kg_paper_kpa": 80.3,
+        "ratio": 1.0125,
+        "Z_semtex": 2.988,
+        "tnt_eq_factor_reproducing_paper": 0.9544,
+        "Z_tnt_eq": 3.034
+      },
+      {
+        "charge_kg": 0.3,
+        "R_m": 3.0,
+        "measured_kpa": 41.6,
+        "kg_paper_kpa": 34.8,
+        "ratio": 1.1954,
+        "Z_semtex": 4.481,
+        "tnt_eq_factor_reproducing_paper": 0.9531,
+        "Z_tnt_eq": 4.554
+      },
+      {
+        "charge_kg": 0.3,
+        "R_m": 4.0,
+        "measured_kpa": 25.9,
+        "kg_paper_kpa": 20.9,
+        "ratio": 1.2392,
+        "Z_semtex": 5.975,
+        "tnt_eq_factor_reproducing_paper": 0.957,
+        "Z_tnt_eq": 6.063
+      },
+      {
+        "charge_kg": 0.3,
+        "R_m": 5.0,
+        "measured_kpa": 17.9,
+        "kg_paper_kpa": 14.7,
+        "ratio": 1.2177,
+        "Z_semtex": 7.469,
+        "tnt_eq_factor_reproducing_paper": 0.955,
+        "Z_tnt_eq": 7.584
+      },
+      {
+        "charge_kg": 0.4,
+        "R_m": 2.0,
+        "measured_kpa": 93.4,
+        "kg_paper_kpa": 99.4,
+        "ratio": 0.9396,
+        "Z_semtex": 2.714,
+        "tnt_eq_factor_reproducing_paper": 0.9546,
+        "Z_tnt_eq": 2.757
+      },
+      {
+        "charge_kg": 0.4,
+        "R_m": 3.0,
+        "measured_kpa": 46.2,
+        "kg_paper_kpa": 42.0,
+        "ratio": 1.1,
+        "Z_semtex": 4.072,
+        "tnt_eq_factor_reproducing_paper": 0.9557,
+        "Z_tnt_eq": 4.134
+      },
+      {
+        "charge_kg": 0.4,
+        "R_m": 4.0,
+        "measured_kpa": 28.0,
+        "kg_paper_kpa": 24.6,
+        "ratio": 1.1382,
+        "Z_semtex": 5.429,
+        "tnt_eq_factor_reproducing_paper": 0.957,
+        "Z_tnt_eq": 5.509
+      },
+      {
+        "charge_kg": 0.4,
+        "R_m": 5.0,
+        "measured_kpa": 20.4,
+        "kg_paper_kpa": 17.0,
+        "ratio": 1.2,
+        "Z_semtex": 6.786,
+        "tnt_eq_factor_reproducing_paper": 0.9538,
+        "Z_tnt_eq": 6.894
+      }
+    ],
+    "n_pairs": 16,
+    "ratio_min": 0.9396,
+    "ratio_max": 1.2717,
+    "ratio_mean": 1.1523,
+    "model_uncertainty_factor": 1.3,
+    "factor_rule": "max(measured / KG) rounded UP to 0.05; applied to the incident pressure in every SDOF case",
+    "measured_range_kpa": [
+      10.5,
+      93.4
+    ],
+    "kg_range_kpa": [
+      8.9,
+      99.4
+    ],
+    "Z_tnt_eq_range": [
+      2.76,
+      10.93
+    ],
+    "implementation_check": {
+      "paper_kg_reproduced_with_single_tnt_factor": {
+        "min": 0.9519,
+        "max": 0.9613,
+        "spread_pct": 0.99,
+        "note": "this implementation reproduces all 16 published KG predictions with one TNT-equivalence factor (0.95 to 0.96, spread from the 3-digit rounding of the paper's values): the paper used the same closed form; the paper itself states no TNT equivalence for Semtex 10-SE"
+      },
+      "dlubal": {
+        "url": "https://www.dlubal.com/en/support-and-learning/support/formulas/000875",
+        "formula": "p = p0 808 (1 + (Z/4.5)^2) / sqrt((1 + (Z/0.048)^2)(1 + (Z/0.32)^2)(1 + (Z/1.35)^2)), p0 = 101.3 kPa",
+        "Z_grid": [
+          0.1,
+          27.68
+        ],
+        "n_points": 60,
+        "max_rel_diff_same_p0": 4.440892098500626e-16,
+        "max_rel_diff_p0_101_325": 0.000247,
+        "note": "identical closed form; the only difference is p0 (101.325 kPa here, 101.3 kPa at Dlubal): 0.025 %"
+      }
+    },
+    "caveats": [
+      "Semtex 10-SE, not TNT: the paper gives no TNT equivalence; the ratios compare measured with the paper's own KG predictions for the same charge, so they bound the KG model error for this explosive only",
+      "elevated charge: suspended 1.25 m above the ground with the gauges at 1.25 m, so the measured pulse can include ground-reflection enhancement that a free-air KG prediction does not (part of the ratio > 1)",
+      "range covered: measured 10.5 to 93.4 kPa, KG 8.9 to 99.4 kPa, scaled distance about 2.8 to 10.9 m/kg^(1/3); the design cases (b) and (c) are at Z about 0.4 to 0.8 with incident pressures of MPa, so the factor is EXTRAPOLATED far outside the validated range",
+      "peak incident overpressure only: positive-phase duration and impulse are not validated here",
+      "the KG predictions are mostly BELOW the measurement (KG unconservative by up to 27 % in this range)"
+    ]
+  },
+  "kinney_graham_formula_points": [
+    {
+      "Z": 1.0,
+      "ps_over_p0_formula": 9.956,
+      "ps_kpa_formula": 1008.79,
+      "ps_kpa_dlubal": 1008.541,
+      "td_over_W13_ms_formula": 0.52016,
+      "mills_1987_ps_kpa": 1766.0,
+      "formula_over_mills": 0.5712
+    },
+    {
+      "Z": 2.0,
+      "ps_over_p0_formula": 2.0521,
+      "ps_kpa_formula": 207.927,
+      "ps_kpa_dlubal": 207.876,
+      "td_over_W13_ms_formula": 1.16995,
+      "mills_1987_ps_kpa": 247.0,
+      "formula_over_mills": 0.8418
+    },
+    {
+      "Z": 5.0,
+      "ps_over_p0_formula": 0.2886,
+      "ps_kpa_formula": 29.238,
+      "ps_kpa_dlubal": 29.231,
+      "td_over_W13_ms_formula": 2.47221,
+      "mills_1987_ps_kpa": 31.216,
+      "formula_over_mills": 0.9366
+    },
+    {
+      "Z": 10.0,
+      "ps_over_p0_formula": 0.0985,
+      "ps_kpa_formula": 9.985,
+      "ps_kpa_dlubal": 9.983,
+      "td_over_W13_ms_formula": 3.46785,
+      "mills_1987_ps_kpa": 11.432,
+      "formula_over_mills": 0.8735
+    }
+  ],
+  "model_uncertainty_factor": 1.3,
+  "integrator_validation": {
+    "model": {
+      "M_kg": 100.0,
+      "K_n_per_m": 4000000.0,
+      "T_s": 0.03141593
+    },
+    "step_load": {
+      "F_n": 10000.0,
+      "x_static_m": 0.0025,
+      "x_max_m": 0.004998749460077822,
+      "dlf": 1.9995,
+      "dlf_exact": 2.0,
+      "note": "triangular pulse with td = 1000 T approximates a step; exact DLF 2 for an undamped elastic SDOF"
+    },
+    "short_impulse": {
+      "I_ns": 50.0,
+      "td_over_T": 0.001,
+      "x_max_m": 0.002499997259500024,
+      "x_exact_m": 0.0025000000000000005,
+      "ratio": 1.0,
+      "note": "x = I / (m omega) for td << T"
+    },
+    "elastic_plastic_impulse": {
+      "I_ns": 50.0,
+      "R_u_n": 2499.9999999999995,
+      "x_el_m": 0.0006249999999999999,
+      "x_max_m": 0.005312488804284613,
+      "x_exact_m": 0.005312500000000001,
+      "ratio": 1.0,
+      "note": "energy balance I^2/(2m) = R_u (x_m - x_el/2) for td << T"
+    }
+  },
+  "elements": [
+    {
+      "kind": "plate",
+      "name": "side wall 6 mm, RIGHT, field between mid-height stiffener and edge",
+      "a_m": 2.5,
+      "b_m": 0.5,
+      "t_mm": 6.0,
+      "area_m2": 1.25,
+      "mass_kg": 71.375,
+      "areal_kg_m2": 57.1,
+      "m_p_nm_per_m": 13500.0,
+      "q_u_kpa": 1087.898063,
+      "roark_alpha": 0.02812,
+      "K_n_per_m": 32261735.41963,
+      "R_u_n": 1359872.579148,
+      "x_el_m": 0.042151,
+      "KL_e": 0.284444,
+      "KM_e": 0.16512,
+      "KL_p": 0.448558,
+      "KM_p": 0.281877,
+      "KLM_e": 0.580499,
+      "KLM_p": 0.628407,
+      "half_span_m": 0.25,
+      "loaded_area_m2": 1.25,
+      "limits": {
+        "mu": 10.0,
+        "theta_deg": 6.0,
+        "source": "UFC 3-340-02 / PDC-TR 06-08 steel plates, moderate damage (owner values, approximate)"
+      },
+      "limits_heavy": {
+        "mu": null,
+        "theta_deg": 12.0,
+        "source": "PDC-TR 06-08 (Rev 1, 2008) / UFC 3-340-02 (2008) response categories, steel plates, heavy damage / no breach (owner value, APPROXIMATE)"
+      },
+      "face": "side",
+      "statement_face": "sides",
+      "cases": {
+        "a10": {
+          "F0_kn": 96.271,
+          "T_ms": 7.1205,
+          "td_over_T": 0.67859,
+          "dt_us": 48.3192,
+          "x_max_mm": 4.092,
+          "x_el_mm": 42.151,
+          "mu": 0.0971,
+          "theta_deg": 0.9377,
+          "yielded": false,
+          "x_over_t": 0.682,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a20": {
+          "F0_kn": 31.337,
+          "T_ms": 7.1205,
+          "td_over_T": 0.93181,
+          "dt_us": 66.3498,
+          "x_max_mm": 1.478,
+          "x_el_mm": 42.151,
+          "mu": 0.0351,
+          "theta_deg": 0.3386,
+          "yielded": false,
+          "x_over_t": 0.246,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a60": {
+          "F0_kn": 8.805,
+          "T_ms": 7.1205,
+          "td_over_T": 1.08496,
+          "dt_us": 71.2049,
+          "x_max_mm": 0.432,
+          "x_el_mm": 42.151,
+          "mu": 0.0102,
+          "theta_deg": 0.0989,
+          "yielded": false,
+          "x_over_t": 0.072,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "b": {
+          "F0_kn": 61184.756,
+          "T_ms": 7.1205,
+          "td_over_T": 0.01622,
+          "dt_us": 1.1547,
+          "x_max_mm": 139.144,
+          "x_el_mm": 42.151,
+          "mu": 3.3011,
+          "theta_deg": 29.0992,
+          "yielded": true,
+          "x_over_t": 23.191,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c": {
+          "F0_kn": 19497.064,
+          "T_ms": 7.1205,
+          "td_over_T": 0.02815,
+          "dt_us": 2.0043,
+          "x_max_mm": 55.948,
+          "x_el_mm": 42.151,
+          "mu": 1.3273,
+          "theta_deg": 12.6146,
+          "yielded": true,
+          "x_over_t": 9.325,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.7,
+            "mu": 1.478,
+            "theta_deg": 13.9932,
+            "limit_ratio": 2.3322,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.7,
+            "mu": 1.478,
+            "theta_deg": 13.9932,
+            "limit_ratio": 1.1661,
+            "within_limits": false
+          }
+        },
+        "c_end": {
+          "F0_kn": 46638.78,
+          "T_ms": 7.1205,
+          "td_over_T": 0.00929,
+          "dt_us": 0.6618,
+          "x_max_mm": 42.213,
+          "x_el_mm": 42.151,
+          "mu": 1.0015,
+          "theta_deg": 9.5842,
+          "yielded": true,
+          "x_over_t": 7.036,
+          "within_limits": false,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "e15_side": {
+          "F0_kn": 43155.144,
+          "T_ms": 7.1205,
+          "td_over_T": 0.0135,
+          "dt_us": 0.9613,
+          "x_max_mm": 60.654,
+          "x_el_mm": 42.151,
+          "mu": 1.439,
+          "theta_deg": 13.6373,
+          "yielded": true,
+          "x_over_t": 10.109,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 1.0,
+            "mu": 2.5708,
+            "theta_deg": 23.4344,
+            "limit_ratio": 3.9057,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 1.0,
+            "mu": 2.5708,
+            "theta_deg": 23.4344,
+            "limit_ratio": 1.9529,
+            "within_limits": false
+          }
+        },
+        "f3_side": {
+          "F0_kn": 66846.17,
+          "T_ms": 7.1205,
+          "td_over_T": 0.02291,
+          "dt_us": 1.6314,
+          "x_max_mm": 304.609,
+          "x_el_mm": 42.151,
+          "mu": 7.2266,
+          "theta_deg": 50.6235,
+          "yielded": true,
+          "x_over_t": 50.768,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.6,
+            "mu": 7.2266,
+            "theta_deg": 50.6235,
+            "limit_ratio": 8.4372,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.6,
+            "mu": 7.2266,
+            "theta_deg": 50.6235,
+            "limit_ratio": 4.2186,
+            "within_limits": false
+          }
+        },
+        "f3_roof": {
+          "F0_kn": 91507.965,
+          "T_ms": 7.1205,
+          "td_over_T": 0.03811,
+          "dt_us": 2.7133,
+          "x_max_mm": 1490.52,
+          "x_el_mm": 42.151,
+          "mu": 35.3612,
+          "theta_deg": 80.4786,
+          "yielded": true,
+          "x_over_t": 248.42,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        }
+      }
+    },
+    {
+      "kind": "plate",
+      "name": "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners",
+      "a_m": 2.5,
+      "b_m": 0.65,
+      "t_mm": 6.0,
+      "area_m2": 1.625,
+      "mass_kg": 92.7875,
+      "areal_kg_m2": 57.1,
+      "m_p_nm_per_m": 13500.0,
+      "q_u_kpa": 689.488598,
+      "roark_alpha": 0.028036,
+      "K_n_per_m": 14728446.221007,
+      "R_u_n": 1120418.972056,
+      "x_el_m": 0.076072,
+      "KL_e": 0.284444,
+      "KM_e": 0.16512,
+      "KL_p": 0.435379,
+      "KM_p": 0.2687,
+      "KLM_e": 0.580499,
+      "KLM_p": 0.617164,
+      "half_span_m": 0.325,
+      "loaded_area_m2": 1.625,
+      "limits": {
+        "mu": 10.0,
+        "theta_deg": 6.0,
+        "source": "UFC 3-340-02 / PDC-TR 06-08 steel plates, moderate damage (owner values, approximate)"
+      },
+      "limits_heavy": {
+        "mu": null,
+        "theta_deg": 12.0,
+        "source": "PDC-TR 06-08 (Rev 1, 2008) / UFC 3-340-02 (2008) response categories, steel plates, heavy damage / no breach (owner value, APPROXIMATE)"
+      },
+      "face": "side",
+      "statement_face": "sides",
+      "cases": {
+        "a10": {
+          "F0_kn": 125.152,
+          "T_ms": 12.0156,
+          "td_over_T": 0.40214,
+          "dt_us": 48.3192,
+          "x_max_mm": 8.964,
+          "x_el_mm": 76.072,
+          "mu": 0.1178,
+          "theta_deg": 1.5799,
+          "yielded": false,
+          "x_over_t": 1.494,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a20": {
+          "F0_kn": 40.738,
+          "T_ms": 12.0156,
+          "td_over_T": 0.5522,
+          "dt_us": 66.3498,
+          "x_max_mm": 3.475,
+          "x_el_mm": 76.072,
+          "mu": 0.0457,
+          "theta_deg": 0.6126,
+          "yielded": false,
+          "x_over_t": 0.579,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a60": {
+          "F0_kn": 11.447,
+          "T_ms": 12.0156,
+          "td_over_T": 0.64295,
+          "dt_us": 77.2543,
+          "x_max_mm": 1.043,
+          "x_el_mm": 76.072,
+          "mu": 0.0137,
+          "theta_deg": 0.1839,
+          "yielded": false,
+          "x_over_t": 0.174,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "b": {
+          "F0_kn": 79540.183,
+          "T_ms": 12.0156,
+          "td_over_T": 0.00961,
+          "dt_us": 1.1547,
+          "x_max_mm": 221.356,
+          "x_el_mm": 76.072,
+          "mu": 2.9098,
+          "theta_deg": 34.2586,
+          "yielded": true,
+          "x_over_t": 36.893,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c": {
+          "F0_kn": 25346.184,
+          "T_ms": 12.0156,
+          "td_over_T": 0.01668,
+          "dt_us": 2.0043,
+          "x_max_mm": 92.43,
+          "x_el_mm": 76.072,
+          "mu": 1.215,
+          "theta_deg": 15.8758,
+          "yielded": true,
+          "x_over_t": 15.405,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.7,
+            "mu": 1.3461,
+            "theta_deg": 17.4886,
+            "limit_ratio": 2.9148,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.7,
+            "mu": 1.3461,
+            "theta_deg": 17.4886,
+            "limit_ratio": 1.4574,
+            "within_limits": false
+          }
+        },
+        "c_end": {
+          "F0_kn": 60630.414,
+          "T_ms": 12.0156,
+          "td_over_T": 0.00551,
+          "dt_us": 0.6618,
+          "x_max_mm": 71.23,
+          "x_el_mm": 76.072,
+          "mu": 0.9364,
+          "theta_deg": 12.3621,
+          "yielded": false,
+          "x_over_t": 11.872,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "e15_side": {
+          "F0_kn": 56101.687,
+          "T_ms": 12.0156,
+          "td_over_T": 0.008,
+          "dt_us": 0.9613,
+          "x_max_mm": 99.674,
+          "x_el_mm": 76.072,
+          "mu": 1.3103,
+          "theta_deg": 17.0502,
+          "yielded": true,
+          "x_over_t": 16.612,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 1.0,
+            "mu": 2.2923,
+            "theta_deg": 28.2159,
+            "limit_ratio": 4.7026,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 1.0,
+            "mu": 2.2923,
+            "theta_deg": 28.2159,
+            "limit_ratio": 2.3513,
+            "within_limits": false
+          }
+        },
+        "f3_side": {
+          "F0_kn": 86900.021,
+          "T_ms": 12.0156,
+          "td_over_T": 0.01358,
+          "dt_us": 1.6314,
+          "x_max_mm": 478.022,
+          "x_el_mm": 76.072,
+          "mu": 6.2838,
+          "theta_deg": 55.7888,
+          "yielded": true,
+          "x_over_t": 79.67,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.6,
+            "mu": 6.2838,
+            "theta_deg": 55.7888,
+            "limit_ratio": 9.2981,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.6,
+            "mu": 6.2838,
+            "theta_deg": 55.7888,
+            "limit_ratio": 4.6491,
+            "within_limits": false
+          }
+        },
+        "f3_roof": {
+          "F0_kn": 118960.354,
+          "T_ms": 12.0156,
+          "td_over_T": 0.02258,
+          "dt_us": 2.7133,
+          "x_max_mm": 2327.363,
+          "x_el_mm": 76.072,
+          "mu": 30.5943,
+          "theta_deg": 82.0504,
+          "yielded": true,
+          "x_over_t": 387.894,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        }
+      }
+    },
+    {
+      "kind": "plate",
+      "name": "front end wall 6 mm, field between mid-height stiffener and edge",
+      "a_m": 0.9,
+      "b_m": 0.5,
+      "t_mm": 6.0,
+      "area_m2": 0.45,
+      "mass_kg": 25.695,
+      "areal_kg_m2": 57.1,
+      "m_p_nm_per_m": 13500.0,
+      "q_u_kpa": 1623.847308,
+      "roark_alpha": 0.0267,
+      "K_n_per_m": 12231910.11236,
+      "R_u_n": 730731.2887,
+      "x_el_m": 0.05974,
+      "KL_e": 0.284444,
+      "KM_e": 0.16512,
+      "KL_p": 0.383024,
+      "KM_p": 0.216349,
+      "KLM_e": 0.580499,
+      "KLM_p": 0.564845,
+      "half_span_m": 0.25,
+      "loaded_area_m2": 0.45,
+      "limits": {
+        "mu": 10.0,
+        "theta_deg": 6.0,
+        "source": "UFC 3-340-02 / PDC-TR 06-08 steel plates, moderate damage (owner values, approximate)"
+      },
+      "limits_heavy": {
+        "mu": null,
+        "theta_deg": 12.0,
+        "source": "PDC-TR 06-08 (Rev 1, 2008) / UFC 3-340-02 (2008) response categories, steel plates, heavy damage / no breach (owner value, APPROXIMATE)"
+      },
+      "face": "end",
+      "statement_face": "ends",
+      "cases": {
+        "a10": {
+          "F0_kn": 34.658,
+          "T_ms": 6.9384,
+          "td_over_T": 0.69641,
+          "dt_us": 48.3192,
+          "x_max_mm": 3.923,
+          "x_el_mm": 59.74,
+          "mu": 0.0657,
+          "theta_deg": 0.899,
+          "yielded": false,
+          "x_over_t": 0.654,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a20": {
+          "F0_kn": 11.281,
+          "T_ms": 6.9384,
+          "td_over_T": 0.95627,
+          "dt_us": 66.3498,
+          "x_max_mm": 1.413,
+          "x_el_mm": 59.74,
+          "mu": 0.0237,
+          "theta_deg": 0.3238,
+          "yielded": false,
+          "x_over_t": 0.235,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a60": {
+          "F0_kn": 3.17,
+          "T_ms": 6.9384,
+          "td_over_T": 1.11344,
+          "dt_us": 69.3837,
+          "x_max_mm": 0.412,
+          "x_el_mm": 59.74,
+          "mu": 0.0069,
+          "theta_deg": 0.0945,
+          "yielded": false,
+          "x_over_t": 0.069,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "b": {
+          "F0_kn": 22026.512,
+          "T_ms": 6.9384,
+          "td_over_T": 0.01664,
+          "dt_us": 1.1547,
+          "x_max_mm": 102.819,
+          "x_el_mm": 59.74,
+          "mu": 1.7211,
+          "theta_deg": 22.3561,
+          "yielded": true,
+          "x_over_t": 17.136,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c": {
+          "F0_kn": 7018.943,
+          "T_ms": 6.9384,
+          "td_over_T": 0.02889,
+          "dt_us": 2.0043,
+          "x_max_mm": 52.028,
+          "x_el_mm": 59.74,
+          "mu": 0.8709,
+          "theta_deg": 11.756,
+          "yielded": false,
+          "x_over_t": 8.671,
+          "within_limits": false,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "c_end": {
+          "F0_kn": 16789.961,
+          "T_ms": 6.9384,
+          "td_over_T": 0.00954,
+          "dt_us": 0.6618,
+          "x_max_mm": 41.129,
+          "x_el_mm": 59.74,
+          "mu": 0.6885,
+          "theta_deg": 9.3424,
+          "yielded": false,
+          "x_over_t": 6.855,
+          "within_limits": false,
+          "within_heavy": true,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.7,
+            "mu": 0.9434,
+            "theta_deg": 12.7038,
+            "limit_ratio": 2.1173,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.7,
+            "mu": 0.9434,
+            "theta_deg": 12.7038,
+            "limit_ratio": 1.0586,
+            "within_limits": false
+          }
+        },
+        "e15_side": {
+          "F0_kn": 15535.852,
+          "T_ms": 6.9384,
+          "td_over_T": 0.01385,
+          "dt_us": 0.9613,
+          "x_max_mm": 55.272,
+          "x_el_mm": 59.74,
+          "mu": 0.9252,
+          "theta_deg": 12.4669,
+          "yielded": false,
+          "x_over_t": 9.212,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_side": {
+          "F0_kn": 24064.621,
+          "T_ms": 6.9384,
+          "td_over_T": 0.02351,
+          "dt_us": 1.6314,
+          "x_max_mm": 202.454,
+          "x_el_mm": 59.74,
+          "mu": 3.3889,
+          "theta_deg": 39.0011,
+          "yielded": true,
+          "x_over_t": 33.742,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_roof": {
+          "F0_kn": 32942.867,
+          "T_ms": 6.9384,
+          "td_over_T": 0.03911,
+          "dt_us": 2.7133,
+          "x_max_mm": 919.278,
+          "x_el_mm": 59.74,
+          "mu": 15.388,
+          "theta_deg": 74.7862,
+          "yielded": true,
+          "x_over_t": 153.213,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        }
+      }
+    },
+    {
+      "kind": "plate",
+      "name": "rear end wall 6 mm, header field above the door",
+      "a_m": 0.9,
+      "b_m": 0.27,
+      "t_mm": 6.0,
+      "area_m2": 0.243,
+      "mass_kg": 13.8753,
+      "areal_kg_m2": 57.1,
+      "m_p_nm_per_m": 13500.0,
+      "q_u_kpa": 4182.423457,
+      "roark_alpha": 0.02798,
+      "K_n_per_m": 74127021.946893,
+      "R_u_n": 1016328.89997,
+      "x_el_m": 0.013711,
+      "KL_e": 0.284444,
+      "KM_e": 0.16512,
+      "KL_p": 0.427116,
+      "KM_p": 0.260438,
+      "KLM_e": 0.580499,
+      "KLM_p": 0.60976,
+      "half_span_m": 0.135,
+      "loaded_area_m2": 0.243,
+      "limits": {
+        "mu": 10.0,
+        "theta_deg": 6.0,
+        "source": "UFC 3-340-02 / PDC-TR 06-08 steel plates, moderate damage (owner values, approximate)"
+      },
+      "limits_heavy": {
+        "mu": null,
+        "theta_deg": 12.0,
+        "source": "PDC-TR 06-08 (Rev 1, 2008) / UFC 3-340-02 (2008) response categories, steel plates, heavy damage / no breach (owner value, APPROXIMATE)"
+      },
+      "face": "end",
+      "statement_face": "ends",
+      "cases": {
+        "a10": {
+          "F0_kn": 18.715,
+          "T_ms": 2.0712,
+          "td_over_T": 2.33295,
+          "dt_us": 20.7116,
+          "x_max_mm": 0.453,
+          "x_el_mm": 13.711,
+          "mu": 0.0331,
+          "theta_deg": 0.1923,
+          "yielded": false,
+          "x_over_t": 0.076,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a20": {
+          "F0_kn": 6.092,
+          "T_ms": 2.0712,
+          "td_over_T": 3.20351,
+          "dt_us": 20.7116,
+          "x_max_mm": 0.152,
+          "x_el_mm": 13.711,
+          "mu": 0.0111,
+          "theta_deg": 0.0645,
+          "yielded": false,
+          "x_over_t": 0.025,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a60": {
+          "F0_kn": 1.712,
+          "T_ms": 2.0712,
+          "td_over_T": 3.73,
+          "dt_us": 20.7116,
+          "x_max_mm": 0.043,
+          "x_el_mm": 13.711,
+          "mu": 0.0031,
+          "theta_deg": 0.0183,
+          "yielded": false,
+          "x_over_t": 0.007,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "b": {
+          "F0_kn": 11894.317,
+          "T_ms": 2.0712,
+          "td_over_T": 0.05575,
+          "dt_us": 1.1547,
+          "x_max_mm": 36.56,
+          "x_el_mm": 13.711,
+          "mu": 2.6665,
+          "theta_deg": 15.1529,
+          "yielded": true,
+          "x_over_t": 6.093,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c": {
+          "F0_kn": 3790.229,
+          "T_ms": 2.0712,
+          "td_over_T": 0.09677,
+          "dt_us": 2.0043,
+          "x_max_mm": 15.577,
+          "x_el_mm": 13.711,
+          "mu": 1.1361,
+          "theta_deg": 6.582,
+          "yielded": true,
+          "x_over_t": 2.596,
+          "within_limits": false,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "c_end": {
+          "F0_kn": 9066.579,
+          "T_ms": 2.0712,
+          "td_over_T": 0.03195,
+          "dt_us": 0.6618,
+          "x_max_mm": 12.265,
+          "x_el_mm": 13.711,
+          "mu": 0.8945,
+          "theta_deg": 5.1911,
+          "yielded": false,
+          "x_over_t": 2.044,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.7,
+            "mu": 1.2295,
+            "theta_deg": 7.1176,
+            "limit_ratio": 1.1863,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.7,
+            "mu": 1.2295,
+            "theta_deg": 7.1176,
+            "limit_ratio": 0.5931,
+            "within_limits": true
+          }
+        },
+        "e15_side": {
+          "F0_kn": 8389.36,
+          "T_ms": 2.0712,
+          "td_over_T": 0.04641,
+          "dt_us": 0.9613,
+          "x_max_mm": 16.893,
+          "x_el_mm": 13.711,
+          "mu": 1.2321,
+          "theta_deg": 7.1326,
+          "yielded": true,
+          "x_over_t": 2.816,
+          "within_limits": false,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "f3_side": {
+          "F0_kn": 12994.895,
+          "T_ms": 2.0712,
+          "td_over_T": 0.07877,
+          "dt_us": 1.6314,
+          "x_max_mm": 77.62,
+          "x_el_mm": 13.711,
+          "mu": 5.6613,
+          "theta_deg": 29.8974,
+          "yielded": true,
+          "x_over_t": 12.937,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_roof": {
+          "F0_kn": 17789.148,
+          "T_ms": 2.0712,
+          "td_over_T": 0.13101,
+          "dt_us": 2.7133,
+          "x_max_mm": 359.045,
+          "x_el_mm": 13.711,
+          "mu": 26.1873,
+          "theta_deg": 69.3939,
+          "yielded": true,
+          "x_over_t": 59.841,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        }
+      }
+    },
+    {
+      "kind": "plate",
+      "name": "rear end wall 6 mm, sill field below the door",
+      "a_m": 0.9,
+      "b_m": 0.08,
+      "t_mm": 6.0,
+      "area_m2": 0.072,
+      "mass_kg": 4.1112,
+      "areal_kg_m2": 57.1,
+      "m_p_nm_per_m": 13500.0,
+      "q_u_kpa": 37396.438173,
+      "roark_alpha": 0.028276,
+      "K_n_per_m": 2819904805.878655,
+      "R_u_n": 2692543.548465,
+      "x_el_m": 0.000955,
+      "KL_e": 0.284444,
+      "KM_e": 0.16512,
+      "KL_p": 0.475643,
+      "KM_p": 0.308952,
+      "KLM_e": 0.580499,
+      "KLM_p": 0.649545,
+      "half_span_m": 0.04,
+      "loaded_area_m2": 0.072,
+      "limits": {
+        "mu": 10.0,
+        "theta_deg": 6.0,
+        "source": "UFC 3-340-02 / PDC-TR 06-08 steel plates, moderate damage (owner values, approximate)"
+      },
+      "limits_heavy": {
+        "mu": null,
+        "theta_deg": 12.0,
+        "source": "PDC-TR 06-08 (Rev 1, 2008) / UFC 3-340-02 (2008) response categories, steel plates, heavy damage / no breach (owner value, APPROXIMATE)"
+      },
+      "face": "end",
+      "statement_face": "ends",
+      "cases": {
+        "a10": {
+          "F0_kn": 5.545,
+          "T_ms": 0.1828,
+          "td_over_T": 26.43456,
+          "dt_us": 1.8279,
+          "x_max_mm": 0.004,
+          "x_el_mm": 0.955,
+          "mu": 0.0041,
+          "theta_deg": 0.0056,
+          "yielded": false,
+          "x_over_t": 0.001,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a20": {
+          "F0_kn": 1.805,
+          "T_ms": 0.1828,
+          "td_over_T": 36.29876,
+          "dt_us": 1.8279,
+          "x_max_mm": 0.001,
+          "x_el_mm": 0.955,
+          "mu": 0.0013,
+          "theta_deg": 0.0018,
+          "yielded": false,
+          "x_over_t": 0.0,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a60": {
+          "F0_kn": 0.507,
+          "T_ms": 0.1828,
+          "td_over_T": 42.26444,
+          "dt_us": 1.8279,
+          "x_max_mm": 0.0,
+          "x_el_mm": 0.955,
+          "mu": 0.0004,
+          "theta_deg": 0.0005,
+          "yielded": false,
+          "x_over_t": 0.0,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "b": {
+          "F0_kn": 3524.242,
+          "T_ms": 0.1828,
+          "td_over_T": 0.63172,
+          "dt_us": 1.1547,
+          "x_max_mm": 2.228,
+          "x_el_mm": 0.955,
+          "mu": 2.3329,
+          "theta_deg": 3.1874,
+          "yielded": true,
+          "x_over_t": 0.371,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "c": {
+          "F0_kn": 1123.031,
+          "T_ms": 0.1828,
+          "td_over_T": 1.09651,
+          "dt_us": 1.8279,
+          "x_max_mm": 0.631,
+          "x_el_mm": 0.955,
+          "mu": 0.6613,
+          "theta_deg": 0.9044,
+          "yielded": false,
+          "x_over_t": 0.105,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "c_end": {
+          "F0_kn": 2686.394,
+          "T_ms": 0.1828,
+          "td_over_T": 0.36207,
+          "dt_us": 0.6618,
+          "x_max_mm": 0.937,
+          "x_el_mm": 0.955,
+          "mu": 0.9809,
+          "theta_deg": 1.3414,
+          "yielded": false,
+          "x_over_t": 0.156,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.4,
+            "mu": 0.9809,
+            "theta_deg": 1.3414,
+            "limit_ratio": 0.2236,
+            "within_limits": true
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.4,
+            "mu": 0.9809,
+            "theta_deg": 1.3414,
+            "limit_ratio": 0.1118,
+            "within_limits": true
+          }
+        },
+        "e15_side": {
+          "F0_kn": 2485.736,
+          "T_ms": 0.1828,
+          "td_over_T": 0.52592,
+          "dt_us": 0.9613,
+          "x_max_mm": 1.108,
+          "x_el_mm": 0.955,
+          "mu": 1.1601,
+          "theta_deg": 1.5863,
+          "yielded": true,
+          "x_over_t": 0.185,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "f3_side": {
+          "F0_kn": 3850.339,
+          "T_ms": 0.1828,
+          "td_over_T": 0.89249,
+          "dt_us": 1.6314,
+          "x_max_mm": 3.869,
+          "x_el_mm": 0.955,
+          "mu": 4.0516,
+          "theta_deg": 5.5242,
+          "yielded": true,
+          "x_over_t": 0.645,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "f3_roof": {
+          "F0_kn": 5270.859,
+          "T_ms": 0.1828,
+          "td_over_T": 1.48442,
+          "dt_us": 1.8279,
+          "x_max_mm": 18.358,
+          "x_el_mm": 0.955,
+          "mu": 19.2264,
+          "theta_deg": 24.6528,
+          "yielded": true,
+          "x_over_t": 3.06,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        }
+      }
+    },
+    {
+      "kind": "plate",
+      "name": "roof 8 mm, field between transverse stiffeners",
+      "a_m": 0.9,
+      "b_m": 0.3125,
+      "t_mm": 8.0,
+      "area_m2": 0.28125,
+      "mass_kg": 20.475,
+      "areal_kg_m2": 72.8,
+      "m_p_nm_per_m": 24000.0,
+      "q_u_kpa": 5856.127507,
+      "roark_alpha": 0.027914,
+      "K_n_per_m": 113595559.422828,
+      "R_u_n": 1647035.861291,
+      "x_el_m": 0.014499,
+      "KL_e": 0.284444,
+      "KM_e": 0.16512,
+      "KL_p": 0.417873,
+      "KM_p": 0.251196,
+      "KLM_e": 0.580499,
+      "KLM_p": 0.60113,
+      "half_span_m": 0.15625,
+      "loaded_area_m2": 0.28125,
+      "limits": {
+        "mu": 10.0,
+        "theta_deg": 6.0,
+        "source": "UFC 3-340-02 / PDC-TR 06-08 steel plates, moderate damage (owner values, approximate)"
+      },
+      "limits_heavy": {
+        "mu": null,
+        "theta_deg": 12.0,
+        "source": "PDC-TR 06-08 (Rev 1, 2008) / UFC 3-340-02 (2008) response categories, steel plates, heavy damage / no breach (owner value, APPROXIMATE)"
+      },
+      "face": "roof",
+      "statement_face": "roof",
+      "cases": {
+        "a10": {
+          "F0_kn": 21.661,
+          "T_ms": 2.0324,
+          "td_over_T": 2.37743,
+          "dt_us": 20.3241,
+          "x_max_mm": 0.343,
+          "x_el_mm": 14.499,
+          "mu": 0.0237,
+          "theta_deg": 0.1258,
+          "yielded": false,
+          "x_over_t": 0.043,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "a20": {
+          "F0_kn": 7.051,
+          "T_ms": 2.0324,
+          "td_over_T": 3.26458,
+          "dt_us": 20.3241,
+          "x_max_mm": 0.115,
+          "x_el_mm": 14.499,
+          "mu": 0.0079,
+          "theta_deg": 0.0421,
+          "yielded": false,
+          "x_over_t": 0.014,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "a60": {
+          "F0_kn": 1.981,
+          "T_ms": 2.0324,
+          "td_over_T": 3.80111,
+          "dt_us": 20.3241,
+          "x_max_mm": 0.033,
+          "x_el_mm": 14.499,
+          "mu": 0.0023,
+          "theta_deg": 0.012,
+          "yielded": false,
+          "x_over_t": 0.004,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "b": {
+          "F0_kn": 13766.57,
+          "T_ms": 2.0324,
+          "td_over_T": 0.05681,
+          "dt_us": 1.1547,
+          "x_max_mm": 23.584,
+          "x_el_mm": 14.499,
+          "mu": 1.6266,
+          "theta_deg": 8.5832,
+          "yielded": true,
+          "x_over_t": 2.948,
+          "within_limits": false,
+          "within_heavy": true,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.5,
+            "mu": 1.6266,
+            "theta_deg": 8.5832,
+            "limit_ratio": 1.4305,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.5,
+            "mu": 1.6266,
+            "theta_deg": 8.5832,
+            "limit_ratio": 0.7153,
+            "within_limits": true
+          }
+        },
+        "c": {
+          "F0_kn": 4386.839,
+          "T_ms": 2.0324,
+          "td_over_T": 0.09862,
+          "dt_us": 2.0043,
+          "x_max_mm": 11.837,
+          "x_el_mm": 14.499,
+          "mu": 0.8164,
+          "theta_deg": 4.3324,
+          "yielded": false,
+          "x_over_t": 1.48,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "c_end": {
+          "F0_kn": 10493.725,
+          "T_ms": 2.0324,
+          "td_over_T": 0.03256,
+          "dt_us": 0.6618,
+          "x_max_mm": 9.439,
+          "x_el_mm": 14.499,
+          "mu": 0.651,
+          "theta_deg": 3.4572,
+          "yielded": false,
+          "x_over_t": 1.18,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "e15_side": {
+          "F0_kn": 9709.907,
+          "T_ms": 2.0324,
+          "td_over_T": 0.0473,
+          "dt_us": 0.9613,
+          "x_max_mm": 12.67,
+          "x_el_mm": 14.499,
+          "mu": 0.8739,
+          "theta_deg": 4.636,
+          "yielded": false,
+          "x_over_t": 1.584,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "f3_side": {
+          "F0_kn": 15040.388,
+          "T_ms": 2.0324,
+          "td_over_T": 0.08027,
+          "dt_us": 1.6314,
+          "x_max_mm": 46.239,
+          "x_el_mm": 14.499,
+          "mu": 3.1891,
+          "theta_deg": 16.4849,
+          "yielded": true,
+          "x_over_t": 5.78,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_roof": {
+          "F0_kn": 20589.292,
+          "T_ms": 2.0324,
+          "td_over_T": 0.1335,
+          "dt_us": 2.7133,
+          "x_max_mm": 203.563,
+          "x_el_mm": 14.499,
+          "mu": 14.0397,
+          "theta_deg": 52.4911,
+          "yielded": true,
+          "x_over_t": 25.445,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.5,
+            "mu": 14.0397,
+            "theta_deg": 52.4911,
+            "limit_ratio": 8.7485,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.5,
+            "mu": 14.0397,
+            "theta_deg": 52.4911,
+            "limit_ratio": 4.3743,
+            "within_limits": false
+          }
+        }
+      }
+    },
+    {
+      "kind": "plate",
+      "name": "rear door 6 mm, latched edges",
+      "a_m": 0.895,
+      "b_m": 0.65,
+      "t_mm": 6.0,
+      "area_m2": 0.58175,
+      "mass_kg": 33.217925,
+      "areal_kg_m2": 57.1,
+      "m_p_nm_per_m": 13500.0,
+      "q_u_kpa": 1155.908996,
+      "roark_alpha": 0.022162,
+      "K_n_per_m": 6670464.931432,
+      "R_u_n": 672450.058562,
+      "x_el_m": 0.10081,
+      "KL_e": 0.284444,
+      "KM_e": 0.16512,
+      "KL_p": 0.360577,
+      "KM_p": 0.193904,
+      "KLM_e": 0.580499,
+      "KLM_p": 0.537759,
+      "half_span_m": 0.325,
+      "loaded_area_m2": 0.58175,
+      "limits": {
+        "mu": 10.0,
+        "theta_deg": 6.0,
+        "source": "UFC 3-340-02 / PDC-TR 06-08 steel plates, moderate damage (owner values, approximate)"
+      },
+      "limits_heavy": {
+        "mu": null,
+        "theta_deg": 12.0,
+        "source": "PDC-TR 06-08 (Rev 1, 2008) / UFC 3-340-02 (2008) response categories, steel plates, heavy damage / no breach (owner value, APPROXIMATE)"
+      },
+      "face": "end",
+      "statement_face": "rear_door",
+      "cases": {
+        "a10": {
+          "F0_kn": 44.804,
+          "T_ms": 10.6829,
+          "td_over_T": 0.4523,
+          "dt_us": 48.3192,
+          "x_max_mm": 7.608,
+          "x_el_mm": 100.81,
+          "mu": 0.0755,
+          "theta_deg": 1.341,
+          "yielded": false,
+          "x_over_t": 1.268,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a20": {
+          "F0_kn": 14.584,
+          "T_ms": 10.6829,
+          "td_over_T": 0.62108,
+          "dt_us": 66.3498,
+          "x_max_mm": 2.894,
+          "x_el_mm": 100.81,
+          "mu": 0.0287,
+          "theta_deg": 0.5101,
+          "yielded": false,
+          "x_over_t": 0.482,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a60": {
+          "F0_kn": 4.098,
+          "T_ms": 10.6829,
+          "td_over_T": 0.72316,
+          "dt_us": 77.2543,
+          "x_max_mm": 0.862,
+          "x_el_mm": 100.81,
+          "mu": 0.0086,
+          "theta_deg": 0.152,
+          "yielded": false,
+          "x_over_t": 0.144,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "b": {
+          "F0_kn": 28475.385,
+          "T_ms": 10.6829,
+          "td_over_T": 0.01081,
+          "dt_us": 1.1547,
+          "x_max_mm": 150.638,
+          "x_el_mm": 100.81,
+          "mu": 1.4943,
+          "theta_deg": 24.8678,
+          "yielded": true,
+          "x_over_t": 25.106,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c": {
+          "F0_kn": 9073.934,
+          "T_ms": 10.6829,
+          "td_over_T": 0.01876,
+          "dt_us": 2.0043,
+          "x_max_mm": 80.148,
+          "x_el_mm": 100.81,
+          "mu": 0.795,
+          "theta_deg": 13.8533,
+          "yielded": false,
+          "x_over_t": 13.358,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c_end": {
+          "F0_kn": 21705.688,
+          "T_ms": 10.6829,
+          "td_over_T": 0.0062,
+          "dt_us": 0.6618,
+          "x_max_mm": 63.329,
+          "x_el_mm": 100.81,
+          "mu": 0.6282,
+          "theta_deg": 11.0264,
+          "yielded": false,
+          "x_over_t": 10.555,
+          "within_limits": false,
+          "within_heavy": true,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.7,
+            "mu": 0.8619,
+            "theta_deg": 14.9677,
+            "limit_ratio": 2.4946,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.7,
+            "mu": 0.8619,
+            "theta_deg": 14.9677,
+            "limit_ratio": 1.2473,
+            "within_limits": false
+          }
+        },
+        "e15_side": {
+          "F0_kn": 20084.404,
+          "T_ms": 10.6829,
+          "td_over_T": 0.009,
+          "dt_us": 0.9613,
+          "x_max_mm": 85.112,
+          "x_el_mm": 100.81,
+          "mu": 0.8443,
+          "theta_deg": 14.6752,
+          "yielded": false,
+          "x_over_t": 14.185,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_side": {
+          "F0_kn": 31110.207,
+          "T_ms": 10.6829,
+          "td_over_T": 0.01527,
+          "dt_us": 1.6314,
+          "x_max_mm": 284.021,
+          "x_el_mm": 100.81,
+          "mu": 2.8174,
+          "theta_deg": 41.1505,
+          "yielded": true,
+          "x_over_t": 47.337,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_roof": {
+          "F0_kn": 42587.807,
+          "T_ms": 10.6829,
+          "td_over_T": 0.0254,
+          "dt_us": 2.7133,
+          "x_max_mm": 1244.902,
+          "x_el_mm": 100.81,
+          "mu": 12.349,
+          "theta_deg": 75.3687,
+          "yielded": true,
+          "x_over_t": 207.484,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        }
+      }
+    },
+    {
+      "kind": "stiffener",
+      "name": "side wall stiffener (130x6 + 70x8), governing tributary",
+      "span_m": 2.5,
+      "tributary_m": 0.5,
+      "web_mm": [
+        130.0,
+        6.0
+      ],
+      "flange_mm": [
+        70.0,
+        8.0
+      ],
+      "plate_t_mm": 6.0,
+      "I_mm4": 9166455,
+      "M_p_nm": 46167.601847,
+      "pna_from_plate_mm": 5.792,
+      "K_n_per_m": 47307707.5968,
+      "R_u_n": 295472.651819,
+      "x_el_m": 0.006246,
+      "mass_kg": 97.6725,
+      "KL_e": 0.533333,
+      "KM_e": 0.406349,
+      "KL_p": 0.5,
+      "KM_p": 0.333333,
+      "KLM_e": 0.761905,
+      "KLM_p": 0.666667,
+      "half_span_m": 1.25,
+      "loaded_area_m2": 1.25,
+      "limits": {
+        "mu": 3.0,
+        "theta_deg": 3.0,
+        "source": "PDC-TR 06-08 compact hot-rolled steel beams, moderate damage (approximate)"
+      },
+      "limits_heavy": {
+        "mu": 12.0,
+        "theta_deg": 10.0,
+        "source": "PDC-TR 06-08 heavy damage for compact steel members (mu 12, theta 10 deg), APPROXIMATE: value to be verified against the document (coordinator decision, conservative; replaces the owner's mu 20)"
+      },
+      "face": "side",
+      "statement_face": "sides",
+      "cases": {
+        "a10": {
+          "F0_kn": 96.271,
+          "T_ms": 7.8804,
+          "td_over_T": 0.61315,
+          "dt_us": 48.3192,
+          "x_max_mm": 2.679,
+          "x_el_mm": 6.246,
+          "mu": 0.4289,
+          "theta_deg": 0.1228,
+          "yielded": false,
+          "x_over_t": 0.446,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a20": {
+          "F0_kn": 31.337,
+          "T_ms": 7.8804,
+          "td_over_T": 0.84196,
+          "dt_us": 66.3498,
+          "x_max_mm": 0.978,
+          "x_el_mm": 6.246,
+          "mu": 0.1566,
+          "theta_deg": 0.0448,
+          "yielded": false,
+          "x_over_t": 0.163,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a60": {
+          "F0_kn": 8.805,
+          "T_ms": 7.8804,
+          "td_over_T": 0.98033,
+          "dt_us": 77.2543,
+          "x_max_mm": 0.287,
+          "x_el_mm": 6.246,
+          "mu": 0.046,
+          "theta_deg": 0.0132,
+          "yielded": false,
+          "x_over_t": 0.048,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "b": {
+          "F0_kn": 61184.756,
+          "T_ms": 7.8804,
+          "td_over_T": 0.01465,
+          "dt_us": 1.1547,
+          "x_max_mm": 251.685,
+          "x_el_mm": 6.246,
+          "mu": 40.297,
+          "theta_deg": 11.3842,
+          "yielded": true,
+          "x_over_t": 41.948,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c": {
+          "F0_kn": 19497.064,
+          "T_ms": 7.8804,
+          "td_over_T": 0.02543,
+          "dt_us": 2.0043,
+          "x_max_mm": 79.364,
+          "x_el_mm": 6.246,
+          "mu": 12.7069,
+          "theta_deg": 3.6329,
+          "yielded": true,
+          "x_over_t": 13.227,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.7,
+            "mu": 14.8222,
+            "theta_deg": 4.2356,
+            "limit_ratio": 4.9407,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.7,
+            "mu": 14.8222,
+            "theta_deg": 4.2356,
+            "limit_ratio": 1.2352,
+            "within_limits": false
+          }
+        },
+        "c_end": {
+          "F0_kn": 46638.78,
+          "T_ms": 7.8804,
+          "td_over_T": 0.0084,
+          "dt_us": 0.6618,
+          "x_max_mm": 50.897,
+          "x_el_mm": 6.246,
+          "mu": 8.1491,
+          "theta_deg": 2.3317,
+          "yielded": true,
+          "x_over_t": 8.483,
+          "within_limits": false,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "e15_side": {
+          "F0_kn": 43155.144,
+          "T_ms": 7.8804,
+          "td_over_T": 0.0122,
+          "dt_us": 0.9613,
+          "x_max_mm": 89.094,
+          "x_el_mm": 6.246,
+          "mu": 14.2647,
+          "theta_deg": 4.0769,
+          "yielded": true,
+          "x_over_t": 14.849,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 1.0,
+            "mu": 31.0849,
+            "theta_deg": 8.8286,
+            "limit_ratio": 10.3616,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 1.0,
+            "mu": 31.0849,
+            "theta_deg": 8.8286,
+            "limit_ratio": 2.5904,
+            "within_limits": false
+          }
+        },
+        "f3_side": {
+          "F0_kn": 66846.17,
+          "T_ms": 7.8804,
+          "td_over_T": 0.0207,
+          "dt_us": 1.6314,
+          "x_max_mm": 598.039,
+          "x_el_mm": 6.246,
+          "mu": 95.7512,
+          "theta_deg": 25.5679,
+          "yielded": true,
+          "x_over_t": 99.673,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.6,
+            "mu": 95.7512,
+            "theta_deg": 25.5679,
+            "limit_ratio": 31.9171,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.6,
+            "mu": 95.7512,
+            "theta_deg": 25.5679,
+            "limit_ratio": 7.9793,
+            "within_limits": false
+          }
+        },
+        "f3_roof": {
+          "F0_kn": 91507.965,
+          "T_ms": 7.8804,
+          "td_over_T": 0.03443,
+          "dt_us": 2.7133,
+          "x_max_mm": 3392.368,
+          "x_el_mm": 6.246,
+          "mu": 543.1473,
+          "theta_deg": 69.7725,
+          "yielded": true,
+          "x_over_t": 565.395,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        }
+      }
+    },
+    {
+      "kind": "stiffener",
+      "name": "roof stiffener (60x4 + 40x4)",
+      "span_m": 0.9,
+      "tributary_m": 0.3125,
+      "web_mm": [
+        60.0,
+        4.0
+      ],
+      "flange_mm": [
+        40.0,
+        4.0
+      ],
+      "plate_t_mm": 8.0,
+      "I_mm4": 941875,
+      "M_p_nm": 8418.82216,
+      "pna_from_plate_mm": 4.625,
+      "K_n_per_m": 104187654.320988,
+      "R_u_n": 149667.949511,
+      "x_el_m": 0.001437,
+      "mass_kg": 23.301,
+      "KL_e": 0.533333,
+      "KM_e": 0.406349,
+      "KL_p": 0.5,
+      "KM_p": 0.333333,
+      "KLM_e": 0.761905,
+      "KLM_p": 0.666667,
+      "half_span_m": 0.45,
+      "loaded_area_m2": 0.28125,
+      "limits": {
+        "mu": 3.0,
+        "theta_deg": 3.0,
+        "source": "PDC-TR 06-08 compact hot-rolled steel beams, moderate damage (approximate)"
+      },
+      "limits_heavy": {
+        "mu": 12.0,
+        "theta_deg": 10.0,
+        "source": "PDC-TR 06-08 heavy damage for compact steel members (mu 12, theta 10 deg), APPROXIMATE: value to be verified against the document (coordinator decision, conservative; replaces the owner's mu 20)"
+      },
+      "face": "roof",
+      "statement_face": "roof",
+      "cases": {
+        "a10": {
+          "F0_kn": 21.661,
+          "T_ms": 2.5936,
+          "td_over_T": 1.86299,
+          "dt_us": 25.9364,
+          "x_max_mm": 0.363,
+          "x_el_mm": 1.437,
+          "mu": 0.2527,
+          "theta_deg": 0.0462,
+          "yielded": false,
+          "x_over_t": 0.045,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "a20": {
+          "F0_kn": 7.051,
+          "T_ms": 2.5936,
+          "td_over_T": 2.55817,
+          "dt_us": 25.9364,
+          "x_max_mm": 0.123,
+          "x_el_mm": 1.437,
+          "mu": 0.0854,
+          "theta_deg": 0.0156,
+          "yielded": false,
+          "x_over_t": 0.015,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "a60": {
+          "F0_kn": 1.981,
+          "T_ms": 2.5936,
+          "td_over_T": 2.97861,
+          "dt_us": 25.9364,
+          "x_max_mm": 0.035,
+          "x_el_mm": 1.437,
+          "mu": 0.0243,
+          "theta_deg": 0.0044,
+          "yielded": false,
+          "x_over_t": 0.004,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": false
+        },
+        "b": {
+          "F0_kn": 13766.57,
+          "T_ms": 2.5936,
+          "td_over_T": 0.04452,
+          "dt_us": 1.1547,
+          "x_max_mm": 109.532,
+          "x_el_mm": 1.437,
+          "mu": 76.2479,
+          "theta_deg": 13.68,
+          "yielded": true,
+          "x_over_t": 13.691,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.5,
+            "mu": 76.2479,
+            "theta_deg": 13.68,
+            "limit_ratio": 25.416,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.5,
+            "mu": 76.2479,
+            "theta_deg": 13.68,
+            "limit_ratio": 6.354,
+            "within_limits": false
+          }
+        },
+        "c": {
+          "F0_kn": 4386.839,
+          "T_ms": 2.5936,
+          "td_over_T": 0.07728,
+          "dt_us": 2.0043,
+          "x_max_mm": 33.63,
+          "x_el_mm": 1.437,
+          "mu": 23.4105,
+          "theta_deg": 4.2739,
+          "yielded": true,
+          "x_over_t": 4.204,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c_end": {
+          "F0_kn": 10493.725,
+          "T_ms": 2.5936,
+          "td_over_T": 0.02552,
+          "dt_us": 0.6618,
+          "x_max_mm": 20.633,
+          "x_el_mm": 1.437,
+          "mu": 14.3635,
+          "theta_deg": 2.6253,
+          "yielded": true,
+          "x_over_t": 2.579,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "e15_side": {
+          "F0_kn": 9709.907,
+          "T_ms": 2.5936,
+          "td_over_T": 0.03706,
+          "dt_us": 0.9613,
+          "x_max_mm": 36.657,
+          "x_el_mm": 1.437,
+          "mu": 25.5177,
+          "theta_deg": 4.657,
+          "yielded": true,
+          "x_over_t": 4.582,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_side": {
+          "F0_kn": 15040.388,
+          "T_ms": 2.5936,
+          "td_over_T": 0.0629,
+          "dt_us": 1.6314,
+          "x_max_mm": 274.377,
+          "x_el_mm": 1.437,
+          "mu": 191.001,
+          "theta_deg": 31.3718,
+          "yielded": true,
+          "x_over_t": 34.297,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_roof": {
+          "F0_kn": 20589.292,
+          "T_ms": 2.5936,
+          "td_over_T": 0.10462,
+          "dt_us": 2.7133,
+          "x_max_mm": 1530.205,
+          "x_el_mm": 1.437,
+          "mu": 1065.2147,
+          "theta_deg": 73.6125,
+          "yielded": true,
+          "x_over_t": 191.276,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.5,
+            "mu": 1065.2147,
+            "theta_deg": 73.6125,
+            "limit_ratio": 355.0716,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.5,
+            "mu": 1065.2147,
+            "theta_deg": 73.6125,
+            "limit_ratio": 88.7679,
+            "within_limits": false
+          }
+        }
+      }
+    },
+    {
+      "kind": "stiffener",
+      "name": "front end wall stiffener (60x4 + 30x4)",
+      "span_m": 0.9,
+      "tributary_m": 0.5,
+      "web_mm": [
+        60.0,
+        4.0
+      ],
+      "flange_mm": [
+        30.0,
+        4.0
+      ],
+      "plate_t_mm": 6.0,
+      "I_mm4": 707552,
+      "M_p_nm": 6299.475,
+      "pna_from_plate_mm": 3.75,
+      "K_n_per_m": 78267480.493827,
+      "R_u_n": 111990.666667,
+      "x_el_m": 0.001431,
+      "mass_kg": 28.2384,
+      "KL_e": 0.533333,
+      "KM_e": 0.406349,
+      "KL_p": 0.5,
+      "KM_p": 0.333333,
+      "KLM_e": 0.761905,
+      "KLM_p": 0.666667,
+      "half_span_m": 0.45,
+      "loaded_area_m2": 0.45,
+      "limits": {
+        "mu": 3.0,
+        "theta_deg": 3.0,
+        "source": "PDC-TR 06-08 compact hot-rolled steel beams, moderate damage (approximate)"
+      },
+      "limits_heavy": {
+        "mu": 12.0,
+        "theta_deg": 10.0,
+        "source": "PDC-TR 06-08 heavy damage for compact steel members (mu 12, theta 10 deg), APPROXIMATE: value to be verified against the document (coordinator decision, conservative; replaces the owner's mu 20)"
+      },
+      "face": "end",
+      "statement_face": "ends",
+      "cases": {
+        "a10": {
+          "F0_kn": 34.658,
+          "T_ms": 3.2943,
+          "td_over_T": 1.46676,
+          "dt_us": 32.9427,
+          "x_max_mm": 0.745,
+          "x_el_mm": 1.431,
+          "mu": 0.5206,
+          "theta_deg": 0.0948,
+          "yielded": false,
+          "x_over_t": 0.124,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a20": {
+          "F0_kn": 11.281,
+          "T_ms": 3.2943,
+          "td_over_T": 2.01409,
+          "dt_us": 32.9427,
+          "x_max_mm": 0.254,
+          "x_el_mm": 1.431,
+          "mu": 0.1777,
+          "theta_deg": 0.0324,
+          "yielded": false,
+          "x_over_t": 0.042,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "a60": {
+          "F0_kn": 3.17,
+          "T_ms": 3.2943,
+          "td_over_T": 2.34511,
+          "dt_us": 32.9427,
+          "x_max_mm": 0.073,
+          "x_el_mm": 1.431,
+          "mu": 0.0508,
+          "theta_deg": 0.0093,
+          "yielded": false,
+          "x_over_t": 0.012,
+          "within_limits": true,
+          "within_heavy": true,
+          "relevant_face": true
+        },
+        "b": {
+          "F0_kn": 22026.512,
+          "T_ms": 3.2943,
+          "td_over_T": 0.03505,
+          "dt_us": 1.1547,
+          "x_max_mm": 314.592,
+          "x_el_mm": 1.431,
+          "mu": 219.8604,
+          "theta_deg": 34.9571,
+          "yielded": true,
+          "x_over_t": 52.432,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c": {
+          "F0_kn": 7018.943,
+          "T_ms": 3.2943,
+          "td_over_T": 0.06084,
+          "dt_us": 2.0043,
+          "x_max_mm": 96.055,
+          "x_el_mm": 1.431,
+          "mu": 67.1306,
+          "theta_deg": 12.0493,
+          "yielded": true,
+          "x_over_t": 16.009,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "c_end": {
+          "F0_kn": 16789.961,
+          "T_ms": 3.2943,
+          "td_over_T": 0.02009,
+          "dt_us": 0.6618,
+          "x_max_mm": 56.806,
+          "x_el_mm": 1.431,
+          "mu": 39.7006,
+          "theta_deg": 7.1948,
+          "yielded": true,
+          "x_over_t": 9.468,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": true,
+          "envelope": {
+            "R_worst_m": 0.7,
+            "mu": 81.4137,
+            "theta_deg": 14.5137,
+            "limit_ratio": 27.1379,
+            "within_limits": false
+          },
+          "envelope_heavy": {
+            "R_worst_m": 0.7,
+            "mu": 81.4137,
+            "theta_deg": 14.5137,
+            "limit_ratio": 6.7845,
+            "within_limits": false
+          }
+        },
+        "e15_side": {
+          "F0_kn": 15535.852,
+          "T_ms": 3.2943,
+          "td_over_T": 0.02918,
+          "dt_us": 0.9613,
+          "x_max_mm": 103.598,
+          "x_el_mm": 1.431,
+          "mu": 72.4022,
+          "theta_deg": 12.9646,
+          "yielded": true,
+          "x_over_t": 17.266,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_side": {
+          "F0_kn": 24064.621,
+          "T_ms": 3.2943,
+          "td_over_T": 0.04952,
+          "dt_us": 1.6314,
+          "x_max_mm": 791.786,
+          "x_el_mm": 1.431,
+          "mu": 553.3598,
+          "theta_deg": 60.3889,
+          "yielded": true,
+          "x_over_t": 131.964,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        },
+        "f3_roof": {
+          "F0_kn": 32942.867,
+          "T_ms": 3.2943,
+          "td_over_T": 0.08237,
+          "dt_us": 2.7133,
+          "x_max_mm": 4371.164,
+          "x_el_mm": 1.431,
+          "mu": 3054.8977,
+          "theta_deg": 84.1223,
+          "yielded": true,
+          "x_over_t": 728.527,
+          "within_limits": false,
+          "within_heavy": false,
+          "relevant_face": false
+        }
+      }
+    }
+  ],
+  "survival": {
+    "side wall 6 mm, RIGHT, field between mid-height stiffener and edge": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60"
+      ],
+      "fails": [
+        "b",
+        "c",
+        "c_end",
+        "e15_side",
+        "f3_side",
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "a10",
+        "a20",
+        "a60",
+        "c",
+        "e15_side",
+        "f3_side"
+      ],
+      "relevant_fails": [
+        "c",
+        "e15_side",
+        "f3_side"
+      ],
+      "relevant_fails_envelope": [
+        "c",
+        "e15_side",
+        "f3_side"
+      ]
+    },
+    "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60"
+      ],
+      "fails": [
+        "b",
+        "c",
+        "c_end",
+        "e15_side",
+        "f3_side",
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "a10",
+        "a20",
+        "a60",
+        "c",
+        "e15_side",
+        "f3_side"
+      ],
+      "relevant_fails": [
+        "c",
+        "e15_side",
+        "f3_side"
+      ],
+      "relevant_fails_envelope": [
+        "c",
+        "e15_side",
+        "f3_side"
+      ]
+    },
+    "front end wall 6 mm, field between mid-height stiffener and edge": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60"
+      ],
+      "fails": [
+        "b",
+        "c",
+        "c_end",
+        "e15_side",
+        "f3_side",
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "a10",
+        "a20",
+        "a60",
+        "c_end"
+      ],
+      "relevant_fails": [
+        "c_end"
+      ],
+      "relevant_fails_envelope": [
+        "c_end"
+      ]
+    },
+    "rear end wall 6 mm, header field above the door": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60",
+        "c_end"
+      ],
+      "fails": [
+        "b",
+        "c",
+        "e15_side",
+        "f3_side",
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "a10",
+        "a20",
+        "a60",
+        "c_end"
+      ],
+      "relevant_fails": [],
+      "relevant_fails_envelope": [
+        "c_end"
+      ]
+    },
+    "rear end wall 6 mm, sill field below the door": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60",
+        "b",
+        "c",
+        "c_end",
+        "e15_side",
+        "f3_side"
+      ],
+      "fails": [
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "a10",
+        "a20",
+        "a60",
+        "c_end"
+      ],
+      "relevant_fails": [],
+      "relevant_fails_envelope": []
+    },
+    "roof 8 mm, field between transverse stiffeners": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60",
+        "c",
+        "c_end",
+        "e15_side"
+      ],
+      "fails": [
+        "b",
+        "f3_side",
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "b",
+        "f3_roof"
+      ],
+      "relevant_fails": [
+        "b",
+        "f3_roof"
+      ],
+      "relevant_fails_envelope": [
+        "b",
+        "f3_roof"
+      ]
+    },
+    "rear door 6 mm, latched edges": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60"
+      ],
+      "fails": [
+        "b",
+        "c",
+        "c_end",
+        "e15_side",
+        "f3_side",
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "a10",
+        "a20",
+        "a60",
+        "c_end"
+      ],
+      "relevant_fails": [
+        "c_end"
+      ],
+      "relevant_fails_envelope": [
+        "c_end"
+      ]
+    },
+    "side wall stiffener (130x6 + 70x8), governing tributary": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60"
+      ],
+      "fails": [
+        "b",
+        "c",
+        "c_end",
+        "e15_side",
+        "f3_side",
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "a10",
+        "a20",
+        "a60",
+        "c",
+        "e15_side",
+        "f3_side"
+      ],
+      "relevant_fails": [
+        "c",
+        "e15_side",
+        "f3_side"
+      ],
+      "relevant_fails_envelope": [
+        "c",
+        "e15_side",
+        "f3_side"
+      ]
+    },
+    "roof stiffener (60x4 + 40x4)": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60"
+      ],
+      "fails": [
+        "b",
+        "c",
+        "c_end",
+        "e15_side",
+        "f3_side",
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "b",
+        "f3_roof"
+      ],
+      "relevant_fails": [
+        "b",
+        "f3_roof"
+      ],
+      "relevant_fails_envelope": [
+        "b",
+        "f3_roof"
+      ]
+    },
+    "front end wall stiffener (60x4 + 30x4)": {
+      "survives": [
+        "a10",
+        "a20",
+        "a60"
+      ],
+      "fails": [
+        "b",
+        "c",
+        "c_end",
+        "e15_side",
+        "f3_side",
+        "f3_roof"
+      ],
+      "relevant_cases": [
+        "a10",
+        "a20",
+        "a60",
+        "c_end"
+      ],
+      "relevant_fails": [
+        "c_end"
+      ],
+      "relevant_fails_envelope": [
+        "c_end"
+      ]
+    }
+  },
+  "protection_limit": {
+    "elements": {
+      "side wall 6 mm, RIGHT, field between mid-height stiffener and edge": {
+        "kind": "plate",
+        "face": "side",
+        "standoff_m": 0.6,
+        "threat_kg": 0.5,
+        "w_max_point_kg": 0.12,
+        "w_max_envelope_kg": 0.12,
+        "fraction_of_threat": 0.24,
+        "survives_threat": false
+      },
+      "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners": {
+        "kind": "plate",
+        "face": "side",
+        "standoff_m": 0.6,
+        "threat_kg": 0.5,
+        "w_max_point_kg": 0.09,
+        "w_max_envelope_kg": 0.09,
+        "fraction_of_threat": 0.18,
+        "survives_threat": false
+      },
+      "front end wall 6 mm, field between mid-height stiffener and edge": {
+        "kind": "plate",
+        "face": "end",
+        "standoff_m": 0.4,
+        "threat_kg": 0.5,
+        "w_max_point_kg": 0.0622,
+        "w_max_envelope_kg": 0.0622,
+        "fraction_of_threat": 0.124,
+        "survives_threat": false
+      },
+      "rear end wall 6 mm, header field above the door": {
+        "kind": "plate",
+        "face": "end",
+        "standoff_m": 0.4,
+        "threat_kg": 0.5,
+        "w_max_point_kg": 0.565,
+        "w_max_envelope_kg": 0.3135,
+        "fraction_of_threat": 0.627,
+        "survives_threat": false
+      },
+      "rear end wall 6 mm, sill field below the door": {
+        "kind": "plate",
+        "face": "end",
+        "standoff_m": 0.4,
+        "threat_kg": 0.5,
+        "w_max_point_kg": 1.0855,
+        "w_max_envelope_kg": 1.0855,
+        "fraction_of_threat": 2.171,
+        "survives_threat": true
+      },
+      "roof 8 mm, field between transverse stiffeners": {
+        "kind": "plate",
+        "face": "roof",
+        "standoff_m": 0.5,
+        "threat_kg": 1.5,
+        "w_max_point_kg": 1.2542,
+        "w_max_envelope_kg": 1.1136,
+        "fraction_of_threat": 0.742,
+        "survives_threat": false
+      },
+      "rear door 6 mm, latched edges": {
+        "kind": "plate",
+        "face": "end",
+        "standoff_m": 0.4,
+        "threat_kg": 0.5,
+        "w_max_point_kg": 0.0488,
+        "w_max_envelope_kg": 0.0488,
+        "fraction_of_threat": 0.098,
+        "survives_threat": false
+      },
+      "side wall stiffener (130x6 + 70x8), governing tributary": {
+        "kind": "stiffener",
+        "face": "side",
+        "standoff_m": 0.6,
+        "threat_kg": 0.5,
+        "w_max_point_kg": 0.1079,
+        "w_max_envelope_kg": 0.1079,
+        "fraction_of_threat": 0.216,
+        "survives_threat": false
+      },
+      "roof stiffener (60x4 + 40x4)": {
+        "kind": "stiffener",
+        "face": "roof",
+        "standoff_m": 0.5,
+        "threat_kg": 1.5,
+        "w_max_point_kg": 0.0556,
+        "w_max_envelope_kg": 0.0556,
+        "fraction_of_threat": 0.037,
+        "survives_threat": false
+      },
+      "front end wall stiffener (60x4 + 30x4)": {
+        "kind": "stiffener",
+        "face": "end",
+        "standoff_m": 0.4,
+        "threat_kg": 0.5,
+        "w_max_point_kg": 0.0207,
+        "w_max_envelope_kg": 0.0207,
+        "fraction_of_threat": 0.041,
+        "survives_threat": false
+      }
+    },
+    "faces": {
+      "roof": {
+        "standoff_m": 0.5,
+        "threat_kg": 1.5,
+        "plates_w_max_kg": 1.1136,
+        "governing_plate": "roof 8 mm, field between transverse stiffeners",
+        "stiffeners_w_max_kg": 0.0556,
+        "governing_stiffener": "roof stiffener (60x4 + 40x4)",
+        "face_w_max_kg": 0.0556,
+        "plates_survive_threat": false
+      },
+      "side": {
+        "standoff_m": 0.6,
+        "threat_kg": 0.5,
+        "plates_w_max_kg": 0.09,
+        "governing_plate": "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners",
+        "stiffeners_w_max_kg": 0.1079,
+        "governing_stiffener": "side wall stiffener (130x6 + 70x8), governing tributary",
+        "face_w_max_kg": 0.09,
+        "plates_survive_threat": false
+      },
+      "end": {
+        "standoff_m": 0.4,
+        "threat_kg": 0.5,
+        "plates_w_max_kg": 0.0488,
+        "governing_plate": "rear door 6 mm, latched edges",
+        "stiffeners_w_max_kg": 0.0207,
+        "governing_stiffener": "front end wall stiffener (60x4 + 30x4)",
+        "face_w_max_kg": 0.0207,
+        "plates_survive_threat": false
+      }
+    },
+    "statement": "Protection limit (SDOF screening, UFC 3-340-02 moderate-damage limits, incident pressure x 1.30 model-uncertainty factor, every burst distance at or beyond the cage): roof plate fields survive 1.11 kg TNT eq. at the 0.50 m roof cage standoff (threat 1.5 kg); side-wall plate fields survive 0.09 kg at the 0.60 m side standoff (threat 0.5 kg); end-wall and rear-door fields survive 0.049 kg at the 0.40 m end standoff (threat 0.5 kg). Larger FPV HE warheads take the plates beyond the moderate-damage limits (deformation beyond moderate damage; this SDOF cannot say whether a plate ruptures). Stiffeners: roof 0.056 kg, side 0.108 kg, front end wall 0.021 kg; the roof stiffeners are weaker than the roof plates (face limit 0.056 kg), the end stiffeners are weaker than the end plates (face limit 0.021 kg).",
+    "basis": "w_max = largest charge with mu and theta within the element limits for every burst distance from the standoff to 3.0 m (step 0.05 m); point value at the standoff alone also given; bisection in log W",
+    "decision": {
+      "options": {
+        "i": "side cage standoff up to 0.60 m (OAW <= 2.25 m)",
+        "ii": "roof cage standoff up to 0.50 m (OAH <= 2.262 m)",
+        "iii": "heavier roof/side plate or closer stiffener spacing within the mass headroom keeping GP margin >= 8 %"
+      },
+      "result": "no option or combination within the bounds makes (b) and (c) pass; implemented the best combination: side standoff 0.60 m, roof standoff 0.50 m, 7 roof stiffeners (pitch 0.3125 m); plates unchanged (roof 8 mm, walls 6 mm)",
+      "selection": "maximise the smaller of (roof plate w_max / 1.5 kg, side plate w_max / 0.5 kg), then the other, within the mass headroom (GP margin >= 8 %) and the envelope bounds; the side wall is capped at 0.09 kg by the left-wall hatch field (2.5 x 0.65 m) at 0.60 m, and 7 mm side plate does not fit the headroom together with it",
+      "end_walls": "no owner option covers the end standoff (kept 0.40 m): the end walls and rear door are the weakest plates"
+    }
+  },
+  "damage_thresholds": {
+    "method": "largest charge (kg TNT eq.) with the element response within the limit set at EVERY burst distance from the face cage standoff out to 3.0 m (step 0.05 m), incident pressure x 1.30; point value at the standoff alone also given; bisection in log W, 1e-4 .. 20 kg (a value of 20 means 'at least')",
+    "sources": "PDC-TR 06-08 (Rev 1, 2008) 'Single degree of freedom structural response limits for antiterrorism design' and UFC 3-340-02 (2008) 'Structures to resist the effects of accidental explosions' response categories; limit values APPROXIMATE (owner-set; tabulated values not re-verified for this revision)",
+    "limit_sets": {
+      "moderate": {
+        "plate": {
+          "mu": 10.0,
+          "theta_deg": 6.0,
+          "source": "UFC 3-340-02 / PDC-TR 06-08 steel plates, moderate damage (owner values, approximate)"
+        },
+        "stiffener": {
+          "mu": 3.0,
+          "theta_deg": 3.0,
+          "source": "PDC-TR 06-08 compact hot-rolled steel beams, moderate damage (approximate)"
+        }
+      },
+      "heavy_no_breach": {
+        "plate": {
+          "mu": null,
+          "theta_deg": 12.0,
+          "source": "PDC-TR 06-08 (Rev 1, 2008) / UFC 3-340-02 (2008) response categories, steel plates, heavy damage / no breach (owner value, APPROXIMATE)"
+        },
+        "stiffener": {
+          "mu": 12.0,
+          "theta_deg": 10.0,
+          "source": "PDC-TR 06-08 heavy damage for compact steel members (mu 12, theta 10 deg), APPROXIMATE: value to be verified against the document (coordinator decision, conservative; replaces the owner's mu 20)"
+        }
+      }
+    },
+    "tables": {
+      "moderate": {
+        "side wall 6 mm, RIGHT, field between mid-height stiffener and edge": {
+          "kind": "plate",
+          "face": "side",
+          "statement_face": "sides",
+          "standoff_m": 0.6,
+          "mu_limit": 10.0,
+          "theta_limit_deg": 6.0,
+          "w_max_point_kg": 0.12,
+          "w_max_envelope_kg": 0.12,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.6,
+            "mu": 0.6236,
+            "theta_deg": 6.0017,
+            "limit_ratio": 1.0003
+          }
+        },
+        "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners": {
+          "kind": "plate",
+          "face": "side",
+          "statement_face": "sides",
+          "standoff_m": 0.6,
+          "mu_limit": 10.0,
+          "theta_limit_deg": 6.0,
+          "w_max_point_kg": 0.09,
+          "w_max_envelope_kg": 0.09,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.6,
+            "mu": 0.4492,
+            "theta_deg": 6.0016,
+            "limit_ratio": 1.0003
+          }
+        },
+        "front end wall 6 mm, field between mid-height stiffener and edge": {
+          "kind": "plate",
+          "face": "end",
+          "statement_face": "ends",
+          "standoff_m": 0.4,
+          "mu_limit": 10.0,
+          "theta_limit_deg": 6.0,
+          "w_max_point_kg": 0.0622,
+          "w_max_envelope_kg": 0.0622,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.4,
+            "mu": 0.44,
+            "theta_deg": 6.0023,
+            "limit_ratio": 1.0004
+          }
+        },
+        "rear end wall 6 mm, header field above the door": {
+          "kind": "plate",
+          "face": "end",
+          "statement_face": "ends",
+          "standoff_m": 0.4,
+          "mu_limit": 10.0,
+          "theta_limit_deg": 6.0,
+          "w_max_point_kg": 0.565,
+          "w_max_envelope_kg": 0.3135,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.6,
+            "mu": 1.0349,
+            "theta_deg": 6.0001,
+            "limit_ratio": 1.0
+          }
+        },
+        "rear end wall 6 mm, sill field below the door": {
+          "kind": "plate",
+          "face": "end",
+          "statement_face": "ends",
+          "standoff_m": 0.4,
+          "mu_limit": 10.0,
+          "theta_limit_deg": 6.0,
+          "w_max_point_kg": 1.0855,
+          "w_max_envelope_kg": 1.0855,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.4,
+            "mu": 4.4031,
+            "theta_deg": 6.0001,
+            "limit_ratio": 1.0
+          }
+        },
+        "roof 8 mm, field between transverse stiffeners": {
+          "kind": "plate",
+          "face": "roof",
+          "statement_face": "roof",
+          "standoff_m": 0.5,
+          "mu_limit": 10.0,
+          "theta_limit_deg": 6.0,
+          "w_max_point_kg": 1.2542,
+          "w_max_envelope_kg": 1.1136,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.9,
+            "mu": 1.1327,
+            "theta_deg": 6.0,
+            "limit_ratio": 1.0
+          }
+        },
+        "rear door 6 mm, latched edges": {
+          "kind": "plate",
+          "face": "end",
+          "statement_face": "rear_door",
+          "standoff_m": 0.4,
+          "mu_limit": 10.0,
+          "theta_limit_deg": 6.0,
+          "w_max_point_kg": 0.0488,
+          "w_max_envelope_kg": 0.0488,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.4,
+            "mu": 0.3388,
+            "theta_deg": 6.0,
+            "limit_ratio": 1.0
+          }
+        },
+        "side wall stiffener (130x6 + 70x8), governing tributary": {
+          "kind": "stiffener",
+          "face": "side",
+          "statement_face": "sides",
+          "standoff_m": 0.6,
+          "mu_limit": 3.0,
+          "theta_limit_deg": 3.0,
+          "w_max_point_kg": 0.1079,
+          "w_max_envelope_kg": 0.1079,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.6,
+            "mu": 2.9994,
+            "theta_deg": 0.8586,
+            "limit_ratio": 0.9998
+          }
+        },
+        "roof stiffener (60x4 + 40x4)": {
+          "kind": "stiffener",
+          "face": "roof",
+          "statement_face": "roof",
+          "standoff_m": 0.5,
+          "mu_limit": 3.0,
+          "theta_limit_deg": 3.0,
+          "w_max_point_kg": 0.0556,
+          "w_max_envelope_kg": 0.0556,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.5,
+            "mu": 2.9973,
+            "theta_deg": 0.5482,
+            "limit_ratio": 0.9991
+          }
+        },
+        "front end wall stiffener (60x4 + 30x4)": {
+          "kind": "stiffener",
+          "face": "end",
+          "statement_face": "ends",
+          "standoff_m": 0.4,
+          "mu_limit": 3.0,
+          "theta_limit_deg": 3.0,
+          "w_max_point_kg": 0.0207,
+          "w_max_envelope_kg": 0.0207,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.4,
+            "mu": 2.9907,
+            "theta_deg": 0.5448,
+            "limit_ratio": 0.9969
+          }
+        }
+      },
+      "heavy_no_breach": {
+        "side wall 6 mm, RIGHT, field between mid-height stiffener and edge": {
+          "kind": "plate",
+          "face": "side",
+          "statement_face": "sides",
+          "standoff_m": 0.6,
+          "mu_limit": null,
+          "theta_limit_deg": 12.0,
+          "w_max_point_kg": 1.2779,
+          "w_max_envelope_kg": 0.3509,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.6,
+            "mu": 1.2607,
+            "theta_deg": 11.9999,
+            "limit_ratio": 1.0
+          }
+        },
+        "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners": {
+          "kind": "plate",
+          "face": "side",
+          "statement_face": "sides",
+          "standoff_m": 0.6,
+          "mu_limit": null,
+          "theta_limit_deg": 12.0,
+          "w_max_point_kg": 0.2137,
+          "w_max_envelope_kg": 0.2137,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.6,
+            "mu": 0.908,
+            "theta_deg": 11.9989,
+            "limit_ratio": 0.9999
+          }
+        },
+        "front end wall 6 mm, field between mid-height stiffener and edge": {
+          "kind": "plate",
+          "face": "end",
+          "statement_face": "ends",
+          "standoff_m": 0.4,
+          "mu_limit": null,
+          "theta_limit_deg": 12.0,
+          "w_max_point_kg": 0.6139,
+          "w_max_envelope_kg": 0.4185,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.65,
+            "mu": 0.8895,
+            "theta_deg": 12.0,
+            "limit_ratio": 1.0
+          }
+        },
+        "rear end wall 6 mm, header field above the door": {
+          "kind": "plate",
+          "face": "end",
+          "statement_face": "ends",
+          "standoff_m": 0.4,
+          "mu_limit": null,
+          "theta_limit_deg": 12.0,
+          "w_max_point_kg": 0.8007,
+          "w_max_envelope_kg": 0.8007,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.4,
+            "mu": 2.0927,
+            "theta_deg": 11.9987,
+            "limit_ratio": 0.9999
+          }
+        },
+        "rear end wall 6 mm, sill field below the door": {
+          "kind": "plate",
+          "face": "end",
+          "statement_face": "ends",
+          "standoff_m": 0.4,
+          "mu_limit": null,
+          "theta_limit_deg": 12.0,
+          "w_max_point_kg": 1.3607,
+          "w_max_envelope_kg": 1.3607,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.4,
+            "mu": 8.9041,
+            "theta_deg": 11.9996,
+            "limit_ratio": 1.0
+          }
+        },
+        "roof 8 mm, field between transverse stiffeners": {
+          "kind": "plate",
+          "face": "roof",
+          "statement_face": "roof",
+          "standoff_m": 0.5,
+          "mu_limit": null,
+          "theta_limit_deg": 12.0,
+          "w_max_point_kg": 1.7149,
+          "w_max_envelope_kg": 1.7149,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.5,
+            "mu": 2.2907,
+            "theta_deg": 12.0004,
+            "limit_ratio": 1.0
+          }
+        },
+        "rear door 6 mm, latched edges": {
+          "kind": "plate",
+          "face": "end",
+          "statement_face": "rear_door",
+          "standoff_m": 0.4,
+          "mu_limit": null,
+          "theta_limit_deg": 12.0,
+          "w_max_point_kg": 0.5399,
+          "w_max_envelope_kg": 0.2508,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.55,
+            "mu": 0.6852,
+            "theta_deg": 11.9996,
+            "limit_ratio": 1.0
+          }
+        },
+        "side wall stiffener (130x6 + 70x8), governing tributary": {
+          "kind": "stiffener",
+          "face": "side",
+          "statement_face": "sides",
+          "standoff_m": 0.6,
+          "mu_limit": 12.0,
+          "theta_limit_deg": 10.0,
+          "w_max_point_kg": 1.3052,
+          "w_max_envelope_kg": 0.3649,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.65,
+            "mu": 11.9996,
+            "theta_deg": 3.4312,
+            "limit_ratio": 1.0
+          }
+        },
+        "roof stiffener (60x4 + 40x4)": {
+          "kind": "stiffener",
+          "face": "roof",
+          "statement_face": "roof",
+          "standoff_m": 0.5,
+          "mu_limit": 12.0,
+          "theta_limit_deg": 10.0,
+          "w_max_point_kg": 0.1505,
+          "w_max_envelope_kg": 0.1505,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.5,
+            "mu": 12.0033,
+            "theta_deg": 2.1944,
+            "limit_ratio": 1.0003
+          }
+        },
+        "front end wall stiffener (60x4 + 30x4)": {
+          "kind": "stiffener",
+          "face": "end",
+          "statement_face": "ends",
+          "standoff_m": 0.4,
+          "mu_limit": 12.0,
+          "theta_limit_deg": 10.0,
+          "w_max_point_kg": 0.0489,
+          "w_max_envelope_kg": 0.0489,
+          "at_least": false,
+          "at_threshold": {
+            "R_worst_m": 0.4,
+            "mu": 12.0144,
+            "theta_deg": 2.1878,
+            "limit_ratio": 1.0012
+          }
+        }
+      }
+    }
+  },
+  "case_table": {
+    "b": {
+      "label": "(b) FPV warhead 1.5 kg TNT eq. on the roof net/cage, at the roof cage standoff 0.50 m",
+      "W_kg": 1.5,
+      "R_m": 0.5,
+      "rows": [
+        {
+          "element": "roof 8 mm, field between transverse stiffeners",
+          "statement_face": "roof",
+          "point_mu": 1.6266,
+          "point_theta_deg": 8.5832,
+          "moderate": {
+            "R_worst_m": 0.5,
+            "mu": 1.6266,
+            "theta_deg": 8.5832,
+            "limit_ratio": 1.4305,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.5,
+            "mu": 1.6266,
+            "theta_deg": 8.5832,
+            "limit_ratio": 0.7153,
+            "within_limits": true,
+            "verdict": "within the no-breach threshold"
+          }
+        },
+        {
+          "element": "roof stiffener (60x4 + 40x4)",
+          "statement_face": "roof",
+          "point_mu": 76.2479,
+          "point_theta_deg": 13.68,
+          "moderate": {
+            "R_worst_m": 0.5,
+            "mu": 76.2479,
+            "theta_deg": 13.68,
+            "limit_ratio": 25.416,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.5,
+            "mu": 76.2479,
+            "theta_deg": 13.68,
+            "limit_ratio": 6.354,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        }
+      ]
+    },
+    "c": {
+      "label": "(c) 0.5 kg TNT eq. on the side cage, at the side cage standoff 0.60 m",
+      "W_kg": 0.5,
+      "R_m": 0.6,
+      "rows": [
+        {
+          "element": "side wall 6 mm, RIGHT, field between mid-height stiffener and edge",
+          "statement_face": "sides",
+          "point_mu": 1.3273,
+          "point_theta_deg": 12.6146,
+          "moderate": {
+            "R_worst_m": 0.7,
+            "mu": 1.478,
+            "theta_deg": 13.9932,
+            "limit_ratio": 2.3322,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.7,
+            "mu": 1.478,
+            "theta_deg": 13.9932,
+            "limit_ratio": 1.1661,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        },
+        {
+          "element": "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners",
+          "statement_face": "sides",
+          "point_mu": 1.215,
+          "point_theta_deg": 15.8758,
+          "moderate": {
+            "R_worst_m": 0.7,
+            "mu": 1.3461,
+            "theta_deg": 17.4886,
+            "limit_ratio": 2.9148,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.7,
+            "mu": 1.3461,
+            "theta_deg": 17.4886,
+            "limit_ratio": 1.4574,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        },
+        {
+          "element": "side wall stiffener (130x6 + 70x8), governing tributary",
+          "statement_face": "sides",
+          "point_mu": 12.7069,
+          "point_theta_deg": 3.6329,
+          "moderate": {
+            "R_worst_m": 0.7,
+            "mu": 14.8222,
+            "theta_deg": 4.2356,
+            "limit_ratio": 4.9407,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.7,
+            "mu": 14.8222,
+            "theta_deg": 4.2356,
+            "limit_ratio": 1.2352,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        }
+      ]
+    },
+    "c_end": {
+      "label": "(c) 0.5 kg TNT eq. on the end cage (front end wall, rear end wall, rear door), at the end cage standoff 0.40 m",
+      "W_kg": 0.5,
+      "R_m": 0.4,
+      "rows": [
+        {
+          "element": "front end wall 6 mm, field between mid-height stiffener and edge",
+          "statement_face": "ends",
+          "point_mu": 0.6885,
+          "point_theta_deg": 9.3424,
+          "moderate": {
+            "R_worst_m": 0.7,
+            "mu": 0.9434,
+            "theta_deg": 12.7038,
+            "limit_ratio": 2.1173,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.7,
+            "mu": 0.9434,
+            "theta_deg": 12.7038,
+            "limit_ratio": 1.0586,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        },
+        {
+          "element": "rear end wall 6 mm, header field above the door",
+          "statement_face": "ends",
+          "point_mu": 0.8945,
+          "point_theta_deg": 5.1911,
+          "moderate": {
+            "R_worst_m": 0.7,
+            "mu": 1.2295,
+            "theta_deg": 7.1176,
+            "limit_ratio": 1.1863,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.7,
+            "mu": 1.2295,
+            "theta_deg": 7.1176,
+            "limit_ratio": 0.5931,
+            "within_limits": true,
+            "verdict": "within the no-breach threshold"
+          }
+        },
+        {
+          "element": "rear end wall 6 mm, sill field below the door",
+          "statement_face": "ends",
+          "point_mu": 0.9809,
+          "point_theta_deg": 1.3414,
+          "moderate": {
+            "R_worst_m": 0.4,
+            "mu": 0.9809,
+            "theta_deg": 1.3414,
+            "limit_ratio": 0.2236,
+            "within_limits": true,
+            "verdict": "within moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.4,
+            "mu": 0.9809,
+            "theta_deg": 1.3414,
+            "limit_ratio": 0.1118,
+            "within_limits": true,
+            "verdict": "within the no-breach threshold"
+          }
+        },
+        {
+          "element": "rear door 6 mm, latched edges",
+          "statement_face": "rear_door",
+          "point_mu": 0.6282,
+          "point_theta_deg": 11.0264,
+          "moderate": {
+            "R_worst_m": 0.7,
+            "mu": 0.8619,
+            "theta_deg": 14.9677,
+            "limit_ratio": 2.4946,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.7,
+            "mu": 0.8619,
+            "theta_deg": 14.9677,
+            "limit_ratio": 1.2473,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        },
+        {
+          "element": "front end wall stiffener (60x4 + 30x4)",
+          "statement_face": "ends",
+          "point_mu": 39.7006,
+          "point_theta_deg": 7.1948,
+          "moderate": {
+            "R_worst_m": 0.7,
+            "mu": 81.4137,
+            "theta_deg": 14.5137,
+            "limit_ratio": 27.1379,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.7,
+            "mu": 81.4137,
+            "theta_deg": 14.5137,
+            "limit_ratio": 6.7845,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        }
+      ]
+    },
+    "e15_side": {
+      "label": "(e) 1.5 kg FPV HE (TNT eq.) at the side cage, 0.60 m",
+      "W_kg": 1.5,
+      "R_m": 0.6,
+      "rows": [
+        {
+          "element": "side wall 6 mm, RIGHT, field between mid-height stiffener and edge",
+          "statement_face": "sides",
+          "point_mu": 1.439,
+          "point_theta_deg": 13.6373,
+          "moderate": {
+            "R_worst_m": 1.0,
+            "mu": 2.5708,
+            "theta_deg": 23.4344,
+            "limit_ratio": 3.9057,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 1.0,
+            "mu": 2.5708,
+            "theta_deg": 23.4344,
+            "limit_ratio": 1.9529,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        },
+        {
+          "element": "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners",
+          "statement_face": "sides",
+          "point_mu": 1.3103,
+          "point_theta_deg": 17.0502,
+          "moderate": {
+            "R_worst_m": 1.0,
+            "mu": 2.2923,
+            "theta_deg": 28.2159,
+            "limit_ratio": 4.7026,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 1.0,
+            "mu": 2.2923,
+            "theta_deg": 28.2159,
+            "limit_ratio": 2.3513,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        },
+        {
+          "element": "side wall stiffener (130x6 + 70x8), governing tributary",
+          "statement_face": "sides",
+          "point_mu": 14.2647,
+          "point_theta_deg": 4.0769,
+          "moderate": {
+            "R_worst_m": 1.0,
+            "mu": 31.0849,
+            "theta_deg": 8.8286,
+            "limit_ratio": 10.3616,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 1.0,
+            "mu": 31.0849,
+            "theta_deg": 8.8286,
+            "limit_ratio": 2.5904,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        }
+      ]
+    },
+    "f3_side": {
+      "label": "(f) 3 kg TNT eq. at the side cage, 0.60 m",
+      "W_kg": 3.0,
+      "R_m": 0.6,
+      "rows": [
+        {
+          "element": "side wall 6 mm, RIGHT, field between mid-height stiffener and edge",
+          "statement_face": "sides",
+          "point_mu": 7.2266,
+          "point_theta_deg": 50.6235,
+          "moderate": {
+            "R_worst_m": 0.6,
+            "mu": 7.2266,
+            "theta_deg": 50.6235,
+            "limit_ratio": 8.4372,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.6,
+            "mu": 7.2266,
+            "theta_deg": 50.6235,
+            "limit_ratio": 4.2186,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        },
+        {
+          "element": "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners",
+          "statement_face": "sides",
+          "point_mu": 6.2838,
+          "point_theta_deg": 55.7888,
+          "moderate": {
+            "R_worst_m": 0.6,
+            "mu": 6.2838,
+            "theta_deg": 55.7888,
+            "limit_ratio": 9.2981,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.6,
+            "mu": 6.2838,
+            "theta_deg": 55.7888,
+            "limit_ratio": 4.6491,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        },
+        {
+          "element": "side wall stiffener (130x6 + 70x8), governing tributary",
+          "statement_face": "sides",
+          "point_mu": 95.7512,
+          "point_theta_deg": 25.5679,
+          "moderate": {
+            "R_worst_m": 0.6,
+            "mu": 95.7512,
+            "theta_deg": 25.5679,
+            "limit_ratio": 31.9171,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.6,
+            "mu": 95.7512,
+            "theta_deg": 25.5679,
+            "limit_ratio": 7.9793,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        }
+      ]
+    },
+    "f3_roof": {
+      "label": "(f) 3 kg TNT eq. on the roof cage, 0.50 m",
+      "W_kg": 3.0,
+      "R_m": 0.5,
+      "rows": [
+        {
+          "element": "roof 8 mm, field between transverse stiffeners",
+          "statement_face": "roof",
+          "point_mu": 14.0397,
+          "point_theta_deg": 52.4911,
+          "moderate": {
+            "R_worst_m": 0.5,
+            "mu": 14.0397,
+            "theta_deg": 52.4911,
+            "limit_ratio": 8.7485,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.5,
+            "mu": 14.0397,
+            "theta_deg": 52.4911,
+            "limit_ratio": 4.3743,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        },
+        {
+          "element": "roof stiffener (60x4 + 40x4)",
+          "statement_face": "roof",
+          "point_mu": 1065.2147,
+          "point_theta_deg": 73.6125,
+          "moderate": {
+            "R_worst_m": 0.5,
+            "mu": 1065.2147,
+            "theta_deg": 73.6125,
+            "limit_ratio": 355.0716,
+            "within_limits": false,
+            "verdict": "beyond moderate damage"
+          },
+          "heavy_no_breach": {
+            "R_worst_m": 0.5,
+            "mu": 1065.2147,
+            "theta_deg": 73.6125,
+            "limit_ratio": 88.7679,
+            "within_limits": false,
+            "verdict": "beyond the no-breach threshold"
+          }
+        }
+      ]
+    }
+  },
+  "protection_statement": {
+    "roof": {
+      "standoff_m": 0.5,
+      "moderate": {
+        "plates_w_max_kg": 1.1136,
+        "governing_plate": "roof 8 mm, field between transverse stiffeners",
+        "stiffeners_w_max_kg": 0.0556,
+        "governing_stiffener": "roof stiffener (60x4 + 40x4)",
+        "face_w_max_kg": 0.0556,
+        "governed_by": "stiffener",
+        "limits": "moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg)"
+      },
+      "heavy_no_breach": {
+        "plates_w_max_kg": 1.7149,
+        "governing_plate": "roof 8 mm, field between transverse stiffeners",
+        "stiffeners_w_max_kg": 0.1505,
+        "governing_stiffener": "roof stiffener (60x4 + 40x4)",
+        "face_w_max_kg": 0.1505,
+        "governed_by": "stiffener",
+        "limits": "the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg)"
+      },
+      "reference_threat": {
+        "W": 1.5,
+        "case": "b",
+        "text": "1.5 kg FPV HE top attack on the roof cage",
+        "R_m": 0.5,
+        "within_moderate": false,
+        "within_no_breach": false,
+        "worst_moderate_ratio": 25.416,
+        "worst_no_breach_ratio": 6.354
+      },
+      "additional_cases": [
+        {
+          "case": "f3_roof",
+          "W_kg": 3.0,
+          "R_m": 0.5,
+          "within_moderate": false,
+          "within_no_breach": false,
+          "worst_moderate_ratio": 355.0716,
+          "worst_no_breach_ratio": 88.7679,
+          "plates": {
+            "within_moderate": false,
+            "within_no_breach": false,
+            "worst_moderate_ratio": 8.7485,
+            "worst_no_breach_ratio": 4.3743
+          },
+          "stiffeners": {
+            "within_moderate": false,
+            "within_no_breach": false,
+            "worst_moderate_ratio": 355.0716,
+            "worst_no_breach_ratio": 88.7679
+          }
+        }
+      ],
+      "screening_note": "SDOF screening model, not a test; does not predict Armox 600T fracture",
+      "protection_statement": "Roof (8 mm Armox 600T, 7 transverse stiffeners, roof cage standoff 0.50 m), SDOF screening with the incident pressure x 1.30 and the worst burst distance from the cage out to 3 m. Largest charge survived without exceeding moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg): 0.056 kg TNT eq. (plate fields 1.11 kg, stiffeners 0.056 kg). Largest charge survived without exceeding the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg): 0.15 kg TNT eq. (plate fields 1.71 kg, stiffeners 0.15 kg). Reference threat 1.5 kg FPV HE top attack on the roof cage (1.5 kg at 0.50 m): plate fields beyond moderate damage but within the no-breach threshold; stiffeners beyond the no-breach threshold. 3 kg TNT eq. on the roof cage, 0.50 m: beyond the no-breach threshold. This is an SDOF screening model, not a test: it does not predict fracture of the Armox 600T (a low-elongation armour steel), of the welds or of the fasteners, ignores fragments, and the damage thresholds are approximate (PDC-TR 06-08 / UFC 3-340-02 response categories)."
+    },
+    "sides": {
+      "standoff_m": 0.6,
+      "moderate": {
+        "plates_w_max_kg": 0.09,
+        "governing_plate": "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners",
+        "stiffeners_w_max_kg": 0.1079,
+        "governing_stiffener": "side wall stiffener (130x6 + 70x8), governing tributary",
+        "face_w_max_kg": 0.09,
+        "governed_by": "plate",
+        "limits": "moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg)"
+      },
+      "heavy_no_breach": {
+        "plates_w_max_kg": 0.2137,
+        "governing_plate": "side wall 6 mm, LEFT, middle field between hatch-sill and hatch-head stiffeners",
+        "stiffeners_w_max_kg": 0.3649,
+        "governing_stiffener": "side wall stiffener (130x6 + 70x8), governing tributary",
+        "face_w_max_kg": 0.2137,
+        "governed_by": "plate",
+        "limits": "the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg)"
+      },
+      "reference_threat": {
+        "W": 0.5,
+        "case": "c",
+        "text": "0.5 kg at the side cage",
+        "R_m": 0.6,
+        "within_moderate": false,
+        "within_no_breach": false,
+        "worst_moderate_ratio": 4.9407,
+        "worst_no_breach_ratio": 1.4574
+      },
+      "additional_cases": [
+        {
+          "case": "e15_side",
+          "W_kg": 1.5,
+          "R_m": 0.6,
+          "within_moderate": false,
+          "within_no_breach": false,
+          "worst_moderate_ratio": 10.3616,
+          "worst_no_breach_ratio": 2.5904,
+          "plates": {
+            "within_moderate": false,
+            "within_no_breach": false,
+            "worst_moderate_ratio": 4.7026,
+            "worst_no_breach_ratio": 2.3513
+          },
+          "stiffeners": {
+            "within_moderate": false,
+            "within_no_breach": false,
+            "worst_moderate_ratio": 10.3616,
+            "worst_no_breach_ratio": 2.5904
+          }
+        },
+        {
+          "case": "f3_side",
+          "W_kg": 3.0,
+          "R_m": 0.6,
+          "within_moderate": false,
+          "within_no_breach": false,
+          "worst_moderate_ratio": 31.9171,
+          "worst_no_breach_ratio": 7.9793,
+          "plates": {
+            "within_moderate": false,
+            "within_no_breach": false,
+            "worst_moderate_ratio": 9.2981,
+            "worst_no_breach_ratio": 4.6491
+          },
+          "stiffeners": {
+            "within_moderate": false,
+            "within_no_breach": false,
+            "worst_moderate_ratio": 31.9171,
+            "worst_no_breach_ratio": 7.9793
+          }
+        }
+      ],
+      "screening_note": "SDOF screening model, not a test; does not predict Armox 600T fracture",
+      "protection_statement": "Side walls (6 mm Armox 600T, T and hatch-frame stiffeners, side cage standoff 0.60 m), SDOF screening with the incident pressure x 1.30 and the worst burst distance from the cage out to 3 m. Largest charge survived without exceeding moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg): 0.090 kg TNT eq. (plate fields 0.090 kg, stiffeners 0.11 kg). Largest charge survived without exceeding the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg): 0.21 kg TNT eq. (plate fields 0.21 kg, stiffeners 0.36 kg). Reference threat 0.5 kg at the side cage (0.5 kg at 0.60 m): beyond the no-breach threshold. 1.5 kg FPV HE (TNT eq.) at the side cage, 0.60 m: beyond the no-breach threshold. 3 kg TNT eq. at the side cage, 0.60 m: beyond the no-breach threshold. This is an SDOF screening model, not a test: it does not predict fracture of the Armox 600T (a low-elongation armour steel), of the welds or of the fasteners, ignores fragments, and the damage thresholds are approximate (PDC-TR 06-08 / UFC 3-340-02 response categories)."
+    },
+    "ends": {
+      "standoff_m": 0.4,
+      "moderate": {
+        "plates_w_max_kg": 0.0622,
+        "governing_plate": "front end wall 6 mm, field between mid-height stiffener and edge",
+        "stiffeners_w_max_kg": 0.0207,
+        "governing_stiffener": "front end wall stiffener (60x4 + 30x4)",
+        "face_w_max_kg": 0.0207,
+        "governed_by": "stiffener",
+        "limits": "moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg)"
+      },
+      "heavy_no_breach": {
+        "plates_w_max_kg": 0.4185,
+        "governing_plate": "front end wall 6 mm, field between mid-height stiffener and edge",
+        "stiffeners_w_max_kg": 0.0489,
+        "governing_stiffener": "front end wall stiffener (60x4 + 30x4)",
+        "face_w_max_kg": 0.0489,
+        "governed_by": "stiffener",
+        "limits": "the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg)"
+      },
+      "reference_threat": {
+        "W": 0.5,
+        "case": "c_end",
+        "text": "0.5 kg at the end cage",
+        "R_m": 0.4,
+        "within_moderate": false,
+        "within_no_breach": false,
+        "worst_moderate_ratio": 27.1379,
+        "worst_no_breach_ratio": 6.7845
+      },
+      "additional_cases": [],
+      "screening_note": "SDOF screening model, not a test; does not predict Armox 600T fracture",
+      "protection_statement": "End walls (front and rear, 6 mm Armox 600T, front end-wall stiffener, end cage standoff 0.40 m), SDOF screening with the incident pressure x 1.30 and the worst burst distance from the cage out to 3 m. Largest charge survived without exceeding moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg): 0.021 kg TNT eq. (plate fields 0.062 kg, stiffeners 0.021 kg). Largest charge survived without exceeding the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg): 0.049 kg TNT eq. (plate fields 0.42 kg, stiffeners 0.049 kg). Reference threat 0.5 kg at the end cage (0.5 kg at 0.40 m): beyond the no-breach threshold. This is an SDOF screening model, not a test: it does not predict fracture of the Armox 600T (a low-elongation armour steel), of the welds or of the fasteners, ignores fragments, and the damage thresholds are approximate (PDC-TR 06-08 / UFC 3-340-02 response categories)."
+    },
+    "rear_door": {
+      "standoff_m": 0.4,
+      "moderate": {
+        "plates_w_max_kg": 0.0488,
+        "governing_plate": "rear door 6 mm, latched edges",
+        "stiffeners_w_max_kg": null,
+        "governing_stiffener": null,
+        "face_w_max_kg": 0.0488,
+        "governed_by": "plate",
+        "limits": "moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg)"
+      },
+      "heavy_no_breach": {
+        "plates_w_max_kg": 0.2508,
+        "governing_plate": "rear door 6 mm, latched edges",
+        "stiffeners_w_max_kg": null,
+        "governing_stiffener": null,
+        "face_w_max_kg": 0.2508,
+        "governed_by": "plate",
+        "limits": "the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg)"
+      },
+      "reference_threat": {
+        "W": 0.5,
+        "case": "c_end",
+        "text": "0.5 kg at the end cage",
+        "R_m": 0.4,
+        "within_moderate": false,
+        "within_no_breach": false,
+        "worst_moderate_ratio": 2.4946,
+        "worst_no_breach_ratio": 1.2473
+      },
+      "additional_cases": [],
+      "screening_note": "SDOF screening model, not a test; does not predict Armox 600T fracture",
+      "protection_statement": "Rear door (6 mm effective, latched edges, end cage standoff 0.40 m), SDOF screening with the incident pressure x 1.30 and the worst burst distance from the cage out to 3 m. Largest charge survived without exceeding moderate damage (plates mu <= 10 and theta <= 6 deg; stiffeners mu <= 3 and theta <= 3 deg): 0.049 kg TNT eq. (plate fields 0.049 kg). Largest charge survived without exceeding the heavy-damage / no-breach threshold (plates theta <= 12 deg; stiffeners mu <= 12 and theta <= 10 deg): 0.25 kg TNT eq. (plate fields 0.25 kg). Reference threat 0.5 kg at the end cage (0.5 kg at 0.40 m): beyond the no-breach threshold. This is an SDOF screening model, not a test: it does not predict fracture of the Armox 600T (a low-elongation armour steel), of the welds or of the fasteners, ignores fragments, and the damage thresholds are approximate (PDC-TR 06-08 / UFC 3-340-02 response categories)."
+    }
+  },
+  "v5_first_pass_record": {
+    "note": "V5 first pass as published before this follow-up (no uncertainty factor; (b) at 1.0 m on the 3-stiffener roof, (c) at 0.40 m): relevant-face results of the plate fields, theta deg / within limits",
+    "roof_field_b": [
+      8.98,
+      false
+    ],
+    "side_right_c": [
+      7.21,
+      false
+    ],
+    "side_left_c": [
+      9.33,
+      false
+    ],
+    "front_end_wall_c": [
+      7.03,
+      false
+    ],
+    "rear_header_c": [
+      3.9,
+      true
+    ],
+    "rear_sill_c": [
+      1.01,
+      true
+    ],
+    "rear_door_c": [
+      8.34,
+      false
+    ]
+  },
+  "notes": [
+    "the response is not monotonic in burst distance in the near field (the KG free-air duration makes the triangular-pulse impulse fall as Z falls): single-point results at the standoff can be unconservative; the envelope over all burst distances at or beyond the standoff is the basis of the protection limit",
+    "the uncertainty factor is validated only for 9..100 kPa incident pressure at Z about 2.7..11; cases (b) and (c) are extrapolations far outside that range",
+    "x_over_t >> 1 means the bending-only SDOF is far outside small-deflection validity: real plates carry load in membrane tension (smaller deflection than computed, but edge/weld tension not captured)",
+    "Armox 600T has low elongation; the ductility limits are for structural steel and do not exclude cracking",
+    "a surface burst on soil is commonly treated with an enhanced charge factor of about 1.8 (not modelled)",
+    "uniform peak pressure over each field: very conservative for the near-field cases (b) and (c) on long fields"
+  ]
+}

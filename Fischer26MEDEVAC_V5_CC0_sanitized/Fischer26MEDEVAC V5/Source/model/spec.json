@@ -1,0 +1,2541 @@
+{
+  "capsule": {
+    "internal_m": [
+      2.5,
+      0.9,
+      1.0
+    ],
+    "external_m": [
+      2.562,
+      0.962,
+      1.062
+    ],
+    "area_m2": 11.3,
+    "wall_areal_kg_m2": 57.1,
+    "roof_areal_kg_m2": 72.8,
+    "m_steel": 568,
+    "m_liner": 113,
+    "m_armour_total": 708,
+    "m_stiffeners": 116.5
+  },
+  "stiffeners": {
+    "side_walls_kg": 94.1,
+    "roof_kg": 19.8,
+    "front_end_wall_kg": 2.5,
+    "total_kg": 116.5,
+    "tripping_brackets_n": 8,
+    "tripping_bracket_each_kg": 0.196,
+    "tripping_brackets_kg": 1.57,
+    "side_len_m": 8.8,
+    "side_section_mm2": 1340.0,
+    "roof_n": 7,
+    "roof_spacing_m": 0.3125,
+    "roof_section_mm2": 400.0,
+    "front_n": 1,
+    "front_section_mm2": 360.0,
+    "span_m": 0.9,
+    "rear_end_wall": "door + sill + header, no stiffener",
+    "hatch_frame": "left-wall sill and head stiffeners and the two 0.65 m verticals are L sections (same web and flange, flanges turned away from the hatch opening); right wall mid-height stiffener is a T",
+    "basis": "length x (web + outer flange) x rho; roof and front stiffeners counted over the cap_wid span; side walls include the hatch-frame tripping brackets"
+  },
+  "litters": {
+    "litter_len_mm": 2290.0,
+    "litter_wid_mm": 560.0,
+    "cell_internal_mm": [
+      2500,
+      900,
+      1000
+    ],
+    "lower_bed_mm": 150,
+    "upper_bed_mm": 600,
+    "pitch_mm": 450,
+    "depth_mm": 60,
+    "lower_underside_mm": 90,
+    "upper_underside_mm": 540,
+    "clear_above_lower_mm": 390,
+    "clear_above_upper_mm": 400,
+    "clear_required_mm": 350,
+    "clear_lower_ok": true,
+    "clear_upper_ok": true,
+    "length_margin_mm": 210,
+    "width_margin_mm": 340,
+    "basis": "heights above the cell floor (liner face) to the top surface of each litter bed"
+  },
+  "cage": {
+    "envelope_m": [
+      3.362,
+      2.162,
+      1.562
+    ],
+    "standoff_m": {
+      "side": 0.6,
+      "roof": 0.5,
+      "end": 0.4
+    },
+    "area_m2": 24.53,
+    "mass_kg": 314,
+    "mass_exact_kg": 313.928
+  },
+  "battery": {
+    "cells_series": 108,
+    "cell_ah": 125.0,
+    "kwh_nominal": 43.2,
+    "kwh_usable": 38.88,
+    "pack_kwh": 43.2,
+    "sized_kwh": 41.31,
+    "margin_pct": 4.58,
+    "margin_min_pct": 3.0,
+    "governing_case": "generator-failure full mission, hard ground",
+    "silent_leg_required_kwh": 32.51,
+    "full_mission_required_kwh": 41.31,
+    "mass_kg": 288.0,
+    "silent_leg_kwh": 23.41,
+    "full_mission_on_battery_kwh": 33.8,
+    "selection_iterations": 2
+  },
+  "performance": {
+    "gross_mass_kg": 4638,
+    "gross_weight_kn": 45.5,
+    "power_basis": "DC at the battery terminals (= sprocket power / drivetrain_eff); motor ratings are shaft",
+    "cruise_power_hard_kw": 11.85,
+    "cruise_power_firm_field_kw": 23.7,
+    "cruise_power_soft_kw": 42.66,
+    "grade_force_n": 22761,
+    "grade_power_kw": 39.52,
+    "grade_power_shaft_kw": 36.36,
+    "motor_peak_kw": 40.0,
+    "motor_peak_kw_basis": "shaft, both motors",
+    "grade_ok": true,
+    "hotel_hv_kw": 0.897,
+    "hotel_genset_on_hv_kw": 1.549,
+    "genset_net_to_traction_kw": 25.526,
+    "genset_net_basis": "gen_kw x rectifier_eff - (hotel + cooling kit) / dcdc_eff (cooling kit on while the genset runs)",
+    "gen_sustains_cruise_hard": true,
+    "gen_sustains_cruise_firm_field": true,
+    "gen_sustains_cruise_soft": false,
+    "range_battery_hard_km": 45.8,
+    "range_battery_firm_field_km": 23.7,
+    "range_battery_soft_km": 13.4,
+    "range_battery_hard_with_reserve_km": 34.3,
+    "range_battery_hard_contingency_km": 41.6,
+    "contingency_40km_met": true,
+    "range_battery_basis": "usable pack energy / (traction DC power + hotel load at HV side)",
+    "range_generator_hard_km": 88.6,
+    "range_generator_hard_cooling_off_km": 93.2,
+    "range_generator_basis": "fuel kWh x rectifier_eff / (traction DC + genset-on hotel incl. cooling kit, HV side) x cruise speed",
+    "range_combined_hard_km": 134.4,
+    "mud_speed_at_motor_cont_kmh": 7.6,
+    "mud_speed_genset_only_kmh": 9.0,
+    "mud_cruise_exceeds_motor_cont": true,
+    "ground_pressure_kpa": 13.8,
+    "ground_pressure_limit_kpa": 15.0,
+    "ground_pressure_margin_pct": 8.25,
+    "ground_pressure_margin_min_pct": 3.0,
+    "ground_pressure_ok": true,
+    "ground_pressure_margin_target_pct": 8.0,
+    "ground_pressure_target_met": true,
+    "ground_pressure_mass_headroom_to_target_kg": 12.4,
+    "length_to_centres": 1.768,
+    "mmp_kpa": 47.9,
+    "mmp_kpa_exact": 47.949844338351696,
+    "mmp_max_kpa": 50.0,
+    "mmp_ok": true,
+    "mmp_band": "good for soft soils (<150 kPa)",
+    "load_per_track_kg": 2319,
+    "mission_time_h": 2.67
+  },
+  "vehicle": {
+    "overall_len_m": 4.652,
+    "overall_wid_m": 2.21,
+    "hull_roof_m": 1.762,
+    "overall_hgt_m": 2.262,
+    "ground_clearance_m": 0.5,
+    "floor_pan_m": 0.2,
+    "track_centres_m": 1.64,
+    "track_width_m": 0.57,
+    "track_contact_len_m": 2.9,
+    "oaw_max_m": 2.25,
+    "oah_max_m": 2.262,
+    "oaw_ok": true,
+    "oah_ok": true,
+    "front_module_len_m": 0.63,
+    "rear_overhang_m": 0.66,
+    "overall_len_over_tow_lugs_m": 4.748,
+    "overall_len_over_tow_lugs_basis": "front tow-lug tip (guard front face + 0.096 m, CAD: rail tip 10 mm behind it, 12 mm end cap, 94 mm lug) to the rear extremity (track end or rear bay, whichever is further aft); RE-BASELINE owner data: 4.353 m at the V5 geometry (V5 lug 0.086 m)",
+    "rear_bay_x_m": [
+      -1.291,
+      -1.941
+    ],
+    "rear_extremity_x_m": -2.341,
+    "departure_angle_deg": 26.8,
+    "departure_angle_governing": "track rear run (wheel 5 to the sprocket envelope)",
+    "departure_angle_body_limited_deg": 31.1,
+    "departure_angle_body_point": [
+      "bay hood rear tongue bottom",
+      -2.341,
+      0.5
+    ],
+    "departure_angle_body_points_deg": {
+      "rear bay bottom rear corner": 52.6,
+      "tow-frame beam bottom rear edge": 54.73,
+      "tow lug tip": 49.62,
+      "bay hood rear tongue bottom": 31.07
+    },
+    "track_rear_run_deg": 26.8,
+    "track_front_run_deg": 21.6,
+    "departure_angle_basis": "CAD FINDINGS CLOSED (owner decision 7): smallest angle of a line tangent to the rear road wheel's band envelope (wheel 5 at ride, x = -1.450 m, z = r, r = road-wheel envelope radius) that touches the rear-most low parts: the track rear run (common tangent to the sprocket envelope, x = -1.886 m, z = r + raise: atan(raise / (x_sp - L/2))) and every body point behind the wheel-5 centre (rear bay bottom rear corner, rear tow frame beam and lug); measured the same way in cad/build_cad.py --verify. Was a construct (pan keel / bay corner tangent to the sprocket envelope, 29.9 deg) whose line passed inside the wheel-5 envelope. No departure-angle requirement exists (as for the approach angle)",
+    "approach_angle_cad_deg": 40.3,
+    "approach_angle_cad_basis": "cad/README.md V5 (CAD data, sprocket/idler raise 0.060 m): deck edge X 2.311 m, Z 0.500 m",
+    "approach_angle_deg": 52.0,
+    "approach_angle_points_deg": {
+      "deck front-bottom edge": 56.18,
+      "front tow-lug tip (underside)": 52.01
+    },
+    "approach_angle_note": "CAD FINDINGS CLOSED: the smallest angle over the front body points (deck front-bottom edge and the front tow-lug tip underside; the lug governs since the idler moved forward and up), measured the same way in cad/build_cad.py --verify",
+    "approach_angle_basis": "line from the front deck edge (x = cage/2 + front module, z = ground clearance) tangent to the idler envelope (x = 2.006 m, z = road-wheel radius + sprocket_raise_m, r = road-wheel radius); the V5 CAD geometry (idler x 1.711 m, raise 0.060 m) gives 40.3 deg (CAD 40.3); the SUSPENSION REDESIGN raise 0.220 m and the 2.90 m contact give this value"
+  },
+  "chassis": {
+    "lines": [
+      {
+        "item": "track_bands",
+        "mass_kg": 416.553,
+        "basis": "2 x band length 9.135 m (mid-plane, wheel-centre polygon + wrap) x width 0.570 m x 40 kg/m2",
+        "status": "ASSUMED areal mass (supplier value OPEN); length CALCULATED"
+      },
+      {
+        "item": "hull_tub_plates",
+        "mass_kg": 160.948,
+        "basis": "V floor pan 6 mm S355 (cad/build_cad.py relations): 2 V plates 2550 x 532.4 mm 127.88 kg, 2 side strips 2550 x 80 mm 19.22 kg, 2 pentagon end plates 147000 mm2 13.85 kg (half-width 525 mm = inner gap / 2)",
+        "status": "CALCULATED (CAD relations)"
+      },
+      {
+        "item": "frame_beams",
+        "mass_kg": 122.255,
+        "basis": "RHS 80x120x5 S355, 2 x 2.884 m main beam 86.03 kg (1900 mm2; +-1.442 m = front/rear wheel x at the bump stop); extensions to the idler/sprocket bosses 2 x 2 side plates per end, 8 mm, drawn outline minus the boss disc (front 0.0446, rear 0.0267 m2) 17.91 kg (t ASSUMED); 4 boss rings OD 160 x 10 wall x 80 mm 11.84 kg (ASSUMED); 8 boss end discs (D 140, outer with a 80 bore) 6.47 kg",
+        "status": "CALCULATED geometry / ASSUMED plates"
+      },
+      {
+        "item": "road_wheels",
+        "mass_kg": 239.912,
+        "basis": "10 x 23.991 kg: A356 hub 6.026 kg + press-on tyre 17.965 kg (rubber 10.191, steel band 7.774), D 360 x 199 mm; CALCULATED: rubber annulus D 360 / 270 x 199 mm at 1150 kg/m3 + steel base band 6 mm + A356 hub (rim 8 mm, web 12 mm, boss OD 95 mm over the bearing OD 75 mm); capacity CATALOG Camso 14x5x10 press-on 795 kg at 25 km/h x b / 127 mm (https://admin.bigtyres.co.uk/media/landingpages/documents/camso_presson_tyre_databook.pdf)",
+        "status": "CALCULATED mass / CATALOG capacity"
+      },
+      {
+        "item": "sprockets",
+        "mass_kg": 41.961,
+        "basis": "2 x 20.98 kg: 2 S355 discs D 360 x 10 mm (15.98 kg) + drive bars 3.0 + hub flange 2.0 kg",
+        "status": "ASSUMED (no sprocket design)"
+      },
+      {
+        "item": "idlers",
+        "mass_kg": 47.982,
+        "basis": "2 x 23.991 kg: same wheel as the road wheels",
+        "status": "ASSUMED (same wheel)"
+      },
+      {
+        "item": "hubs_bearings",
+        "mass_kg": 72.266,
+        "basis": "10 road wheels x (spindle 45 mm 42CrMo4 x 319 mm 3.983 kg + 2 x SKF 32009 X 0.344 kg + sundries 0.30 + collar 0.40 kg) + 2 idlers x (stub axle OD 80 x 200 mm 7.89 kg + same bearing set); sprockets on the hub motors (motor line)",
+        "status": "CALCULATED spindle / CATALOG bearings / ASSUMED sundries, stub axle"
+      },
+      {
+        "item": "tensioners",
+        "mass_kg": 20.0,
+        "basis": "2 x 10.0 kg idler tensioner (grease cylinder, recoil spring, slide)",
+        "status": "ASSUMED"
+      },
+      {
+        "item": "suspension_stations",
+        "mass_kg": 267.905,
+        "basis": "10 x 26.791 kg coil-over station (arm, saddle, lug, spring, damper, spherical bearings, pins, upper bracket, pivot)",
+        "status": "SIZED (structural.py suspension)"
+      },
+      {
+        "item": "bump_stops",
+        "mass_kg": 0.611,
+        "basis": "10 x 0.061 kg internal MCU jounce bumper + cup washer",
+        "status": "SIZED / ASSUMED material data"
+      },
+      {
+        "item": "module_mount_brackets",
+        "mass_kg": 63.904,
+        "basis": "8 x 7.988 kg bolted track-module-to-hull mounts (riser on the frame beam, cross box under the hull V plate, seat plate, 4 x M16 10.9; structural.py module_mounts)",
+        "status": "SIZED (structural.py module_mounts)"
+      },
+      {
+        "item": "front_module_rails",
+        "mass_kg": 34.846,
+        "basis": "2 x module rail (structural.py front_module.rails)",
+        "status": "SIZED (structural.py)"
+      },
+      {
+        "item": "tow_eyes",
+        "mass_kg": 36.147,
+        "basis": "rear tow frame 31.97 kg (2 RHS 50x80x8 ties 20.79, RHS 50x80x5 cross beam 8.48, 2 caps 1.61, 2 lugs 15 mm 1.09) + front 2 lugs 0.958 + 2 end caps 3.222 kg",
+        "status": "SIZED (structural.py rear_tow_frame, front lugs) / drawn geometry"
+      },
+      {
+        "item": "tow_base_backing",
+        "mass_kg": 14.712,
+        "basis": "FINAL PASS: tie-base reinforcement of the hull rear end plate: 2 backing plates 25 mm (0.0094 m2 each, |Y| 0.400..0.519 m, EN 10164 Z35) 3.68 kg + top chord flat 140x10 x 1.038 m 11.41 kg - 2 tie cut-outs in the 6 mm end plate -0.38 kg",
+        "status": "SIZED (plate_fe.py tow_base)"
+      },
+      {
+        "item": "hull_hard_points",
+        "mass_kg": 162.273,
+        "basis": "HULL HARD POINTS (D-49): 2 knee boxes S355 x 2.525 m: top plates 10 mm (|Y| 0.334..0.519, top Z 0.679) 73.34 kg, inner webs 8 mm (|Y| 0.334..0.342) 27.14 kg; 16 bulkheads 8 mm (cell 0.01141 m2) 10.80 kg; 8 tapped bolting blocks 30 x 0.182 x 0.100 m 33.63 kg; 2 rear closure blocks 25 mm (0.00587 m2) 2.30 kg; end liners 6 mm on the V plate and the side strip (front 0.377 / rear 0.351 m) 15.06 kg",
+        "status": "SIZED (plate_fe.py hull_hard_points)"
+      },
+      {
+        "item": "fasteners_allowance",
+        "mass_kg": 64.286,
+        "basis": "5 % of the itemised lines other than the bands (1285.7 kg): fasteners, welds, small brackets",
+        "status": "ASSUMED"
+      }
+    ],
+    "total_kg": 1766.564,
+    "by_status_kg": {
+      "ASSUMED": 84.286,
+      "ASSUMED (no sprocket design)": 41.961,
+      "ASSUMED (same wheel)": 47.982,
+      "ASSUMED areal mass (supplier value OPEN); length CALCULATED": 416.553,
+      "CALCULATED (CAD relations)": 160.948,
+      "CALCULATED geometry / ASSUMED plates": 122.255,
+      "CALCULATED mass / CATALOG capacity": 239.912,
+      "CALCULATED spindle / CATALOG bearings / ASSUMED sundries, stub axle": 72.266,
+      "SIZED (plate_fe.py hull_hard_points)": 162.273,
+      "SIZED (plate_fe.py tow_base)": 14.712,
+      "SIZED (structural.py module_mounts)": 63.904,
+      "SIZED (structural.py rear_tow_frame, front lugs) / drawn geometry": 36.147,
+      "SIZED (structural.py suspension)": 267.905,
+      "SIZED (structural.py)": 34.846,
+      "SIZED / ASSUMED material data": 0.611
+    },
+    "assumed_lines_kg": 590.783,
+    "band_len_per_side_m": 9.1349,
+    "beam": {
+      "beam_len_m": 2.8841,
+      "x_main_end_m": 1.442,
+      "x_idler_m": 2.006,
+      "x_sprocket_m": 1.886,
+      "beam_bot_z_m": 0.235,
+      "beam_top_z_m": 0.355,
+      "pivot_x_m": [
+        1.78166247903554,
+        1.05666247903554,
+        0.33166247903553997,
+        -0.3933375209644599,
+        -1.11833752096446
+      ],
+      "ext_area_front_m2": 0.0446,
+      "ext_area_rear_m2": 0.0267,
+      "ext_outline_front_m": [
+        [
+          1.442044,
+          0.235
+        ],
+        [
+          1.736662,
+          0.275
+        ],
+        [
+          1.826662,
+          0.275
+        ],
+        [
+          2.006,
+          0.36
+        ],
+        [
+          2.016442,
+          0.360684
+        ],
+        [
+          2.026706,
+          0.362726
+        ],
+        [
+          2.036615,
+          0.36609
+        ],
+        [
+          2.046,
+          0.370718
+        ],
+        [
+          2.054701,
+          0.376532
+        ],
+        [
+          2.062569,
+          0.383431
+        ],
+        [
+          2.069468,
+          0.391299
+        ],
+        [
+          2.075282,
+          0.4
+        ],
+        [
+          2.07991,
+          0.409385
+        ],
+        [
+          2.083274,
+          0.419294
+        ],
+        [
+          2.085316,
+          0.429558
+        ],
+        [
+          2.086,
+          0.44
+        ],
+        [
+          2.085316,
+          0.450442
+        ],
+        [
+          2.083274,
+          0.460706
+        ],
+        [
+          2.07991,
+          0.470615
+        ],
+        [
+          2.075282,
+          0.48
+        ],
+        [
+          2.069468,
+          0.488701
+        ],
+        [
+          2.062569,
+          0.496569
+        ],
+        [
+          2.054701,
+          0.503468
+        ],
+        [
+          2.046,
+          0.509282
+        ],
+        [
+          2.036615,
+          0.51391
+        ],
+        [
+          2.026706,
+          0.517274
+        ],
+        [
+          2.016442,
+          0.519316
+        ],
+        [
+          2.006,
+          0.52
+        ],
+        [
+          1.926,
+          0.355
+        ],
+        [
+          1.442044,
+          0.355
+        ]
+      ],
+      "ext_outline_rear_m": [
+        [
+          -1.442044,
+          0.235
+        ],
+        [
+          -1.886,
+          0.36
+        ],
+        [
+          -1.896442,
+          0.360684
+        ],
+        [
+          -1.906706,
+          0.362726
+        ],
+        [
+          -1.916615,
+          0.36609
+        ],
+        [
+          -1.926,
+          0.370718
+        ],
+        [
+          -1.934701,
+          0.376532
+        ],
+        [
+          -1.942569,
+          0.383431
+        ],
+        [
+          -1.949468,
+          0.391299
+        ],
+        [
+          -1.955282,
+          0.4
+        ],
+        [
+          -1.95991,
+          0.409385
+        ],
+        [
+          -1.963274,
+          0.419294
+        ],
+        [
+          -1.965316,
+          0.429558
+        ],
+        [
+          -1.966,
+          0.44
+        ],
+        [
+          -1.965316,
+          0.450442
+        ],
+        [
+          -1.963274,
+          0.460706
+        ],
+        [
+          -1.95991,
+          0.470615
+        ],
+        [
+          -1.955282,
+          0.48
+        ],
+        [
+          -1.949468,
+          0.488701
+        ],
+        [
+          -1.942569,
+          0.496569
+        ],
+        [
+          -1.934701,
+          0.503468
+        ],
+        [
+          -1.926,
+          0.509282
+        ],
+        [
+          -1.916615,
+          0.51391
+        ],
+        [
+          -1.906706,
+          0.517274
+        ],
+        [
+          -1.896442,
+          0.519316
+        ],
+        [
+          -1.886,
+          0.52
+        ],
+        [
+          -1.806,
+          0.355
+        ],
+        [
+          -1.442044,
+          0.355
+        ]
+      ],
+      "rhs_mm": [
+        80.0,
+        120.0,
+        5.0
+      ]
+    },
+    "rear_tow_frame": {
+      "x_hull_m": -1.281,
+      "x_backing_face_m": -1.275,
+      "tie_y_m": [
+        0.45,
+        0.5
+      ],
+      "tie_z_m": [
+        0.618,
+        0.698
+      ],
+      "tie_x_m": [
+        -2.001,
+        -1.275
+      ],
+      "tie_len_m": 0.726,
+      "z_v_at_tie_outer_m": 0.6143,
+      "tie_fits_end_plate": true,
+      "beam_x_m": [
+        -2.001,
+        -1.951
+      ],
+      "beam_y_m": [
+        -0.45,
+        0.45
+      ],
+      "beam_z_m": [
+        0.618,
+        0.698
+      ],
+      "cap_x_m": [
+        -2.021,
+        -2.001
+      ],
+      "cap_y_m": [
+        0.436,
+        0.5
+      ],
+      "lug_y_m": 0.468,
+      "lug_z_m": [
+        0.6505,
+        0.6655
+      ],
+      "lug_hole_x_m": -2.063,
+      "lug_tip_x_m": -2.105,
+      "lug_area_mm2": 4634.1678,
+      "mass_kg": 31.9673,
+      "rear_extremity_m": 2.105
+    },
+    "rear_tow_frame_mass_parts_kg": {
+      "ties": 20.7903,
+      "beam": 8.478,
+      "caps": 1.6077,
+      "lugs": 1.0913
+    },
+    "road_wheel": {
+      "D_bare_mm": 360.0,
+      "width_mm": 199.0,
+      "tyre_base_d_mm": 258.0,
+      "tyre_rubber_kg": 10.1912,
+      "tyre_steel_band_kg": 7.7737,
+      "hub_rim_kg": 3.3509,
+      "hub_web_kg": 1.2513,
+      "hub_boss_kg": 1.4242,
+      "hub_kg": 6.0264,
+      "tyre_kg": 17.9649,
+      "mass_kg": 23.9912,
+      "capacity_kg": 1245.7087,
+      "capacity_kmh": 25.0,
+      "basis": "CALCULATED: rubber annulus D 360 / 270 x 199 mm at 1150 kg/m3 + steel base band 6 mm + A356 hub (rim 8 mm, web 12 mm, boss OD 95 mm over the bearing OD 75 mm); capacity CATALOG Camso 14x5x10 press-on 795 kg at 25 km/h x b / 127 mm (https://admin.bigtyres.co.uk/media/landingpages/documents/camso_presson_tyre_databook.pdf)"
+    },
+    "hull_tub": {
+      "v_plates_kg": 127.884,
+      "side_strips_kg": 19.217,
+      "end_plates_kg": 13.847,
+      "total": 160.948,
+      "pan_len_mm": 2562.0,
+      "inner_len_mm": 2550.0,
+      "slope_len_mm": 532.385,
+      "end_area_mm2": 147000.0,
+      "pan_half_width_mm": 525.0
+    },
+    "track_centres_m": 1.64,
+    "track_inner_gap_m": 1.07,
+    "history": {
+      "v5_lump_kg": 470.0,
+      "v5_published_chassis_line_kg": 548.33,
+      "v5_bottom_up_staged_kg": 1283.16,
+      "note": "V5 470 kg lump + 78.33 kg running-gear deltas; the COIL-OVER B pass staged a bottom-up 1283.16 kg (2.70 m, scaled industrial wheel); replaced here by the parametric lines"
+    },
+    "basis": "sum of the itemised lines; each line carries its basis and status",
+    "tow_base_backing": {
+      "backing_t_m": 0.025,
+      "backing_y_m": [
+        0.4,
+        0.519
+      ],
+      "backing_z_m": [
+        0.5976,
+        0.6248,
+        0.69
+      ],
+      "backing_x_m": [
+        -1.275,
+        -1.25
+      ],
+      "backing_area_m2": 0.0094,
+      "backing_outline_yz_m": [
+        [
+          0.4,
+          0.5976
+        ],
+        [
+          0.519,
+          0.6248
+        ],
+        [
+          0.519,
+          0.69
+        ],
+        [
+          0.4,
+          0.69
+        ]
+      ],
+      "chord_x_m": [
+        -1.275,
+        -1.135
+      ],
+      "chord_y_m": [
+        -0.519,
+        0.519
+      ],
+      "chord_z_m": [
+        0.69,
+        0.7
+      ],
+      "chord_mm": [
+        140.0,
+        10.0
+      ],
+      "end_plate_inner_x_m": -1.275,
+      "mass_parts_kg": {
+        "backings": 3.6813,
+        "chord": 11.4076,
+        "tie_cutouts": -0.3768
+      },
+      "mass_kg": 14.7122
+    },
+    "hull_hard_points": {
+      "fitted": true,
+      "web_y_m": [
+        0.334,
+        0.342
+      ],
+      "top_y_m": [
+        0.334,
+        0.519
+      ],
+      "top_z_m": [
+        0.669,
+        0.679
+      ],
+      "cell_y_m": [
+        0.342,
+        0.519
+      ],
+      "cell_y_lined_m": [
+        0.342,
+        0.513
+      ],
+      "x_m": [
+        -1.25,
+        1.275
+      ],
+      "length_m": 2.525,
+      "side_strip_inner_y_m": 0.519,
+      "bay_outboard_y_m": 0.323,
+      "liner": {
+        "t_m": 0.006,
+        "x_front_m": [
+          0.898,
+          1.275
+        ],
+        "x_rear_m": [
+          -1.25,
+          -0.899
+        ],
+        "len_m": [
+          0.377,
+          0.351
+        ],
+        "bottom_y_m": [
+          0.342,
+          0.519
+        ],
+        "side_y_m": [
+          0.513,
+          0.519
+        ],
+        "side_z_m": [
+          0.6309,
+          0.669
+        ],
+        "area_bottom_m2": 0.0011,
+        "area_side_m2": 0.0002
+      },
+      "t_mm": {
+        "top": 10.0,
+        "web": 8.0,
+        "bulkhead": 8.0,
+        "block": 30.0,
+        "liner": 6.0
+      },
+      "block_len_m": 0.1,
+      "block_width_slope_m": 0.1816,
+      "block_width_slope_lined_m": 0.1754,
+      "rear_closure": {
+        "y_m": [
+          0.334,
+          0.4
+        ],
+        "x_m": [
+          -1.275,
+          -1.25
+        ],
+        "z_m": [
+          0.5825,
+          0.5976,
+          0.679
+        ],
+        "t_m": 0.025,
+        "area_m2": 0.0059
+      },
+      "areas_m2": {
+        "top": 0.0019,
+        "web": 0.0007,
+        "bulkhead": 0.0114,
+        "bulkhead_lined": 0.0101,
+        "block_section": 0.0054,
+        "block_section_lined": 0.0053,
+        "rear_closure": 0.0059,
+        "liner_bottom": 0.0011,
+        "liner_side": 0.0002
+      },
+      "n_bulkheads": 16,
+      "n_bulkheads_lined": 8,
+      "n_blocks": 8,
+      "n_blocks_lined": 4,
+      "web_z_m": [
+        0.5825,
+        0.5843,
+        0.669
+      ],
+      "cg_z_m": 0.6463,
+      "mass_parts_kg": {
+        "top_plates": 73.3386,
+        "inner_webs": 27.1434,
+        "bulkheads": 10.7975,
+        "blocks": 33.627,
+        "rear_closures": 2.3045,
+        "liners": 15.0615
+      },
+      "mass_kg": 162.2725
+    }
+  },
+  "bay_hood": {
+    "x_m": [
+      -2.341,
+      -1.681
+    ],
+    "y_half_m": 0.5,
+    "z_top_m": 1.25,
+    "z_side_bottom_m": 0.78,
+    "z_tongue_bottom_m": 0.5,
+    "z_rope_line_m": 0.658,
+    "z_full_width_from_m": 0.705,
+    "tongue_half_width_m": 0.3712,
+    "rope_inner_edge_y_at_panel_m": 0.4068,
+    "standoff_rear_m": 0.4,
+    "standoff_top_m": 0.5,
+    "band_clearance_m": 0.035,
+    "rope_clearance_m": {
+      "tongue": 0.0351,
+      "rear_panel_above": 0.035,
+      "sides": 0.11
+    },
+    "panels_m2": {
+      "top": 0.66,
+      "rear_upper": 0.545,
+      "rear_tongue": 0.1522,
+      "sides": 0.6204
+    },
+    "area_m2": 1.9776,
+    "areal_kg_m2": 12.8,
+    "panel_mass_kg": {
+      "top": 8.448,
+      "rear_upper": 6.976,
+      "rear_tongue": 1.9481,
+      "sides": 7.9411
+    },
+    "gate_rail_m": 2.082,
+    "gate_rail_kg": 2.4959,
+    "mass_kg": 27.8091,
+    "cg_xz_m": [
+      -2.0791,
+      1.0613
+    ],
+    "bay_rear_unprotected_notches_m": {
+      "y": [
+        0.3712,
+        0.45
+      ],
+      "z": [
+        0.5,
+        0.705
+      ],
+      "each_m2": 0.0162,
+      "note": "bay rear face strip beside the tongue, behind the tow lugs: rope passage, no slats (gap > the 85 mm PG-7 caliber)"
+    },
+    "rear_extremity_m": 2.341,
+    "standoff_rule": "rear panel at the END standoff (cage_standoff_end_m) behind the bay rear face, top panel at the ROOF standoff (cage_standoff_roof_m) above the bay lid (top-attack face); same slat / net construction and areal mass as the cage",
+    "mounting": "on the rear loading gate (bolted to the gate bottom rail and a gate cross rail at the hood top level); swings with the gate",
+    "basis": "FINAL ENGINEERING PASS (owner decision 3); geometry calc.py bay_hood(); clearances and the gate swing verified in cad/build_cad.py --verify"
+  },
+  "mud_kit": {
+    "track_guard_top_run_m": 3.892,
+    "track_guard_top_run_ref_m": 3.322,
+    "mud_kit_track_guards_kg": 27.9347,
+    "band_len_per_side_m": 9.1349,
+    "line_kg": 47.93,
+    "base_kg": 20.0,
+    "basis": "V4 base 20 kg (2.45 x 0.40 m) + track guards 2 x (top run x w - ref) x t x rho"
+  },
+  "front_module_mass": {
+    "deck_t_mm": 6.0,
+    "deck_m": [
+      1.03,
+      1.06
+    ],
+    "deck_kg": 17.69,
+    "guard_members": {
+      "front_rail_bot": {
+        "count": 1,
+        "length_m": 0.98,
+        "shs_mm": [
+          70.0,
+          70.0,
+          4.0
+        ],
+        "kg": 8.12
+      },
+      "front_rail_mid": {
+        "count": 1,
+        "length_m": 0.98,
+        "shs_mm": [
+          70.0,
+          70.0,
+          4.0
+        ],
+        "kg": 8.12
+      },
+      "front_rail_top": {
+        "count": 1,
+        "length_m": 0.98,
+        "shs_mm": [
+          40.0,
+          40.0,
+          3.0
+        ],
+        "kg": 3.42
+      },
+      "front_posts": {
+        "count": 2,
+        "length_m": 0.735,
+        "shs_mm": [
+          60.0,
+          60.0,
+          4.0
+        ],
+        "kg": 10.34
+      },
+      "aft_posts": {
+        "count": 2,
+        "length_m": 0.74,
+        "shs_mm": [
+          40.0,
+          40.0,
+          3.0
+        ],
+        "kg": 5.16
+      },
+      "top_longitudinals": {
+        "count": 2,
+        "length_m": 0.51,
+        "shs_mm": [
+          40.0,
+          40.0,
+          3.0
+        ],
+        "kg": 3.56
+      }
+    },
+    "guard_kg": 38.72,
+    "guard_len_m": 6.91,
+    "total_kg": 56.4,
+    "v4_assumed_kg": 30.0,
+    "v5_first_pass_kg": 61.12,
+    "basis": "deck l x w x t x rho_Al + sum(n x l x SHS area x rho_steel); SHS square-corner area"
+  },
+  "fuel_tank": {
+    "fuel_l": 25.0,
+    "x_m": 1.461,
+    "y_m": 0.095,
+    "envelope_m": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "envelope_basis": "Y x X x Z, ASSUMED",
+    "envelope_l": 30.0,
+    "wall_m": 0.003,
+    "internal_l": 28.18,
+    "required_l": 26.25,
+    "ullage_frac": 0.05,
+    "fits": true,
+    "mass_note": "tank mass is inside m_fuel_system (12 kg)",
+    "placement": "V5 CAD: in the cage front standoff on the deck beside the cooling kit, X 1.311..1.611 m, Y -0.155..0.345 m, Z 0.506..0.706 m (centre x +1.461, y +0.095); aft of the genset. Hazard-log item (doc 12): fuel tank inside the front standoff space; fuel line, filler and venting not modelled"
+  },
+  "bom": [
+    [
+      "Chassis: hull tub, suspension, sprockets, idlers, rubber-band tracks",
+      1766.6,
+      "Steel/rubber",
+      "Sacrificial module, bolt-on; 16 parametric lines (spec.json chassis)"
+    ],
+    [
+      "Drive: 2x hub motors + inverters",
+      80.0,
+      "20.0 kW peak shaft each",
+      "Outboard"
+    ],
+    [
+      "Battery: LFP pack",
+      288.0,
+      "108s 125 Ah, 43.20 kWh",
+      "Below floor, outboard of capsule V; rear bay"
+    ],
+    [
+      "Rear battery bay box: Armox 600T rear (outboard) and top, S355 others, ceramic-fibre fire barrier",
+      65.6,
+      "6 mm / 3 mm + 10 mm",
+      "Rear chassis module, below the door sill"
+    ],
+    [
+      "Generator: diesel genset",
+      270.75,
+      "28.5 kW",
+      "Front module, under FPV net cover; skid frame included"
+    ],
+    [
+      "Genset adapter bars (2 x S355 flat)",
+      8.0,
+      "1000 x 25 x 20 mm each",
+      "Genset skid to the two module rails, x = +1.96 m"
+    ],
+    [
+      "Fuel system + fuel",
+      33.0,
+      "25.0 L",
+      "Front module, aft of the genset"
+    ],
+    [
+      "Winch: 2 t electric, 30 m synthetic rope, ground anchor stake kit",
+      35.0,
+      "2 t line pull",
+      "Front, fairleads front and rear (doc 03 sec. 11)"
+    ],
+    [
+      "Winch cradle",
+      26.3,
+      "S355 channels + top plate, bolted between the module rails",
+      "Front module, x = +2.05 m; sized in structural.py front_module.winch_cradle"
+    ],
+    [
+      "Mud kit: sprocket mud windows, track guards, belly-plate smoothing, sealed battery-bay doors",
+      47.9,
+      "",
+      "Chassis module (doc 03 sec. 11); V5 track guards widened"
+    ],
+    [
+      "Capsule armour: Armox 600T + UHMWPE liner",
+      707.8,
+      "6.0/8.0 mm + 10.0 mm",
+      "Welded cell, structure factor 1.04"
+    ],
+    [
+      "Capsule stiffeners: S355 T and L (hatch frame), side walls + roof + front end wall, incl. tripping brackets",
+      116.5,
+      "side 8.8 m, roof 7 x 0.9 m, front 1 x 0.9 m, 8 brackets",
+      "Outside the armour"
+    ],
+    [
+      "Capsule fit-out: doors, hatch, litter isolators, heating and ventilation, O2, cameras, lights",
+      180.0,
+      "",
+      ""
+    ],
+    [
+      "Cooling kit: 24 V DC compressor unit, duct through the ventilation intake",
+      14.0,
+      "600 W el., 1 kW cooling",
+      "Front module; genset-on only, shed first"
+    ],
+    [
+      "Standoff cage + net",
+      313.9,
+      "standoff side/roof/end 600/500/400 mm, 60 mm pitch",
+      "Consumable"
+    ],
+    [
+      "Cage rear loading gate: hinges, frame, latch, fibre roller fairlead",
+      7.7,
+      "",
+      "Cage rear plane"
+    ],
+    [
+      "Rear bay standoff hood on the loading gate: slats + net + frame, gate cross rail",
+      27.8,
+      "rear 400 / top 500 mm standoff, 1.98 m2, 60 mm pitch",
+      "Behind the cage rear plane over the rear bay; swings with the gate (FINAL PASS)"
+    ],
+    [
+      "Front-module FPV net cover on light frame (genset, winch, cooling kit)",
+      10.0,
+      "",
+      "Front module"
+    ],
+    [
+      "Front-module genset guard and deck",
+      56.4,
+      "6 mm 6082-T6 Al deck + S355 SHS guard (6.91 m)",
+      "Front module; V5 derived from the sized members"
+    ],
+    [
+      "Electronics: fiber spool 20 km, INS, cameras, compute, radio",
+      60.0,
+      "",
+      ""
+    ],
+    [
+      "Threat warning: 2x radar, acoustic array, 4x obscurant dischargers",
+      25.0,
+      "sensor-only, no weapon",
+      "Cage roof frame; doc 13"
+    ],
+    [
+      "Overwatch mast kit x1: telescoping mast + Fischer26E-LE ISR gimbal + 500 mm roof stub post",
+      27.1,
+      "4.0 m stroke, sensor-only",
+      "Capsule roof stub, front; rear provision; doc 16"
+    ],
+    [
+      "Payload: casualties + kit",
+      250.0,
+      "2 x 95.0 kg + 60.0 kg",
+      ""
+    ],
+    [
+      "Margin",
+      220.65,
+      "5%",
+      "closes the BOM on the rounded gross"
+    ]
+  ],
+  "mass_distribution": {
+    "axis": "x in m, + forward, origin at the capsule centre; lateral CG on the vehicle centreline (assumed)",
+    "items": [
+      {
+        "item": "chassis",
+        "mass_kg": 1766.6,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "motors",
+        "mass_kg": 80.0,
+        "x_m": -1.886,
+        "moment_kgm": -150.88
+      },
+      {
+        "item": "battery_under_floor",
+        "mass_kg": 133.33,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "battery_rear_bay",
+        "mass_kg": 154.67,
+        "x_m": -1.616,
+        "moment_kgm": -249.94
+      },
+      {
+        "item": "bay_box",
+        "mass_kg": 65.6,
+        "x_m": -1.616,
+        "moment_kgm": -106.01
+      },
+      {
+        "item": "genset",
+        "mass_kg": 270.75,
+        "x_m": 1.961,
+        "moment_kgm": 530.94
+      },
+      {
+        "item": "genset_adapter_bars",
+        "mass_kg": 8.0,
+        "x_m": 1.961,
+        "moment_kgm": 15.69
+      },
+      {
+        "item": "fuel",
+        "mass_kg": 33.0,
+        "x_m": 1.461,
+        "moment_kgm": 48.21
+      },
+      {
+        "item": "winch",
+        "mass_kg": 35.0,
+        "x_m": 2.05,
+        "moment_kgm": 71.75
+      },
+      {
+        "item": "winch_cradle",
+        "mass_kg": 26.3,
+        "x_m": 2.05,
+        "moment_kgm": 53.91
+      },
+      {
+        "item": "mud_kit",
+        "mass_kg": 47.9,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "capsule_armour",
+        "mass_kg": 707.8,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "stiffeners",
+        "mass_kg": 116.5,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "fitout",
+        "mass_kg": 180.0,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "cooling_kit",
+        "mass_kg": 14.0,
+        "x_m": 1.9,
+        "moment_kgm": 26.6
+      },
+      {
+        "item": "cage",
+        "mass_kg": 313.9,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "cage_gate",
+        "mass_kg": 7.7,
+        "x_m": -1.68,
+        "moment_kgm": -12.94
+      },
+      {
+        "item": "bay_hood",
+        "mass_kg": 27.8,
+        "x_m": -2.079067,
+        "moment_kgm": -57.8
+      },
+      {
+        "item": "front_net_cover",
+        "mass_kg": 10.0,
+        "x_m": 1.98,
+        "moment_kgm": 19.8
+      },
+      {
+        "item": "front_module_guard",
+        "mass_kg": 56.4,
+        "x_m": 1.96,
+        "moment_kgm": 110.54
+      },
+      {
+        "item": "electronics",
+        "mass_kg": 60.0,
+        "x_m": -1.6,
+        "moment_kgm": -96.0
+      },
+      {
+        "item": "threat_warning",
+        "mass_kg": 25.0,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "mast_kit",
+        "mass_kg": 27.1,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "payload",
+        "mass_kg": 250.0,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      },
+      {
+        "item": "margin",
+        "mass_kg": 220.65,
+        "x_m": 0.0,
+        "moment_kgm": 0.0
+      }
+    ],
+    "battery_split": {
+      "cells_under_floor": [
+        25,
+        25
+      ],
+      "cells_rear_bay": 58,
+      "rear_bay_fraction": 0.537,
+      "x_under_floor_m": 0.0,
+      "x_rear_bay_m": -1.616
+    },
+    "motors_x_m": -1.886,
+    "motors_basis": "both motors at the drive sprockets, x = -(L/2 + 0.44 m): rear-drive sprockets ASSUMED",
+    "mass_kg": 4638.0,
+    "moment_kgm": 203.89,
+    "x_cg_m": 0.044,
+    "x_cg_pct_of_contact": 1.52,
+    "wheel_stations_m": [
+      1.45,
+      0.725,
+      0.0,
+      -0.725,
+      -1.45
+    ],
+    "wheel_pitch_m": 0.725,
+    "sum_x2_m2": 5.25625,
+    "wheels_per_side": 5,
+    "side_weight_n": 22749.4,
+    "wheel_loads_n": [
+      4825.8,
+      4687.8,
+      4549.9,
+      4411.9,
+      4274.0
+    ],
+    "wheel_loads_kg": [
+      491.9,
+      477.9,
+      463.8,
+      449.7,
+      435.7
+    ],
+    "front_wheel_load_n": 4825.8,
+    "rear_wheel_load_n": 4274.0,
+    "mean_wheel_load_n": 4549.9,
+    "max_wheel_load_n": 4825.8,
+    "max_wheel_load_kg": 491.9,
+    "max_wheel_station": 1,
+    "min_wheel_load_n": 4274.0,
+    "min_wheel_load_kg": 435.7,
+    "min_wheel_station": 5,
+    "max_over_mean": 1.0606,
+    "no_lift_off": true,
+    "wheel_load_basis": "rigid hull on equal-rate springs: F_i = W/n + W x_cg x_i / sum x_j^2, W = weight per side",
+    "wheel_rate_n_per_mm": 48.26,
+    "static_deflections_mm": [
+      99.99,
+      97.14,
+      94.28,
+      91.42,
+      88.56
+    ],
+    "static_pitch_deg": 0.226,
+    "static_pitch_basis": "atan((delta_front - delta_rear) / (x_front - x_rear)), + = nose down",
+    "contact_length_per_wheel_m": 0.58,
+    "peak_local_ground_pressure_kpa": 14.6,
+    "min_local_ground_pressure_kpa": 12.93,
+    "local_pressure_basis": "APPROXIMATION: wheel load / (L/n x track width); L/n = contact length per wheel so that the mean equals the nominal ground pressure (the road-wheel pitch L/(n-1) would put the mean below it); MMP stays on the mean wheel load"
+  },
+  "mass": {
+    "m_fixed_kg": 4129.33,
+    "m_battery_kg": 288.0,
+    "m_gross_exact_kg": 4638.19,
+    "m_margin_exact_kg": 220.87,
+    "m_mast_each_kg": 27.1,
+    "m_payload_kg": 250.0
+  },
+  "battery_packaging": {
+    "under_floor_bays_l": 124.5,
+    "rear_bay_l": 146.3,
+    "total_l": 270.8,
+    "required_wh_per_l_under_floor_only": 347,
+    "required_wh_per_l_with_rear_bay": 160,
+    "assumed_min_pack_wh_per_l": 160.0,
+    "fits_under_floor_only": false,
+    "fits_with_rear_bay": true,
+    "cell_height_limit_mm_under_floor": 105,
+    "rear_bay_box": {
+      "armour": "Armox 600T 6 mm, rear (outboard) and top faces",
+      "mild": "S355 3 mm, bottom, capsule-side (front) face and sides",
+      "fire_barrier": "ceramic fibre 10 mm on the capsule-facing (front) face, 320 kg/m3 (ASSUMED)",
+      "armour_m2": 0.81,
+      "mild_m2": 1.135,
+      "fire_barrier_m2": 0.225,
+      "armour_kg": 38.15,
+      "mild_kg": 26.73,
+      "fire_barrier_kg": 0.72,
+      "mass_kg": 65.6,
+      "basis": "plate areas on the bay dimensions (mid-plane approximation)"
+    },
+    "note": "cells in the under-floor bays must lie flat (<= 105 mm stack incl. 15 mm enclosure)",
+    "volume_note": "V5 SUSPENSION REDESIGN: the hull torsion springs are gone, so nothing crosses the under-floor bays; their volume is back to the V4 value (the V5 CAD split them at the spring stations: 107.1 L under floor, 197.1 L total, superseded)",
+    "energy_headroom": {
+      "pack_wh": 43200.0,
+      "sized_wh": 41308.3,
+      "selection_margin_min": 0.03,
+      "sized_limit_wh": 41941.7,
+      "headroom_wh": 633.5,
+      "governing_case": "generator-failure full mission, hard ground",
+      "dE_sized_per_kg_gross_wh": 8.3264,
+      "gross_growth_headroom_kg": 76.1,
+      "basis": "headroom = pack / (1 + 3 %) - sized energy; equivalent gross growth = headroom / (dE_sized / d gross) of the governing branch (gross includes the 5 % margin)",
+      "next_cell_ah": 160.0,
+      "next_pack_wh": 55296.0,
+      "next_pack_required_wh_per_l": 204.2,
+      "next_pack_fits_bays": false,
+      "statement": "the sized energy may grow by 633 Wh (about 76 kg of gross growth) before the 125 Ah pack loses its 3 % selection margin; the next standard cell (160.0 Ah) would need 204.2 Wh/L in the 270.8 L of bays (lower bound 160 Wh/L): does NOT fit"
+    }
+  },
+  "electrical": {
+    "batt_v_nominal": 345.6,
+    "batt_v_max": 388.8,
+    "batt_v_min": 302.4,
+    "batt_ah": 125.0,
+    "batt_kwh_check": 43.2,
+    "current_basis": "shaft kW / motor_inverter_eff / V (peak at V_min, continuous at V_nom)",
+    "dc_bus_peak_a": 143.8,
+    "dc_bus_cont_a": 62.9,
+    "main_fuse_a": 200,
+    "main_fuse_rule": "smallest of fuse_std_a with I_n >= 1.25 x I_peak",
+    "aux_bus_v": 24.0,
+    "aux_load_w": 825.0,
+    "aux_load_a": 34.38,
+    "hotel_genset_on_w": 1425.0,
+    "hotel_genset_on_a": 59.38
+  },
+  "suspension": {
+    "load_per_wheel_kg": 463.8,
+    "wheel_rate_n_per_mm": 48.26,
+    "hull_bounce_hz": 1.623,
+    "wheel_rate_basis": "published V5 final wheel rate kept as a fixed parameter (owner, SUSPENSION REDESIGN); was (W / 10) / 0.08 m",
+    "mean_static_deflection_m": 0.0943,
+    "hull_bounce_basis": "sqrt(k_wheel x 10 / gross) / 2 pi (unsprung mass not separated)",
+    "litter_isolator_rate_each_n_per_mm": 113.5,
+    "litter_static_deflection_mm": 2.48
+  },
+  "params": {
+    "evac_distance_km": 20.0,
+    "cruise_speed_kmh": 15.0,
+    "creep_speed_kmh": 5.0,
+    "silent_zone_km": 4.0,
+    "creep_km_each_end": 1.0,
+    "mission_reserve": 0.25,
+    "full_mission_factor": 1.1,
+    "casualties": 2,
+    "casualty_mass_kg": 95.0,
+    "kit_mass_kg": 60.0,
+    "cap_len": 2.5,
+    "cap_wid": 0.9,
+    "cap_hgt": 1.0,
+    "litter_len_mm": 2290.0,
+    "litter_wid_mm": 560.0,
+    "litter_lower_bed_m": 0.15,
+    "litter_pitch_m": 0.45,
+    "litter_depth_m": 0.06,
+    "litter_clear_min_m": 0.35,
+    "rear_door_w_m": 0.895,
+    "rear_door_h_m": 0.65,
+    "rear_door_sill_m": 0.08,
+    "wall_steel_mm": 6.0,
+    "roof_steel_mm": 8.0,
+    "steel_density": 7850.0,
+    "liner_mm": 10.0,
+    "liner_areal_kg_m2": 10.0,
+    "wall_stiffener_m": 0.015,
+    "structure_factor": 1.04,
+    "side_hatch_w_m": 0.9,
+    "side_hatch_h_m": 0.65,
+    "side_stiff_web": [
+      130.0,
+      6.0
+    ],
+    "side_stiff_flange": [
+      70.0,
+      8.0
+    ],
+    "side_stiff_len_m": 8.8,
+    "roof_stiff_n": 7,
+    "roof_stiff_n_blast": 7,
+    "roof_stiff_web": [
+      60.0,
+      4.0
+    ],
+    "roof_stiff_flange": [
+      40.0,
+      4.0
+    ],
+    "front_stiff_n": 1,
+    "front_stiff_web": [
+      60.0,
+      4.0
+    ],
+    "front_stiff_flange": [
+      30.0,
+      4.0
+    ],
+    "cage_standoff_side_m": 0.6,
+    "cage_standoff_roof_m": 0.5,
+    "cage_standoff_end_m": 0.4,
+    "cage_oaw_max_m": 2.25,
+    "cage_oah_max_m": 2.262,
+    "bay_hood_fitted": 1,
+    "bay_hood_band_clear_m": 0.035,
+    "bay_hood_rope_clear_m": 0.035,
+    "bay_hood_rope_d_m": 0.024,
+    "bay_hood_rope_angle_deg": 10.0,
+    "bay_hood_side_gap_m": 0.03,
+    "cage_frame_tube_m": 0.04,
+    "cage_bar_pitch_mm": 60.0,
+    "cage_areal_kg_m2": 12.0,
+    "net_areal_kg_m2": 0.8,
+    "track_contact_len_m": 2.9,
+    "contact_len_rule_step_m": 0.05,
+    "length_to_centres_max": 1.8,
+    "track_contact_len_v4_m": 2.45,
+    "gp_max_kpa": 15.0,
+    "mmp_max_kpa": 50.0,
+    "gp_margin_min": 0.03,
+    "gp_margin_target": 0.08,
+    "track_width_m": 0.57,
+    "track_width_v4_m": 0.4,
+    "track_centres_m": 1.64,
+    "track_inner_gap_m": 1.07,
+    "track_width_rule_step_m": 0.01,
+    "track_width_rule_from_m": 0.43,
+    "ground_clearance_m": 0.5,
+    "floor_pan_m": 0.2,
+    "overhang_m": 1.29,
+    "front_module_len_m": 0.63,
+    "approach_angle_cad_deg": 40.3,
+    "track_pitch_m": 0.1,
+    "road_wheel_dia_m": 0.44,
+    "track_band_t_m": 0.04,
+    "sprocket_raise_m": 0.22,
+    "track_band_areal_kg_m2": 40.0,
+    "susp_wheel_rate_n_per_mm": 48.26,
+    "pan_t_mm": 6.0,
+    "pan_side_drop_m": 0.08,
+    "pan_band_gap_m": 0.01,
+    "beam_b_mm": 80.0,
+    "beam_t_mm": 5.0,
+    "ext_plate_t_mm": 8.0,
+    "ext_boss_R_m": 0.08,
+    "ext_boss_wall_mm": 10.0,
+    "susp_pivot_edge_m": 0.04,
+    "ext_step_dx_m": 0.045,
+    "ext_arc_n": 24,
+    "idler_dx_m": 0.12,
+    "idler_x_abs_m": 2.006,
+    "wheel_w_ref_mm": 150.0,
+    "wheel_w_ref_band_m": 0.43,
+    "wheel_w_mm": 199.0,
+    "tyre_section_h_mm": 51.0,
+    "tyre_base_band_t_mm": 6.0,
+    "tyre_rubber_density": 1150.0,
+    "tyre_cap_ref_kg": 795.0,
+    "tyre_cap_ref_w_mm": 127.0,
+    "tyre_cap_ref_kmh": 25.0,
+    "tyre_cap_url": "https://admin.bigtyres.co.uk/media/landingpages/documents/camso_presson_tyre_databook.pdf",
+    "hub_al_density": 2680.0,
+    "hub_rim_t_mm": 8.0,
+    "hub_web_t_mm": 12.0,
+    "hub_boss_wall_mm": 10.0,
+    "brg_name": "SKF 32009 X",
+    "brg_d_mm": 45.0,
+    "brg_D_mm": 75.0,
+    "brg_T_mm": 20.0,
+    "brg_C_kn": 67.0,
+    "brg_C0_kn": 80.0,
+    "brg_kg": 0.344,
+    "brg_url": "https://sg.rs-online.com/web/p/roller-bearings/0506775 ; https://agrodoctor.eu/drive/75384-32009-x-skf-tapered-roller-bearing-45-x-75-x-20-mm.html",
+    "brg_e": 0.4,
+    "brg_Y": 1.5,
+    "brg_Y0": 0.8,
+    "brg_s0_min": 2.0,
+    "brg_lat_frac_3g": 0.3,
+    "brg_lat_frac_run": 0.1,
+    "brg_life_min_km": 10000.0,
+    "hub_sundries_kg": 0.3,
+    "spindle_collar_kg": 0.4,
+    "spindle_d_mm": 45.0,
+    "spindle_extra_mm": 20.0,
+    "spindle_fy_mpa": 650.0,
+    "stub_axle_od_mm": 80.0,
+    "stub_axle_len_mm": 200.0,
+    "sprocket_disc_t_mm": 10.0,
+    "sprocket_rim_kg": 3.0,
+    "sprocket_hub_kg": 2.0,
+    "tensioner_kg": 10.0,
+    "module_mount_brackets": 8,
+    "module_mount_bracket_kg": 7.988,
+    "tow_rear_n": 2,
+    "tow_rear_tie_mm": [
+      50.0,
+      80.0,
+      8.0
+    ],
+    "tow_rear_beam_mm": [
+      50.0,
+      80.0,
+      5.0
+    ],
+    "tow_rear_cap_t_mm": 20.0,
+    "tow_rear_lug": [
+      15.0,
+      42.0,
+      64.0,
+      24.0
+    ],
+    "tow_rear_beam_gap_m": 0.01,
+    "tow_rear_band_clear_m": 0.035,
+    "tow_rear_shackle_eye_r_m": 0.024,
+    "tow_rear_frame_kg": null,
+    "tow_base_backing_t_mm": 25.0,
+    "tow_base_backing_y_in_m": 0.4,
+    "tow_base_chord_mm": [
+      140.0,
+      10.0
+    ],
+    "hp_fitted": 1,
+    "hp_web_clear_m": 0.011,
+    "hp_top_z_m": 0.679,
+    "hp_block_len_m": 0.1,
+    "hp_top_t_mm": 10.0,
+    "hp_web_t_mm": 8.0,
+    "hp_bulkhead_t_mm": 8.0,
+    "hp_block_t_mm": 30.0,
+    "hp_liner_t_mm": 6.0,
+    "hp_bulkheads_per_side": 8,
+    "hp_bulkheads_lined_per_side": 4,
+    "hp_blocks_lined_per_side": 2,
+    "hp_liner_len_m": [
+      0.377,
+      0.351
+    ],
+    "hp_stations_per_side": 4,
+    "tow_rear_base_k_knm_rad": 9400.0,
+    "tow_front_lugs_kg": 0.958,
+    "tow_front_caps_kg": 3.222,
+    "tow_front_lug_z_bot_m": 0.596,
+    "tow_front_lug_beyond_front_m": 0.096,
+    "fastener_allowance_frac": 0.05,
+    "susp_station_kg": 26.7905,
+    "susp_bump_stop_kg": 0.0611,
+    "susp_arm_L_m": 0.345,
+    "susp_pivot_z_m": 0.315,
+    "susp_beam_h_mm": 120.0,
+    "susp_beam_bot_z_m": 0.235,
+    "susp_z_stop_m": 0.3757,
+    "susp_arm_y_mm": 170.0,
+    "susp_wheel_y0_mm": 270.0,
+    "susp_arm_od_mm": 101.6,
+    "susp_travel_m": 0.25,
+    "susp_bump_m": 0.15,
+    "fm_rails_kg": 34.846,
+    "track_guard_t_m": 0.002,
+    "rolling_coeff_soft": 0.18,
+    "rolling_coeff_firm_field": 0.1,
+    "rolling_coeff_hard": 0.05,
+    "max_grade": 0.35,
+    "drivetrain_eff": 0.8,
+    "motor_inverter_eff": 0.92,
+    "motor_eff": 0.95,
+    "motor_peak_kw_each": 20.0,
+    "motor_cont_kw_each": 10.0,
+    "battery_wh_per_kg": 150.0,
+    "battery_usable": 0.9,
+    "gen_kw": 28.5,
+    "gen_kg_per_kw": 9.5,
+    "gen_kw_step": 0.5,
+    "gen_kw_from": 20.0,
+    "rectifier_eff": 0.95,
+    "dcdc_eff": 0.92,
+    "gen_sfc_l_per_kwh": 0.3,
+    "fuel_l": 25.0,
+    "fuel_density": 0.84,
+    "m_chassis": 1766.564,
+    "m_motors": 80.0,
+    "m_gen": 270.75,
+    "m_fuel_system": 12.0,
+    "m_winch": 35.0,
+    "m_winch_cradle": 26.304,
+    "m_mud_kit": 20.0,
+    "m_capsule_fitout": 180.0,
+    "m_electronics": 60.0,
+    "m_mast_kit": 24.8,
+    "m_mast_stub_kg": 2.3,
+    "n_masts": 1,
+    "bay_under_w_m": 0.24,
+    "bay_under_h_m": 0.12,
+    "bay_under_n": 2,
+    "bay_rear_l_m": 0.65,
+    "bay_rear_w_m": 0.9,
+    "bay_rear_h_m": 0.25,
+    "bay_rear_l_rule_from_m": 0.4,
+    "bay_rear_l_rule_step_m": 0.01,
+    "bay_rear_x0_gap_m": 0.01,
+    "pack_wh_per_l_min": 160.0,
+    "bay_rear_armour_mm": 6.0,
+    "bay_rear_mild_mm": 3.0,
+    "bay_fire_barrier_mm": 10.0,
+    "fire_barrier_density": 320.0,
+    "m_cooling_kit": 14.0,
+    "cooling_kit_w": 600.0,
+    "cooling_kit_cooling_kw": 1.0,
+    "cooling_kit_fitted": 1,
+    "gen_balance_firm_min_kw": 1.5,
+    "variant_name": "genset_265kg_variant",
+    "variant_m_gen": 265.0,
+    "variant_gen_kw": 17.9,
+    "variant_gen_x_m": 1.961,
+    "m_cage_gate": 7.1,
+    "m_fibre_fairlead_kg": 0.6,
+    "m_front_net_cover": 10.0,
+    "m_genset_adapter_bars": 8.0,
+    "genset_adapter_bar_mm": [
+      1000.0,
+      25.0,
+      20.0
+    ],
+    "genset_adapter_bar_dx_m": 0.22,
+    "m_front_module_guard": 56.4,
+    "fm_deck_l_m": 1.03,
+    "fm_deck_w_m": 1.06,
+    "fm_deck_t_mm": 6.0,
+    "al_density": 2700.0,
+    "fm_guard": {
+      "front_rail_bot": [
+        1,
+        0.98,
+        70.0,
+        4.0
+      ],
+      "front_rail_mid": [
+        1,
+        0.98,
+        70.0,
+        4.0
+      ],
+      "front_rail_top": [
+        1,
+        0.98,
+        40.0,
+        3.0
+      ],
+      "front_posts": [
+        2,
+        0.735,
+        60.0,
+        4.0
+      ],
+      "aft_posts": [
+        2,
+        0.74,
+        40.0,
+        3.0
+      ],
+      "top_longitudinals": [
+        2,
+        0.51,
+        40.0,
+        3.0
+      ]
+    },
+    "fuel_tank_y_m": 0.095,
+    "fuel_tank_envelope_m": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "fuel_tank_wall_m": 0.003,
+    "fuel_ullage_frac": 0.05,
+    "genset_envelope_m": [
+      0.87,
+      0.54,
+      0.675
+    ],
+    "m_threat_warning": 25.0,
+    "m_margin_frac": 0.05,
+    "batt_cells_series": 108,
+    "cell_v_nom": 3.2,
+    "cell_v_max": 3.6,
+    "cell_v_min": 2.8,
+    "cell_ah_options": [
+      50.0,
+      65.0,
+      72.0,
+      86.0,
+      100.0,
+      105.0,
+      125.0,
+      160.0
+    ],
+    "pack_margin_min": 0.03,
+    "fuse_std_a": [
+      50,
+      63,
+      80,
+      100,
+      125,
+      160,
+      200,
+      250,
+      315,
+      400
+    ],
+    "fuse_factor": 1.25,
+    "aux_bus_v": 24.0,
+    "hotel_base_w": 600.0,
+    "threat_warning_w": 150.0,
+    "gimbal_w_each": 25.0,
+    "hotel_reserve_w": 50.0,
+    "aux_load_w": 825.0,
+    "hotel_genset_on_w": 1425.0,
+    "road_wheels_per_side": 5,
+    "litter_isolator_fn_hz": 10.0,
+    "litter_sprung_mass_kg": 115.0,
+    "cg_x_m": {
+      "chassis": 0.0,
+      "motors": -1.886,
+      "battery_under_floor": 0.0,
+      "battery_rear_bay": -1.616,
+      "bay_box": -1.616,
+      "genset": 1.961,
+      "genset_adapter_bars": 1.961,
+      "fuel": 1.461,
+      "winch": 2.05,
+      "winch_cradle": 2.05,
+      "mud_kit": 0.0,
+      "cooling_kit": 1.9,
+      "capsule_armour": 0.0,
+      "stiffeners": 0.0,
+      "fitout": 0.0,
+      "cage": 0.0,
+      "cage_gate": -1.68,
+      "bay_hood": -2.079067,
+      "front_net_cover": 1.98,
+      "front_module_guard": 1.96,
+      "electronics": -1.6,
+      "threat_warning": 0.0,
+      "mast_kit": 0.0,
+      "payload": 0.0,
+      "margin": 0.0
+    },
+    "batt_cells_bays": [
+      25,
+      25,
+      58
+    ],
+    "drive_sprocket_offset_m": 0.436,
+    "drive_sprocket_x_abs_m": 1.886,
+    "drive_sprockets_at": -1,
+    "hatch_L_stiff_n": 2,
+    "tripping_brackets_per_stiff": 4,
+    "tripping_bracket_t_mm": 6.0,
+    "tripping_spacing_max_m": 0.8,
+    "final_drive_eff": 0.869565,
+    "rear_overhang_m": 0.66
+  },
+  "variants": {
+    "genset_265kg_variant": {
+      "name": "genset_265kg_variant",
+      "m_gen_kg": 265.0,
+      "gen_kw": 17.9,
+      "gen_x_m": 1.961,
+      "basis": "same vehicle and same fitted springs as the baseline (wheel rate 48.26 N/mm); battery by the same selection rule",
+      "gross_mass_kg": 4632,
+      "gross_exact_kg": 4632.16,
+      "ground_pressure_kpa": 13.7,
+      "ground_pressure_margin_pct": 8.37,
+      "ground_pressure_le_limit": true,
+      "x_cg_m": 0.0416,
+      "wheel_loads_n": [
+        4804.6,
+        4674.3,
+        4544.0,
+        4413.7,
+        4283.4
+      ],
+      "wheel_loads_kg": [
+        489.8,
+        476.5,
+        463.2,
+        449.9,
+        436.6
+      ],
+      "max_wheel_load_n": 4804.6,
+      "max_wheel_load_kg": 489.8,
+      "max_wheel_station": 1,
+      "min_wheel_load_n": 4283.4,
+      "no_lift_off": true,
+      "static_pitch_deg": 0.213,
+      "max_wheel_static_deflection_m": 0.0996,
+      "peak_local_ground_pressure_kpa": 14.53,
+      "mmp_kpa": 47.9,
+      "battery_cell_ah": 125.0,
+      "battery_pack_kwh": 43.2,
+      "battery_sized_kwh": 41.26,
+      "battery_margin_pct": 4.71,
+      "battery_mass_kg": 288.0,
+      "pack_flips_vs_baseline": false,
+      "battery_rule": "packaging-limited: least fixed point with pack >= sized energy (margin >= 0) instead of the 3 % selection margin; RE-BASELINE: the bays are sized for the baseline pack, so a larger variant cell would not fit them",
+      "battery_covers_sized": true,
+      "cruise_power_hard_kw": 11.83,
+      "cruise_power_firm_field_kw": 23.67,
+      "cruise_power_soft_kw": 42.6,
+      "genset_net_to_traction_kw": 15.456,
+      "range_battery_hard_contingency_km": 41.6,
+      "contingency_40km_met": true,
+      "mud_speed_genset_only_kmh": 5.4,
+      "bom_genset_line_kg": 265.0
+    }
+  },
+  "mass_spiral": {
+    "history": [
+      {
+        "iter": 1,
+        "gross_exact_kg": 4638.19,
+        "gen_kw": 28.5,
+        "cell_ah": 125.0,
+        "bay_rear_l_m": 0.65,
+        "gen_kw_rule": 28.5,
+        "bay_rule_m": 0.65
+      }
+    ],
+    "converged": true,
+    "iterations": 1,
+    "basis": "size(): run -> genset_rule and bay_rule from the run's gross -> repeat until neither changes; the battery cell is the least fixed point inside run()"
+  },
+  "genset_rule": {
+    "gen_kw": 28.5,
+    "m_gen_kg": 270.75,
+    "kg_per_kw": 9.5,
+    "firm_balance_w": 1826.1,
+    "firm_balance_one_step_lower_w": 1351.1,
+    "min_w": 1500.0,
+    "cruise_speed_kmh": 15.0,
+    "speed_change": null,
+    "basis": "smallest 0.5 kW step from 20.0 kW with the firm-field balance incl. the cooling kit >= 1500 W at 15 km/h; m_gen = 9.5 kg/kW x gen_kw (ASSUMED, anchored on the ASSUMED 20 kW / 190 kg set)"
+  },
+  "bay_rule": {
+    "bay_rear_l_m": 0.65,
+    "required_rear_l": 145.47,
+    "rear_l": 146.25,
+    "added_l_vs_v5": 56.25,
+    "x_front_m": -1.291,
+    "x_rear_m": -1.941,
+    "track_end_x_m": -2.106,
+    "inside_track_end": true,
+    "basis": "smallest 0.01 m step from 0.40 m with pack Wh / 160 Wh/L <= under-floor + rear bay litres; the bay grows rearwards only (CAD: width between the rear tow eyes, bottom at the ground clearance, lid under the gate / door sill)"
+  },
+  "design_rule": {
+    "grid": [
+      {
+        "track_width_m": 0.43,
+        "track_centres_m": 1.5,
+        "L_start_m": 2.7,
+        "steps": [
+          {
+            "contact_len_m": 2.7,
+            "gross_exact_kg": 4393.16,
+            "gp_kpa": 18.562,
+            "gp_margin_pct": -23.74,
+            "mmp_kpa": 60.2,
+            "L_over_C": 1.8,
+            "gen_kw": 27.0,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.44,
+        "track_centres_m": 1.51,
+        "L_start_m": 2.7,
+        "steps": [
+          {
+            "contact_len_m": 2.7,
+            "gross_exact_kg": 4408.31,
+            "gp_kpa": 18.203,
+            "gp_margin_pct": -21.35,
+            "mmp_kpa": 59.04,
+            "L_over_C": 1.788,
+            "gen_kw": 27.0,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.45,
+        "track_centres_m": 1.52,
+        "L_start_m": 2.7,
+        "steps": [
+          {
+            "contact_len_m": 2.7,
+            "gross_exact_kg": 4426.8,
+            "gp_kpa": 17.872,
+            "gp_margin_pct": -19.15,
+            "mmp_kpa": 57.97,
+            "L_over_C": 1.776,
+            "gen_kw": 27.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.46,
+        "track_centres_m": 1.53,
+        "L_start_m": 2.75,
+        "steps": [
+          {
+            "contact_len_m": 2.75,
+            "gross_exact_kg": 4448.22,
+            "gp_kpa": 17.249,
+            "gp_margin_pct": -14.99,
+            "mmp_kpa": 56.98,
+            "L_over_C": 1.797,
+            "gen_kw": 27.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.47,
+        "track_centres_m": 1.54,
+        "L_start_m": 2.75,
+        "steps": [
+          {
+            "contact_len_m": 2.75,
+            "gross_exact_kg": 4461.82,
+            "gp_kpa": 16.932,
+            "gp_margin_pct": -12.88,
+            "mmp_kpa": 55.94,
+            "L_over_C": 1.786,
+            "gen_kw": 27.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.48,
+        "track_centres_m": 1.55,
+        "L_start_m": 2.75,
+        "steps": [
+          {
+            "contact_len_m": 2.75,
+            "gross_exact_kg": 4477.07,
+            "gp_kpa": 16.636,
+            "gp_margin_pct": -10.91,
+            "mmp_kpa": 54.96,
+            "L_over_C": 1.774,
+            "gen_kw": 27.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.49,
+        "track_centres_m": 1.56,
+        "L_start_m": 2.8,
+        "steps": [
+          {
+            "contact_len_m": 2.8,
+            "gross_exact_kg": 4497.24,
+            "gp_kpa": 16.079,
+            "gp_margin_pct": -7.19,
+            "mmp_kpa": 54.08,
+            "L_over_C": 1.795,
+            "gen_kw": 27.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.5,
+        "track_centres_m": 1.57,
+        "L_start_m": 2.8,
+        "steps": [
+          {
+            "contact_len_m": 2.8,
+            "gross_exact_kg": 4517.59,
+            "gp_kpa": 15.829,
+            "gp_margin_pct": -5.52,
+            "mmp_kpa": 53.24,
+            "L_over_C": 1.783,
+            "gen_kw": 28.0,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.51,
+        "track_centres_m": 1.58,
+        "L_start_m": 2.8,
+        "steps": [
+          {
+            "contact_len_m": 2.8,
+            "gross_exact_kg": 4531.29,
+            "gp_kpa": 15.564,
+            "gp_margin_pct": -3.76,
+            "mmp_kpa": 52.36,
+            "L_over_C": 1.772,
+            "gen_kw": 28.0,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.52,
+        "track_centres_m": 1.59,
+        "L_start_m": 2.85,
+        "steps": [
+          {
+            "contact_len_m": 2.85,
+            "gross_exact_kg": 4553.51,
+            "gp_kpa": 15.071,
+            "gp_margin_pct": -0.47,
+            "mmp_kpa": 51.6,
+            "L_over_C": 1.792,
+            "gen_kw": 28.0,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.53,
+        "track_centres_m": 1.6,
+        "L_start_m": 2.85,
+        "steps": [
+          {
+            "contact_len_m": 2.85,
+            "gross_exact_kg": 4567.32,
+            "gp_kpa": 14.833,
+            "gp_margin_pct": 1.11,
+            "mmp_kpa": 50.78,
+            "L_over_C": 1.781,
+            "gen_kw": 28.0,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.54,
+        "track_centres_m": 1.61,
+        "L_start_m": 2.85,
+        "steps": [
+          {
+            "contact_len_m": 2.85,
+            "gross_exact_kg": 4582.77,
+            "gp_kpa": 14.607,
+            "gp_margin_pct": 2.62,
+            "mmp_kpa": 50.01,
+            "L_over_C": 1.77,
+            "gen_kw": 28.0,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.55,
+        "track_centres_m": 1.62,
+        "L_start_m": 2.9,
+        "steps": [
+          {
+            "contact_len_m": 2.9,
+            "gross_exact_kg": 4603.75,
+            "gp_kpa": 14.157,
+            "gp_margin_pct": 5.62,
+            "mmp_kpa": 49.32,
+            "L_over_C": 1.79,
+            "gen_kw": 28.0,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.56,
+        "track_centres_m": 1.63,
+        "L_start_m": 2.9,
+        "steps": [
+          {
+            "contact_len_m": 2.9,
+            "gross_exact_kg": 4624.29,
+            "gp_kpa": 13.966,
+            "gp_margin_pct": 6.9,
+            "mmp_kpa": 48.66,
+            "L_over_C": 1.779,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": null
+      },
+      {
+        "track_width_m": 0.57,
+        "track_centres_m": 1.64,
+        "L_start_m": 2.95,
+        "steps": [
+          {
+            "contact_len_m": 2.95,
+            "gross_exact_kg": 4645.57,
+            "gp_kpa": 13.55,
+            "gp_margin_pct": 9.66,
+            "mmp_kpa": 48.03,
+            "L_over_C": 1.799,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": true
+          },
+          {
+            "contact_len_m": 2.9,
+            "gross_exact_kg": 4638.19,
+            "gp_kpa": 13.763,
+            "gp_margin_pct": 8.25,
+            "mmp_kpa": 47.95,
+            "L_over_C": 1.768,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": true
+          },
+          {
+            "contact_len_m": 2.85,
+            "gross_exact_kg": 4630.82,
+            "gp_kpa": 13.983,
+            "gp_margin_pct": 6.78,
+            "mmp_kpa": 47.87,
+            "L_over_C": 1.738,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": {
+          "contact_len_m": 2.9,
+          "gross_exact_kg": 4638.19,
+          "gp_kpa": 13.763,
+          "gp_margin_pct": 8.25,
+          "mmp_kpa": 47.95,
+          "L_over_C": 1.768,
+          "gen_kw": 28.5,
+          "bay_rear_l_m": 0.65,
+          "cell_ah": 125.0,
+          "meets": true
+        }
+      },
+      {
+        "track_width_m": 0.58,
+        "track_centres_m": 1.65,
+        "L_start_m": 2.95,
+        "steps": [
+          {
+            "contact_len_m": 2.95,
+            "gross_exact_kg": 4661.22,
+            "gp_kpa": 13.364,
+            "gp_margin_pct": 10.91,
+            "mmp_kpa": 47.36,
+            "L_over_C": 1.788,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": true
+          },
+          {
+            "contact_len_m": 2.9,
+            "gross_exact_kg": 4653.75,
+            "gp_kpa": 13.57,
+            "gp_margin_pct": 9.53,
+            "mmp_kpa": 47.28,
+            "L_over_C": 1.758,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": true
+          },
+          {
+            "contact_len_m": 2.85,
+            "gross_exact_kg": 4646.28,
+            "gp_kpa": 13.787,
+            "gp_margin_pct": 8.09,
+            "mmp_kpa": 47.21,
+            "L_over_C": 1.727,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": true
+          },
+          {
+            "contact_len_m": 2.8,
+            "gross_exact_kg": 4638.8,
+            "gp_kpa": 14.012,
+            "gp_margin_pct": 6.59,
+            "mmp_kpa": 47.13,
+            "L_over_C": 1.697,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": {
+          "contact_len_m": 2.85,
+          "gross_exact_kg": 4646.28,
+          "gp_kpa": 13.787,
+          "gp_margin_pct": 8.09,
+          "mmp_kpa": 47.21,
+          "L_over_C": 1.727,
+          "gen_kw": 28.5,
+          "bay_rear_l_m": 0.65,
+          "cell_ah": 125.0,
+          "meets": true
+        }
+      },
+      {
+        "track_width_m": 0.59,
+        "track_centres_m": 1.66,
+        "L_start_m": 2.95,
+        "steps": [
+          {
+            "contact_len_m": 2.95,
+            "gross_exact_kg": 4675.23,
+            "gp_kpa": 13.174,
+            "gp_margin_pct": 12.17,
+            "mmp_kpa": 46.69,
+            "L_over_C": 1.777,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": true
+          },
+          {
+            "contact_len_m": 2.9,
+            "gross_exact_kg": 4667.65,
+            "gp_kpa": 13.381,
+            "gp_margin_pct": 10.79,
+            "mmp_kpa": 46.62,
+            "L_over_C": 1.747,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": true
+          },
+          {
+            "contact_len_m": 2.85,
+            "gross_exact_kg": 4660.08,
+            "gp_kpa": 13.595,
+            "gp_margin_pct": 9.37,
+            "mmp_kpa": 46.54,
+            "L_over_C": 1.717,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": true
+          },
+          {
+            "contact_len_m": 2.8,
+            "gross_exact_kg": 4652.51,
+            "gp_kpa": 13.814,
+            "gp_margin_pct": 7.91,
+            "mmp_kpa": 46.47,
+            "L_over_C": 1.687,
+            "gen_kw": 28.5,
+            "bay_rear_l_m": 0.65,
+            "cell_ah": 125.0,
+            "meets": false
+          }
+        ],
+        "selected": {
+          "contact_len_m": 2.85,
+          "gross_exact_kg": 4660.08,
+          "gp_kpa": 13.595,
+          "gp_margin_pct": 9.37,
+          "mmp_kpa": 46.54,
+          "L_over_C": 1.717,
+          "gen_kw": 28.5,
+          "bay_rear_l_m": 0.65,
+          "cell_ah": 125.0,
+          "meets": true
+        }
+      }
+    ],
+    "selected": {
+      "track_width_m": 0.57,
+      "track_centres_m": 1.64,
+      "L_start_m": 2.95,
+      "steps": [
+        {
+          "contact_len_m": 2.95,
+          "gross_exact_kg": 4645.57,
+          "gp_kpa": 13.55,
+          "gp_margin_pct": 9.66,
+          "mmp_kpa": 48.03,
+          "L_over_C": 1.799,
+          "gen_kw": 28.5,
+          "bay_rear_l_m": 0.65,
+          "cell_ah": 125.0,
+          "meets": true
+        },
+        {
+          "contact_len_m": 2.9,
+          "gross_exact_kg": 4638.19,
+          "gp_kpa": 13.763,
+          "gp_margin_pct": 8.25,
+          "mmp_kpa": 47.95,
+          "L_over_C": 1.768,
+          "gen_kw": 28.5,
+          "bay_rear_l_m": 0.65,
+          "cell_ah": 125.0,
+          "meets": true
+        },
+        {
+          "contact_len_m": 2.85,
+          "gross_exact_kg": 4630.82,
+          "gp_kpa": 13.983,
+          "gp_margin_pct": 6.78,
+          "mmp_kpa": 47.87,
+          "L_over_C": 1.738,
+          "gen_kw": 28.5,
+          "bay_rear_l_m": 0.65,
+          "cell_ah": 125.0,
+          "meets": false
+        }
+      ],
+      "selected": {
+        "contact_len_m": 2.9,
+        "gross_exact_kg": 4638.19,
+        "gp_kpa": 13.763,
+        "gp_margin_pct": 8.25,
+        "mmp_kpa": 47.95,
+        "L_over_C": 1.768,
+        "gen_kw": 28.5,
+        "bay_rear_l_m": 0.65,
+        "cell_ah": 125.0,
+        "meets": true
+      }
+    },
+    "w_max_m": 0.59,
+    "basis": "each width: contact length from floor(1.80 C, 0.05 m) down in 0.05 m steps to the shortest meeting GP margin >= 8 %, MMP <= 50 kPa, L/C <= 1.80; each step a full size() (mass spiral: genset, rear bay, cell); selection = lowest gross (ties: narrower); suspension, rails and sprocket raise held at the published (structural.py-sized) values"
+  },
+  "wheel_rate_rule": {
+    "peak_static_wheel_n": 4825.8,
+    "wheel_rate_n_per_mm": 48.26,
+    "peak_static_deflection_m": 0.1,
+    "travel_m": 0.25,
+    "basis": "k_w = max(F_peak baseline, F_peak variant) / (0.25 - 0.15 m), rounded up to 0.01 N/mm"
+  },
+  "wheel_end": {
+    "peak_static_wheel_n": 4825.8,
+    "design_3g_n": 14477.4,
+    "tyre": {
+      "capacity_kg": 1245.7,
+      "capacity_kmh": 25.0,
+      "load_kg": 491.9,
+      "util": 0.3949,
+      "ok": true,
+      "note": "catalogue rolling capacity vs peak static wheel load; the 3 g case is a shock load the tyre rating does not cover (not checked)"
+    },
+    "bearings": {
+      "name": "SKF 32009 X",
+      "C_kn": 67.0,
+      "C0_kn": 80.0,
+      "spread_mm": 179.0,
+      "Fr_3g_n": 11606.2,
+      "Fa_3g_n": 4343.2,
+      "P0_3g_n": 11606.2,
+      "s0": 6.893,
+      "s0_min": 2.0,
+      "s0_ok": true,
+      "Fr_run_n": 2898.2,
+      "Fa_run_n": 482.6,
+      "P_run_n": 2898.2,
+      "L10_km": 39806367,
+      "L10_min_km": 10000.0,
+      "life_ok": true,
+      "basis": "two bearings at the hub faces (spread = wheel width - T); vertical load shared equally, lateral force (ASSUMED 0.30 x vertical at 3 g, 0.10 running) at the tyre contact radius gives a radial couple over the spread; P0 = max(Fr, 0.5 Fr + Y0 Fa); P = Fr (Fa/Fr <= e) else 0.4 Fr + Y Fa; L10 = (C/P)^(10/3) x 10^6 rev x pi D; e, Y, Y0 ASSUMED"
+    },
+    "spindle": {
+      "d_mm": 45.0,
+      "lever_mm": 148.7,
+      "sigma_mpa": 240.6,
+      "allow_mpa": 346.7,
+      "util": 0.6941,
+      "ok": true,
+      "basis": "42CrMo4 QT fy 650 MPa (APPROX); cantilever from the arm outer face to the wheel centre plane, M = 3 g peak wheel x lever, sigma = M / (pi d^3 / 32) <= 0.8 x fy / 1.5"
+    },
+    "ok": true
+  }
+}

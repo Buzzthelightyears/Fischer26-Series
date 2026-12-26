@@ -1,0 +1,312 @@
+{
+  "deps": {
+    "cav": [
+      "loft",
+      "mass",
+      "pd",
+      "sd"
+    ],
+    "dyn": [
+      "pd",
+      "sd"
+    ],
+    "fcs": [
+      "dyn",
+      "flutter",
+      "pd",
+      "sd",
+      "sys"
+    ],
+    "flutter": [
+      "pd",
+      "sd"
+    ],
+    "install": [
+      "lam",
+      "pd",
+      "sd"
+    ],
+    "lam": [
+      "cav",
+      "flutter",
+      "install",
+      "loft",
+      "pd",
+      "rec",
+      "sd"
+    ],
+    "loft": [
+      "pd",
+      "sd"
+    ],
+    "mass": [
+      "cav",
+      "dyn",
+      "flutter",
+      "install",
+      "lam",
+      "loft",
+      "pd",
+      "prop",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "mfg": [
+      "cav",
+      "dyn",
+      "flutter",
+      "install",
+      "lam",
+      "loft",
+      "pd",
+      "prop",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "ops": [
+      "dyn",
+      "flutter",
+      "loft",
+      "mass",
+      "pd",
+      "rec",
+      "sd",
+      "sys"
+    ],
+    "pd": [],
+    "prop": [
+      "pd",
+      "sd"
+    ],
+    "rec": [
+      "pd",
+      "sd"
+    ],
+    "sd": [
+      "pd"
+    ],
+    "sig": [
+      "cav",
+      "install",
+      "lam",
+      "loft",
+      "mfg",
+      "pd",
+      "prop",
+      "sd",
+      "sys"
+    ],
+    "sys": [
+      "flutter",
+      "pd",
+      "sd"
+    ]
+  },
+  "failures": [],
+  "modules": {
+    "cav": {
+      "bytes": 76478,
+      "file": "fischer26m_cav.py",
+      "seconds": 123.395,
+      "selfcheck": "PASS",
+      "sha256": "3e63a657275c2e8b390f81c7de32f2f2e667ef0159c36d75c0f4a8051b0e7792",
+      "source_mtime": 1788488548.428542,
+      "status": "OK",
+      "stdout": "out/build/cav.stdout.txt"
+    },
+    "dyn": {
+      "bytes": 52988,
+      "file": "fischer26m_dyn.py",
+      "seconds": 1.13,
+      "selfcheck": "PASS",
+      "sha256": "dd814c6de065e9f9325dcb4e85dfd11608c7e61eb7fbc8dde64efc52dce2d821",
+      "source_mtime": 1788450645.300754,
+      "status": "OK",
+      "stdout": "out/build/dyn.stdout.txt"
+    },
+    "fcs": {
+      "bytes": 69073,
+      "file": "fischer26m_fcs.py",
+      "seconds": 105.782,
+      "selfcheck": "PASS",
+      "sha256": "0d54607f3e07859e9b472bb61662283cdfb0f04e0ea6b2c2a5a3041a599059da",
+      "source_mtime": 1788465526.8206987,
+      "status": "OK",
+      "stdout": "out/build/fcs.stdout.txt"
+    },
+    "flutter": {
+      "bytes": 63375,
+      "file": "fischer26m_flutter.py",
+      "seconds": 79.426,
+      "selfcheck": "PASS",
+      "sha256": "6754da3205f920d7f4cba69e9aba8d0906db3852ba30a84aac8532486dc21270",
+      "source_mtime": 1788483461.331127,
+      "status": "OK",
+      "stdout": "out/build/flutter.stdout.txt"
+    },
+    "install": {
+      "bytes": 55305,
+      "file": "fischer26m_install.py",
+      "seconds": 4.931,
+      "selfcheck": "PASS",
+      "sha256": "bac345036523199c25f28a4b941e8bd263a4f8093122667ca71a333050d9042a",
+      "source_mtime": 1788482846.3201177,
+      "status": "OK",
+      "stdout": "out/build/install.stdout.txt"
+    },
+    "lam": {
+      "bytes": 91074,
+      "file": "fischer26m_lam.py",
+      "seconds": 7.835,
+      "selfcheck": "PASS",
+      "sha256": "61f5c0a4acbf5bf78a692b853b1218a14fdd4d0403c99a66d6ac3829b0177f49",
+      "source_mtime": 1788472669.5009744,
+      "status": "OK",
+      "stdout": "out/build/lam.stdout.txt"
+    },
+    "loft": {
+      "bytes": 41956,
+      "file": "fischer26m_loft.py",
+      "seconds": 28.195,
+      "selfcheck": "PASS",
+      "sha256": "1bf0ab6aa9efe366e236f023c275c7e4bcd186113b2dab517548f78dcaa6e7ab",
+      "source_mtime": 1788472653.672232,
+      "status": "OK",
+      "stdout": "out/build/loft.stdout.txt"
+    },
+    "mass": {
+      "bytes": 69504,
+      "file": "fischer26m_mass.py",
+      "seconds": 204.754,
+      "selfcheck": "PASS",
+      "sha256": "3556467f662ec56f8d89ff38f177d7435c5d057d2691ddeaf3b854e0fd1aa407",
+      "source_mtime": 1788468852.5911865,
+      "status": "OK",
+      "stdout": "out/build/mass.stdout.txt"
+    },
+    "mfg": {
+      "bytes": 192014,
+      "file": "fischer26m_mfg.py",
+      "seconds": 2.95,
+      "selfcheck": "PASS",
+      "sha256": "f34025f1704e976efb8effafe0cf23aa258ff457eacec3107639bbb28586c490",
+      "source_mtime": 1788482184.878558,
+      "status": "OK",
+      "stdout": "out/build/mfg.stdout.txt"
+    },
+    "ops": {
+      "bytes": 71336,
+      "file": "fischer26m_ops.py",
+      "seconds": 218.123,
+      "selfcheck": "PASS",
+      "sha256": "0a2b8f77a61529ba5322bb55e24c209662ff853a502fbec7e7b3e48530a3b32d",
+      "source_mtime": 1788483193.849309,
+      "status": "OK",
+      "stdout": "out/build/ops.stdout.txt"
+    },
+    "pd": {
+      "bytes": 37387,
+      "file": "fischer26m_pd.py",
+      "seconds": 0.124,
+      "selfcheck": "PASS",
+      "sha256": "5f9035f1ecc6f10076b0861e1eb5cbcb2465a01269b057d845822f4e637937b8",
+      "source_mtime": 1788491081.408574,
+      "status": "OK",
+      "stdout": "out/build/pd.stdout.txt"
+    },
+    "prop": {
+      "bytes": 63152,
+      "file": "fischer26m_prop.py",
+      "seconds": 122.647,
+      "selfcheck": "PASS",
+      "sha256": "b846e324f08d12340a616d3fffe49f174860ce88e10b09d1974ed7ec3174550b",
+      "source_mtime": 1788487414.0585155,
+      "status": "OK",
+      "stdout": "out/build/prop.stdout.txt"
+    },
+    "rec": {
+      "bytes": 55157,
+      "file": "fischer26m_rec.py",
+      "seconds": 9.294,
+      "selfcheck": "PASS",
+      "sha256": "e2d67a7abeeae1e87bd0a3666ef2e991513083854a7d56bdc17eb259229e1a54",
+      "source_mtime": 1788487954.1703997,
+      "status": "OK",
+      "stdout": "out/build/rec.stdout.txt"
+    },
+    "sd": {
+      "bytes": 32381,
+      "file": "fischer26m_sd.py",
+      "seconds": 1.257,
+      "selfcheck": "PASS",
+      "sha256": "0c8109ea62525307c8bf891dd8c617e2e353cc3b15616cb8f9da17f28e869b58",
+      "source_mtime": 1788481973.4570632,
+      "status": "OK",
+      "stdout": "out/build/sd.stdout.txt"
+    },
+    "sig": {
+      "bytes": 80597,
+      "file": "fischer26m_sig.py",
+      "seconds": 15.493,
+      "selfcheck": "PASS",
+      "sha256": "85fe61a75ed96da08e496b6b525bb1eaa766dd1d389eff202ad3c47c3d38ed3d",
+      "source_mtime": 1788482477.4975233,
+      "status": "OK",
+      "stdout": "out/build/sig.stdout.txt"
+    },
+    "sys": {
+      "bytes": 65662,
+      "file": "fischer26m_sys.py",
+      "seconds": 0.841,
+      "selfcheck": "PASS",
+      "sha256": "524f4c7a0db9a5924ea06ae62dc62cdf73d704b8560b9afa489274a6549a4c71",
+      "source_mtime": 1788490557.0892365,
+      "status": "OK",
+      "stdout": "out/build/sys.stdout.txt"
+    }
+  },
+  "ok": true,
+  "order": [
+    "pd",
+    "sd",
+    "dyn",
+    "flutter",
+    "loft",
+    "prop",
+    "rec",
+    "sys",
+    "fcs",
+    "cav",
+    "install",
+    "lam",
+    "mass",
+    "mfg",
+    "ops",
+    "sig"
+  ],
+  "pages": {
+    "cav": "out/pages_fischer26m_cav.md",
+    "dyn": "out/pages_fischer26m_dyn.md",
+    "fcs": "out/pages_fischer26m_fcs.md",
+    "flutter": "out/pages_fischer26m_flutter.md",
+    "install": "out/pages_fischer26m_install.md",
+    "lam": "out/pages_fischer26m_lam.md",
+    "loft": "out/pages_fischer26m_loft.md",
+    "mass": "out/pages_fischer26m_mass.md",
+    "mfg": "out/pages_fischer26m_mfg.md",
+    "ops": "out/pages_fischer26m_ops.md",
+    "pd": "out/pages_fischer26m_pd.md",
+    "prop": "out/pages_fischer26m_prop.md",
+    "rec": "out/pages_fischer26m_rec.md",
+    "sd": "out/pages_fischer26m_sd.md",
+    "sig": "out/pages_fischer26m_sig.md",
+    "sys": "out/pages_fischer26m_sys.md"
+  },
+  "root": "/home/claude/work",
+  "schema": 1,
+  "warnings": [
+    "import cycle or unresolved dependency among: cav, install, lam, mass, mfg, ops, sig"
+  ]
+}

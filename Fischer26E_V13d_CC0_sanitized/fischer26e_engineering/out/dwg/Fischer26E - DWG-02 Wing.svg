@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="891" viewBox="0 0 420.0 297.0">
+<rect x="0" y="0" width="420.0" height="297.0" fill="#fff"/>
+<polygon points="29.92,60.12 47.05,60.61 64.18,61.10 81.32,61.59 98.45,62.08 115.58,62.57 132.71,63.07 149.84,63.56 166.97,64.05 184.11,64.54 201.24,65.03 218.37,65.53 235.50,66.02 252.63,66.51 269.76,67.01 286.89,67.50 304.02,68.00 321.16,68.49 338.29,68.98 355.42,69.48 372.55,69.97 372.65,118.54 355.53,120.02 338.41,121.51 321.28,122.99 304.16,124.47 287.04,125.95 269.92,127.44 252.80,128.92 235.68,130.40 218.56,131.88 201.44,133.36 184.32,134.83 167.20,136.31 150.08,137.79 132.96,139.26 115.84,140.74 98.72,142.21 81.60,143.68 64.48,145.16 47.36,146.63 30.24,148.10" stroke="#000" stroke-width="0.5" fill="#f2f5fa"/>
+<line x1="30.01" y1="84.05" x2="372.58" y2="83.18" stroke="#333" stroke-width="0.8"/>
+<text x="201.39" y="80.62" font-family="monospace" font-size="2.4" text-anchor="start">main spar at 0.272 c (section max thickness, sd)</text>
+<polyline points="242.48,113.91 255.50,113.16 268.51,112.41 281.52,111.66 294.54,110.91 307.55,110.16 320.57,109.40 333.58,108.65 346.60,107.90 359.61,107.15 372.63,106.40" stroke="#000" stroke-width="0.5" fill="none" stroke-dasharray="3,2"/>
+<text x="307.65" y="115.16" font-family="monospace" font-size="2.4" text-anchor="start">aileron hinge 25% c, 38% semi-span outboard</text>
+<line x1="29.92" y1="60.12" x2="29.92" y2="148.10" stroke="#000" stroke-width="0.2" stroke-dasharray="1,1"/>
+<text x="29.92" y="150.10" font-family="monospace" font-size="2.2" text-anchor="start">y 0  c 885</text>
+<line x1="98.45" y1="62.08" x2="98.45" y2="142.21" stroke="#000" stroke-width="0.2" stroke-dasharray="1,1"/>
+<text x="98.45" y="144.21" font-family="monospace" font-size="2.2" text-anchor="start">y 686  c 805</text>
+<line x1="166.97" y1="64.05" x2="166.97" y2="136.31" stroke="#000" stroke-width="0.2" stroke-dasharray="1,1"/>
+<text x="166.97" y="138.31" font-family="monospace" font-size="2.2" text-anchor="start">y 1371  c 725</text>
+<line x1="235.50" y1="66.02" x2="235.50" y2="130.40" stroke="#000" stroke-width="0.2" stroke-dasharray="1,1"/>
+<text x="235.50" y="132.40" font-family="monospace" font-size="2.2" text-anchor="start">y 2057  c 646</text>
+<line x1="304.02" y1="68.00" x2="304.02" y2="124.47" stroke="#000" stroke-width="0.2" stroke-dasharray="1,1"/>
+<text x="304.02" y="126.47" font-family="monospace" font-size="2.2" text-anchor="start">y 2742  c 566</text>
+<line x1="372.55" y1="69.97" x2="372.55" y2="118.54" stroke="#000" stroke-width="0.2" stroke-dasharray="1,1"/>
+<text x="372.55" y="120.54" font-family="monospace" font-size="2.2" text-anchor="start">y 3428  c 487</text>
+<circle cx="31.50" cy="78.75" r="0.80" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="31.50" cy="82.29" r="0.80" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="31.50" cy="85.83" r="0.80" stroke="#000" stroke-width="0.4" fill="none"/>
+<circle cx="31.50" cy="89.37" r="0.80" stroke="#000" stroke-width="0.4" fill="none"/>
+<text x="32.00" y="55.00" font-family="monospace" font-size="2.4" text-anchor="start">root fitting: 4 x M8 A4-70 double shear, lug 5.93 mm (lam) †</text>
+<circle cx="184.25" cy="88.19" r="3.50" stroke="#2a7" stroke-width="0.5" fill="none"/>
+<text x="184.25" y="100.19" font-family="monospace" font-size="2.4" text-anchor="start">mast gimbal at eta 0.45 (y 1543), pylon 113 †</text>
+<line x1="30.00" y1="52.00" x2="30.00" y2="45.00" stroke="#000" stroke-width="0.25"/>
+<line x1="372.78" y1="52.00" x2="372.78" y2="45.00" stroke="#000" stroke-width="0.25"/>
+<line x1="30.00" y1="47.00" x2="372.78" y2="47.00" stroke="#000" stroke-width="0.25"/>
+<polygon points="30.00,47.00 32.50,46.10 32.50,47.90" stroke="#000" stroke-width="0" fill="#000"/>
+<polygon points="372.78,47.00 370.28,46.10 370.28,47.90" stroke="#000" stroke-width="0" fill="#000"/>
+<text x="201.39" y="45.80" font-family="monospace" font-size="2.8" text-anchor="middle">semi-span 3428</text>
+<line x1="18.00" y1="60.12" x2="23.00" y2="60.12" stroke="#000" stroke-width="0.25"/>
+<line x1="18.00" y1="148.10" x2="23.00" y2="148.10" stroke="#000" stroke-width="0.25"/>
+<line x1="21.00" y1="60.12" x2="21.00" y2="148.10" stroke="#000" stroke-width="0.25"/>
+<polygon points="21.00,60.12 20.10,62.62 21.90,62.62" stroke="#000" stroke-width="0" fill="#000"/>
+<polygon points="21.00,148.10 20.10,145.60 21.90,145.60" stroke="#000" stroke-width="0" fill="#000"/>
+<text x="22.50" y="104.11" font-family="monospace" font-size="2.8" text-anchor="start" transform="rotate(-90.0 22.50 104.11)">root chord 885</text>
+<line x1="376.78" y1="69.97" x2="381.78" y2="69.97" stroke="#000" stroke-width="0.25"/>
+<line x1="376.78" y1="118.54" x2="381.78" y2="118.54" stroke="#000" stroke-width="0.25"/>
+<line x1="379.78" y1="69.97" x2="379.78" y2="118.54" stroke="#000" stroke-width="0.25"/>
+<polygon points="379.78,69.97 378.88,72.47 380.68,72.47" stroke="#000" stroke-width="0" fill="#000"/>
+<polygon points="379.78,118.54 378.88,116.04 380.68,116.04" stroke="#000" stroke-width="0" fill="#000"/>
+<text x="381.28" y="94.26" font-family="monospace" font-size="2.8" text-anchor="start" transform="rotate(-90.0 381.28 94.26)">tip chord 487</text>
+<text x="30.00" y="250.00" font-family="monospace" font-size="2.6" text-anchor="start">section SD7062, t/c 0.140; incidence 6 deg at root, washout -2.5 deg linear to tip, dihedral 2 deg; ply schedule per lam; limit load +4.50 g, ultimate x1.5</text>
+<polygon points="10.00,10.00 410.00,10.00 410.00,287.00 10.00,287.00" stroke="#000" stroke-width="0.7" fill="none"/>
+<polygon points="260.00,253.00 410.00,253.00 410.00,287.00 260.00,287.00" stroke="#000" stroke-width="0.5" fill="none"/>
+<line x1="260.00" y1="264.00" x2="410.00" y2="264.00" stroke="#000" stroke-width="0.35"/>
+<line x1="260.00" y1="275.00" x2="410.00" y2="275.00" stroke="#000" stroke-width="0.35"/>
+<line x1="260.00" y1="281.00" x2="410.00" y2="281.00" stroke="#000" stroke-width="0.2"/>
+<text x="262.00" y="260.50" font-family="monospace" font-size="4.5" text-anchor="start" font-weight="bold">FISCHER 26E</text>
+<text x="320.00" y="260.50" font-family="monospace" font-size="3.5" text-anchor="start">DWG 02   REV 13</text>
+<text x="262.00" y="271.50" font-family="monospace" font-size="3.2" text-anchor="start">WING PANEL (starboard; port opposite hand) - planform, spar, aileron, fittings</text>
+<text x="262.00" y="279.50" font-family="monospace" font-size="2.4" text-anchor="start">SCALE 1:10   DIMENSIONS mm   SHEET A3   generated by fischer26e_dwg.py</text>
+<text x="262.00" y="283.00" font-family="monospace" font-size="1.75" text-anchor="start">Invented and designed by Jan Fischer. Rights owner: Jan Fischer / Fischer Ventures EOOD, Bulgaria. (c) 2026, all rights reserved.</text>
+<text x="262.00" y="285.50" font-family="monospace" font-size="1.8" text-anchor="start">TRL 2: ANALYSIS, NOT A RELEASED DRAWING   † = rests on an ASSUMED symbol   all rights reserved; not for distribution without the owner'</text>
+<text x="12.00" y="257.00" font-family="monospace" font-size="2.0" text-anchor="start">NOTE 1: GENERAL TOLERANCES ISO 2768-mK unless stated (ASSUMED default, R-DWG-1); OML +/-1.0 mm to the loft; incidence +/-0.1 deg</text>
+<text x="12.00" y="261.20" font-family="monospace" font-size="2.0" text-anchor="start">NOTE 2: MATERIALS: UD200 / TW200 carbon-epoxy, PMI foam, 51 kg/m^3 class (Rohacell 51 WF) core (lam); ply schedule per lam, ply-drop drawing pending (R-DWG-3)</text>
+<text x="12.00" y="265.40" font-family="monospace" font-size="2.0" text-anchor="start">NOTE 3: SURFACE: OML Ra 1.6 um painted (ASSUMED); bonded joints per sd; fasteners per sd joint table; no sharp edges &lt; R0.5 on laminate</text>
+<text x="12.00" y="285.00" font-family="monospace" font-size="2.0" text-anchor="start">symbols: pd.C_ROOT, pd.C_TIP, pd.TAPER, pd.FRAC_AILERON_B, pd.FRAC_AILERON_C, loft.XC_MAX_T_TABLE, sd.N_ROOT_BOLT, sd.D_ROOT_BOLT, sd.T_ROOT_LUG, loft.mast_geometry</text>
+</svg>

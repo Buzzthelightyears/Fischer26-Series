@@ -1,0 +1,846 @@
+[
+ {
+  "label": "rev 4, check, calm",
+  "metrics": {
+   "auto": {
+    "alpha_max": 2.764,
+    "da_max": 12.51,
+    "de_range": [
+     -9.78,
+     8.89
+    ],
+    "dr_max": 16.79,
+    "eas": {
+     "max": 18.88,
+     "mean": 16.73274991231143,
+     "min": 15.48,
+     "n": 8553,
+     "std": 0.4619297919698115
+    },
+    "pitch_track_err": {
+     "max": 6.0600000000000005,
+     "mean": 0.006884134221910455,
+     "min": -8.03,
+     "n": 8553,
+     "std": 0.6491578930350362
+    },
+    "roll_track_err": {
+     "max": 7.120000000000001,
+     "mean": -0.04600257219689043,
+     "min": -28.65,
+     "n": 8553,
+     "std": 1.258730476225486
+    }
+   },
+   "canopy": {
+    "drift_m": 69.00730685949134,
+    "duration": 61.399999999999636,
+    "release_alt": 294.0,
+    "release_eas": 17.328,
+    "steady_sink": {
+     "max": 4.700000000000131,
+     "mean": 4.653266331658295,
+     "min": 4.5999999999999375,
+     "n": 199,
+     "std": 0.04989319670554459
+    }
+   },
+   "climb": {
+    "TECS_CLMB_MAX": 1.9,
+    "eas": {
+     "max": 18.586,
+     "mean": 16.344837591240793,
+     "min": 15.488,
+     "n": 5480,
+     "std": 0.471698242929229
+    },
+    "from_m": 23.04,
+    "mean_roc": 1.4425260083956928,
+    "t_s": 547.9,
+    "thr": {
+     "max": 1.0,
+     "mean": 0.9168618613138675,
+     "min": 0.195,
+     "n": 5480,
+     "std": 0.13321776559824294
+    },
+    "to_m": 813.4
+   },
+   "end": "LANDED",
+   "energy": {
+    "ardupilot_mAh": 17458.0,
+    "flight_s": 2236.2000000000003,
+    "model_Ah": 17.485
+   },
+   "launch": {
+    "alt_15s": 22.87,
+    "exit_eas": 15.309,
+    "max_pitch_15s": 9.75,
+    "min_climb_15s": 0.20000000000000018,
+    "min_eas_15s": 14.82
+   },
+   "params_missing": [],
+   "params_wrong": {},
+   "station": {
+    "AIRSPEED_CRUISE": 16.71,
+    "P_el_truth": {
+     "max": 2124.5,
+     "mean": 1230.9966628197758,
+     "min": 415.3,
+     "n": 10398,
+     "std": 60.54066011086218
+    },
+    "TRIM_THROTTLE": 36.0,
+    "alt_err": {
+     "max": 2.66,
+     "mean": 0.015924501081991012,
+     "min": -1.63,
+     "n": 4159,
+     "std": 0.17031858490450516
+    },
+    "eas": {
+     "max": 18.48,
+     "mean": 16.705078143784643,
+     "min": 15.86,
+     "n": 4159,
+     "std": 0.10658049166239891
+    },
+    "eas_truth": {
+     "max": 18.525,
+     "mean": 16.723692825543424,
+     "min": 15.867,
+     "n": 10398,
+     "std": 0.10428683926411153
+    },
+    "ended_by": "AUTO",
+    "held_h": 0.30547222222222215,
+    "pitch_track_err": {
+     "max": 6.0600000000000005,
+     "mean": 0.009624909834094733,
+     "min": -8.03,
+     "n": 4159,
+     "std": 0.48148454380128947
+    },
+    "roll": {
+     "max": 26.54,
+     "mean": 9.826977638855482,
+     "min": -34.44,
+     "n": 4159,
+     "std": 4.253300196936633
+    },
+    "roll_track_err": {
+     "max": 7.120000000000001,
+     "mean": -0.0013176244289492074,
+     "min": -21.049999999999997,
+     "n": 4159,
+     "std": 0.9580932237998674
+    },
+    "thr": {
+     "max": 69.0,
+     "mean": 37.09232988699207,
+     "min": 8.0,
+     "n": 4159,
+     "std": 2.16268743853916
+    },
+    "xtrack": {
+     "max": 337.4,
+     "mean": 3.278744890598704,
+     "min": -11.7,
+     "n": 4159,
+     "std": 26.39198039650345
+    }
+   }
+  },
+  "note": "Every parameter read back; rail to canopy. Station airspeed from the model's truth equals AIRSPEED_CRUISE.",
+  "run": "r5_check"
+ },
+ {
+  "label": "rev 4, check, 6 m/s crosswind + moderate turbulence (seed 7)",
+  "metrics": {
+   "auto": {
+    "alpha_max": 9.528,
+    "da_max": 12.27,
+    "de_range": [
+     -10.54,
+     8.59
+    ],
+    "dr_max": 20.03,
+    "eas": {
+     "max": 24.32,
+     "mean": 17.629971374045756,
+     "min": 14.35,
+     "n": 9432,
+     "std": 1.6850374720009604
+    },
+    "pitch_track_err": {
+     "max": 7.279999999999999,
+     "mean": -0.0027343087362171337,
+     "min": -11.120000000000001,
+     "n": 9432,
+     "std": 1.3331659318488571
+    },
+    "roll_track_err": {
+     "max": 46.54,
+     "mean": -0.05849660729431728,
+     "min": -35.239999999999995,
+     "n": 9432,
+     "std": 3.804775851938126
+    }
+   },
+   "canopy": {
+    "drift_m": 314.29106764271876,
+    "duration": 63.399999999999636,
+    "release_alt": 294.03,
+    "release_eas": 17.557,
+    "steady_sink": {
+     "max": 5.600000000000023,
+     "mean": 4.214070351758798,
+     "min": 2.6,
+     "n": 199,
+     "std": 0.6649917935605603
+    }
+   },
+   "climb": {
+    "TECS_CLMB_MAX": 1.9,
+    "eas": {
+     "max": 22.686,
+     "mean": 17.275041872909686,
+     "min": 14.098,
+     "n": 7475,
+     "std": 1.206787096345297
+    },
+    "from_m": 23.68,
+    "mean_roc": 1.070966015520471,
+    "t_s": 747.4,
+    "thr": {
+     "max": 1.0,
+     "mean": 0.6311454180602,
+     "min": 0.0,
+     "n": 7475,
+     "std": 0.4122141367937858
+    },
+    "to_m": 824.12
+   },
+   "end": "LANDED",
+   "energy": {
+    "ardupilot_mAh": 18010.0,
+    "flight_s": 2461.4,
+    "model_Ah": 18.042
+   },
+   "launch": {
+    "alt_15s": 23.74,
+    "exit_eas": 16.983,
+    "max_pitch_15s": 10.09,
+    "min_climb_15s": -1.0000000000000142,
+    "min_eas_15s": 13.377
+   },
+   "params_missing": [],
+   "params_wrong": {},
+   "station": {
+    "AIRSPEED_CRUISE": 16.71,
+    "P_el_truth": {
+     "max": 3019.7,
+     "mean": 1263.3843343296446,
+     "min": 155.3,
+     "n": 10373,
+     "std": 1152.148351643979
+    },
+    "TRIM_THROTTLE": 36.0,
+    "alt_err": {
+     "max": 91.09,
+     "mean": 7.072292118582813,
+     "min": -12.45,
+     "n": 4149,
+     "std": 22.30566221739142
+    },
+    "eas": {
+     "max": 22.81,
+     "mean": 17.32162689804779,
+     "min": 15.12,
+     "n": 4149,
+     "std": 1.4251033391374035
+    },
+    "eas_truth": {
+     "max": 23.042,
+     "mean": 17.335681191555032,
+     "min": 14.995,
+     "n": 10373,
+     "std": 1.4246276891539733
+    },
+    "ended_by": "AUTO",
+    "held_h": 0.3047777777777777,
+    "pitch_track_err": {
+     "max": 7.279999999999999,
+     "mean": 0.027630754398650304,
+     "min": -11.120000000000001,
+     "n": 4149,
+     "std": 1.3289953664691063
+    },
+    "roll": {
+     "max": 35.09,
+     "mean": 9.474316702819952,
+     "min": -33.88,
+     "n": 4149,
+     "std": 6.932771867176708
+    },
+    "roll_track_err": {
+     "max": 12.11,
+     "mean": -0.036037599421547384,
+     "min": -35.239999999999995,
+     "n": 4149,
+     "std": 1.6392497253681864
+    },
+    "thr": {
+     "max": 100.0,
+     "mean": 38.533622559652926,
+     "min": 0.0,
+     "n": 4149,
+     "std": 40.29530233926773
+    },
+    "xtrack": {
+     "max": 335.9,
+     "mean": 3.480212099301056,
+     "min": -23.5,
+     "n": 4149,
+     "std": 25.685025152638403
+    }
+   }
+  },
+  "note": "Lands. The rail exit dips to 1.04 Vs in the first 15 s; mean climb 1.07 m/s against 1.44 calm (sigma_w 1.54 m/s against 1.4 m/s of excess climb); station height error sigma 22 m; gusts take the indicated airspeed to V_D momentarily. Canopy sink 4.2 +/- 0.7 m/s in the gust field.",
+  "run": "r5_turb"
+ },
+ {
+  "label": "rev 4, design sortie, calm",
+  "metrics": {
+   "auto": {
+    "alpha_max": 2.75,
+    "da_max": 11.93,
+    "de_range": [
+     -9.1,
+     9.39
+    ],
+    "dr_max": 16.35,
+    "eas": {
+     "max": 18.63,
+     "mean": 16.795677354958876,
+     "min": 15.49,
+     "n": 40075,
+     "std": 0.33283427891776823
+    },
+    "pitch_track_err": {
+     "max": 5.640000000000001,
+     "mean": 0.012707673112913237,
+     "min": -8.27,
+     "n": 40075,
+     "std": 0.36148902875976036
+    },
+    "roll_track_err": {
+     "max": 7.009999999999998,
+     "mean": 0.009473237679339408,
+     "min": -30.150000000000002,
+     "n": 40075,
+     "std": 0.5095609691551308
+    }
+   },
+   "canopy": {
+    "drift_m": 68.50471662593752,
+    "duration": 61.5,
+    "release_alt": 294.34,
+    "release_eas": 17.039,
+    "steady_sink": {
+     "max": 4.700000000000131,
+     "mean": 4.652763819095483,
+     "min": 4.5999999999999375,
+     "n": 199,
+     "std": 0.0499235546010826
+    }
+   },
+   "climb": {
+    "TECS_CLMB_MAX": 1.9,
+    "eas": {
+     "max": 18.636,
+     "mean": 16.60652166910697,
+     "min": 15.483,
+     "n": 20490,
+     "std": 0.3098131971436928
+    },
+    "from_m": 22.96,
+    "mean_roc": 1.5203084581970814,
+    "t_s": 2048.9,
+    "thr": {
+     "max": 1.0,
+     "mean": 0.907562811127384,
+     "min": 0.193,
+     "n": 20490,
+     "std": 0.08711607893204909
+    },
+    "to_m": 3137.92
+   },
+   "end": "LANDED",
+   "energy": {
+    "ardupilot_mAh": 87376.0,
+    "flight_s": 10159.1,
+    "model_Ah": 87.47
+   },
+   "launch": {
+    "alt_15s": 22.8,
+    "exit_eas": 15.309,
+    "max_pitch_15s": 9.74,
+    "min_climb_15s": 0.09999999999999787,
+    "min_eas_15s": 14.826
+   },
+   "params_missing": [],
+   "params_wrong": {},
+   "station": {
+    "AIRSPEED_CRUISE": 16.71,
+    "P_el_truth": {
+     "max": 2332.1,
+     "mean": 1344.6447016451639,
+     "min": 359.8,
+     "n": 55253,
+     "std": 33.75028223693094
+    },
+    "TRIM_THROTTLE": 36.0,
+    "alt_err": {
+     "max": 2.74,
+     "mean": 0.010389704549574304,
+     "min": -1.97,
+     "n": 22068,
+     "std": 0.0771571681100218
+    },
+    "eas": {
+     "max": 18.15,
+     "mean": 16.699931121986616,
+     "min": 15.87,
+     "n": 22068,
+     "std": 0.04931113984713022
+    },
+    "eas_truth": {
+     "max": 18.194,
+     "mean": 16.715039979730143,
+     "min": 15.865,
+     "n": 55253,
+     "std": 0.040267646250632484
+    },
+    "ended_by": "AUTO",
+    "held_h": 1.5514444444444446,
+    "pitch_track_err": {
+     "max": 5.640000000000001,
+     "mean": 0.01364419068334246,
+     "min": -6.59,
+     "n": 22068,
+     "std": 0.19634746288669913
+    },
+    "roll": {
+     "max": 21.6,
+     "mean": 10.825604495196487,
+     "min": -33.94,
+     "n": 22068,
+     "std": 1.8029662717359427
+    },
+    "roll_track_err": {
+     "max": 5.91,
+     "mean": 0.02158464745332332,
+     "min": -14.229999999999999,
+     "n": 22068,
+     "std": 0.2805292653188358
+    },
+    "thr": {
+     "max": 68.0,
+     "mean": 36.579345658872576,
+     "min": 6.0,
+     "n": 22068,
+     "std": 1.1172852561611586
+    },
+    "xtrack": {
+     "max": 430.5,
+     "mean": 1.0304468007975414,
+     "min": -15.6,
+     "n": 22068,
+     "std": 15.556803730958572
+    }
+   }
+  },
+  "note": "Rail, loiter-climb to 3,200 m AGL, the 1.5 h station (16.72 m/s EAS, 1,345 W in the orbit), descent over home, canopy; landed 0.7 Ah above the battery-low threshold. Energy by phase: climb 1,669 Wh (pd books 1,880), station 2,086 Wh, descent 147 Wh (pd books 35). The descent glided at 1.23 m/s for 39.5 min: the 26E has no drag device and cannot sink at pd.DESCENT_RATE 4 m/s below V_Cmax (UPSTREAM FINDING).",
+  "run": "r5_sortie"
+ },
+ {
+  "label": "history: rev 3 first run (bridge defects present)",
+  "metrics": {
+   "auto": {
+    "alpha_max": 6.348,
+    "da_max": 15.86,
+    "de_range": [
+     -13.66,
+     5.23
+    ],
+    "dr_max": 20.03,
+    "eas": {
+     "max": 18.7,
+     "mean": 16.19872371109233,
+     "min": 12.36,
+     "n": 8321,
+     "std": 1.4532974348632222
+    },
+    "pitch_track_err": {
+     "max": 5.99,
+     "mean": 0.04719264511477007,
+     "min": -8.629999999999999,
+     "n": 8321,
+     "std": 0.64606856696541
+    },
+    "roll_track_err": {
+     "max": 8.159999999999998,
+     "mean": -0.050404999399110646,
+     "min": -24.26,
+     "n": 8321,
+     "std": 1.1283669979664614
+    }
+   },
+   "canopy": {
+    "drift_m": 69.50838294767043,
+    "duration": 61.40000000000009,
+    "release_alt": 293.73,
+    "release_eas": 17.452,
+    "steady_sink": {
+     "max": 4.700000000000131,
+     "mean": 4.65125628140704,
+     "min": 4.5999999999999375,
+     "n": 199,
+     "std": 0.049984215078625584
+    }
+   },
+   "climb": {
+    "TECS_CLMB_MAX": 1.9,
+    "eas": {
+     "max": 19.011,
+     "mean": 15.206213001634342,
+     "min": 12.901,
+     "n": 5507,
+     "std": 2.1461568145552374
+    },
+    "from_m": 26.14,
+    "mean_roc": 1.4198147475481293,
+    "t_s": 550.6,
+    "thr": {
+     "max": 1.0,
+     "mean": 0.9434207372435085,
+     "min": 0.169,
+     "n": 5507,
+     "std": 0.10686141120278404
+    },
+    "to_m": 807.89
+   },
+   "end": "LANDED",
+   "energy": {
+    "ardupilot_mAh": 17106.0,
+    "flight_s": 2176.9,
+    "model_Ah": 17.127
+   },
+   "launch": {
+    "alt_15s": 25.99,
+    "exit_eas": 15.221,
+    "max_pitch_15s": 12.23,
+    "min_climb_15s": 0.8999999999999986,
+    "min_eas_15s": 13.14
+   },
+   "params_missing": [],
+   "params_wrong": {
+    "AIRSPEED_MAX": [
+     21.65,
+     21.0
+    ],
+    "AIRSPEED_MIN": [
+     15.37,
+     15.0
+    ]
+   },
+   "station": {
+    "AIRSPEED_CRUISE": 16.71,
+    "P_el_truth": {
+     "max": 2143.0,
+     "mean": 1230.4340946803304,
+     "min": 199.1,
+     "n": 10245,
+     "std": 66.80062371358474
+    },
+    "TRIM_THROTTLE": 36.0,
+    "alt_err": {
+     "max": 2.32,
+     "mean": 0.00667398731088337,
+     "min": -2.72,
+     "n": 4098,
+     "std": 0.1713156155422263
+    },
+    "eas": {
+     "max": 18.03,
+     "mean": 16.650256222547668,
+     "min": 15.41,
+     "n": 4098,
+     "std": 0.09343850524359684
+    },
+    "eas_truth": {
+     "max": 19.29,
+     "mean": 17.77786676427539,
+     "min": 16.371,
+     "n": 10245,
+     "std": 0.09802166926754513
+    },
+    "ended_by": "AUTO",
+    "held_h": 0.30122222222222217,
+    "pitch_track_err": {
+     "max": 5.56,
+     "mean": 0.04763299170327013,
+     "min": -8.03,
+     "n": 4098,
+     "std": 0.49204933946646456
+    },
+    "roll": {
+     "max": 25.39,
+     "mean": 11.266073694485149,
+     "min": -34.16,
+     "n": 4098,
+     "std": 4.5374227437097305
+    },
+    "roll_track_err": {
+     "max": 6.390000000000002,
+     "mean": -0.023677403611518103,
+     "min": -19.53,
+     "n": 4098,
+     "std": 0.8736504871102523
+    },
+    "thr": {
+     "max": 72.0,
+     "mean": 39.0,
+     "min": 2.0,
+     "n": 4098,
+     "std": 2.4443039431943547
+    },
+    "xtrack": {
+     "max": 335.3,
+     "mean": 3.16905807711101,
+     "min": -12.1,
+     "n": 4098,
+     "std": 25.558526490585187
+    }
+   }
+  },
+  "note": "Before TECS_PITCH_MAX: TECS held 12.4 deg nose-up at 12.5 m/s EAS on the takeoff climb, under the stall speed. TECS_PITCH_MAX (WOT climb angle at cruise speed) and TKOFF_PITCH_DEG (hot-high corner) were added.",
+  "run": "run1"
+ },
+ {
+  "label": "history: turbulence on the first model",
+  "metrics": {
+   "auto": {
+    "alpha_max": 3.315,
+    "da_max": 8.15,
+    "de_range": [
+     -6.25,
+     8.63
+    ],
+    "dr_max": 19.4,
+    "eas": {
+     "max": 16.51,
+     "mean": 15.453210526315786,
+     "min": 14.65,
+     "n": 190,
+     "std": 0.3966022903757641
+    },
+    "pitch_track_err": {
+     "max": 1.459999999999999,
+     "mean": -0.011789473684210799,
+     "min": -0.8300000000000001,
+     "n": 190,
+     "std": 0.49691358763210247
+    },
+    "roll_track_err": {
+     "max": 2.87,
+     "mean": -0.3066842105263158,
+     "min": -3.56,
+     "n": 190,
+     "std": 1.5390455194058832
+    }
+   },
+   "climb": {
+    "TECS_CLMB_MAX": 1.9,
+    "eas": {
+     "max": 17.4,
+     "mean": 16.13517840375587,
+     "min": 14.977,
+     "n": 426,
+     "std": 0.48502814990500176
+    },
+    "from_m": 17.11,
+    "mean_roc": 0.7501176470588236,
+    "t_s": 42.5,
+    "thr": {
+     "max": 1.0,
+     "mean": 1.0,
+     "min": 1.0,
+     "n": 426,
+     "std": 0.0
+    },
+    "to_m": 48.99
+   },
+   "end": "CRASH",
+   "energy": {
+    "ardupilot_mAh": 1835.0,
+    "flight_s": 125.4,
+    "model_Ah": 2.101
+   },
+   "launch": {
+    "alt_15s": 17.09,
+    "exit_eas": 16.412,
+    "max_pitch_15s": 9.72,
+    "min_climb_15s": 0.0999999999999801,
+    "min_eas_15s": 15.316
+   },
+   "params_missing": [],
+   "params_wrong": {}
+  },
+  "note": "CRASH on the takeoff climb at 31 m: the model drew vertical gusts with one 533 m scale length at every height (a 30 s correlated downdraft near the ground). Model defect; replaced by MIL-HDBK-1797's height-dependent Dryden scales.",
+  "run": "r4_turb_firstorder"
+ },
+ {
+  "label": "history: sortie on the EAS bridge",
+  "metrics": {
+   "auto": {
+    "alpha_max": 2.071,
+    "da_max": 11.83,
+    "de_range": [
+     -8.92,
+     9.12
+    ],
+    "dr_max": 17.5,
+    "eas": {
+     "max": 17.94,
+     "mean": 16.57401557124702,
+     "min": 15.06,
+     "n": 27615,
+     "std": 0.306016678064297
+    },
+    "pitch_track_err": {
+     "max": 5.17,
+     "mean": 0.165042549339123,
+     "min": -7.11,
+     "n": 27615,
+     "std": 0.2674443073638678
+    },
+    "roll_track_err": {
+     "max": 6.259999999999998,
+     "mean": -0.020163679159877258,
+     "min": -26.58,
+     "n": 27615,
+     "std": 0.46267053651011436
+    }
+   },
+   "climb": {
+    "TECS_CLMB_MAX": 1.9,
+    "eas": {
+     "max": 20.17,
+     "mean": 18.06723919195857,
+     "min": 15.841,
+     "n": 20494,
+     "std": 1.0724540178261157
+    },
+    "from_m": 23.02,
+    "mean_roc": 1.520026350461133,
+    "t_s": 2049.3,
+    "thr": {
+     "max": 1.0,
+     "mean": 0.9235217624670562,
+     "min": 0.195,
+     "n": 20494,
+     "std": 0.09809544931067081
+    },
+    "to_m": 3138.01
+   },
+   "end": "STOPPED in RTL (battery low)",
+   "energy": {
+    "ardupilot_mAh": 88938.0,
+    "flight_s": 7419.9,
+    "model_Ah": 89.058
+   },
+   "launch": {
+    "alt_15s": 22.85,
+    "exit_eas": 15.309,
+    "max_pitch_15s": 9.75,
+    "min_climb_15s": 0.20000000000000018,
+    "min_eas_15s": 14.822
+   },
+   "params_missing": [],
+   "params_wrong": {},
+   "station": {
+    "AIRSPEED_CRUISE": 16.71,
+    "P_el_truth": {
+     "max": 2667.2,
+     "mean": 1660.9229149133178,
+     "min": 535.7,
+     "n": 47528,
+     "std": 37.698170810033176
+    },
+    "TRIM_THROTTLE": 36.0,
+    "alt_err": {
+     "max": 2.08,
+     "mean": -175.78980787843628,
+     "min": -2732.88,
+     "n": 20664,
+     "std": 620.4408555623627
+    },
+    "eas": {
+     "max": 17.95,
+     "mean": 16.73147018970232,
+     "min": 16.01,
+     "n": 20664,
+     "std": 0.15781762944491032
+    },
+    "eas_truth": {
+     "max": 21.13,
+     "mean": 20.120188772933556,
+     "min": 19.312,
+     "n": 47528,
+     "std": 0.03309838229399118
+    },
+    "ended_by": "RTL",
+    "held_h": 1.3368611111111113,
+    "pitch_track_err": {
+     "max": 2.9400000000000004,
+     "mean": 0.1885554587688716,
+     "min": -5.92,
+     "n": 20664,
+     "std": 0.20419224405958142
+    },
+    "roll": {
+     "max": 22.51,
+     "mean": 15.159133275261516,
+     "min": -32.99,
+     "n": 20664,
+     "std": 3.460388533194667
+    },
+    "roll_track_err": {
+     "max": 6.3100000000000005,
+     "mean": -0.05785085172279223,
+     "min": -7.710000000000001,
+     "n": 20664,
+     "std": 0.2469984208756324
+    },
+    "thr": {
+     "max": 78.0,
+     "mean": 42.9579945799458,
+     "min": 0.0,
+     "n": 20664,
+     "std": 11.835250248164458
+    },
+    "xtrack": {
+     "max": 2796.9,
+     "mean": 32.050396825396895,
+     "min": -21.0,
+     "n": 20664,
+     "std": 238.291326959053
+    }
+   }
+  },
+  "note": "The bridge sent EAS where ArduPilot's SITL expects true airspeed: the autopilot flew 20.1 m/s EAS believing 16.7, drew 1,661 W on station and hit the battery-low failsafe after 1.34 h. Bridge defect, fixed; the parameter file was not at fault.",
+  "run": "r4_sortie_eas_bug"
+ }
+]

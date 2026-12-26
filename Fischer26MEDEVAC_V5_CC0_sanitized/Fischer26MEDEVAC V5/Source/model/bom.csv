@@ -1,0 +1,26 @@
+Item,Mass_kg,Rating,Note
+"Chassis: hull tub, suspension, sprockets, idlers, rubber-band tracks",1766.6,Steel/rubber,"Sacrificial module, bolt-on; 16 parametric lines (spec.json chassis)"
+Drive: 2x hub motors + inverters,80.0,20.0 kW peak shaft each,Outboard
+Battery: LFP pack,288.0,"108s 125 Ah, 43.20 kWh","Below floor, outboard of capsule V; rear bay"
+"Rear battery bay box: Armox 600T rear (outboard) and top, S355 others, ceramic-fibre fire barrier",65.6,6 mm / 3 mm + 10 mm,"Rear chassis module, below the door sill"
+Generator: diesel genset,270.75,28.5 kW,"Front module, under FPV net cover; skid frame included"
+Genset adapter bars (2 x S355 flat),8.0,1000 x 25 x 20 mm each,"Genset skid to the two module rails, x = +1.96 m"
+Fuel system + fuel,33.0,25.0 L,"Front module, aft of the genset"
+"Winch: 2 t electric, 30 m synthetic rope, ground anchor stake kit",35.0,2 t line pull,"Front, fairleads front and rear (doc 03 sec. 11)"
+Winch cradle,26.3,"S355 channels + top plate, bolted between the module rails","Front module, x = +2.05 m; sized in structural.py front_module.winch_cradle"
+"Mud kit: sprocket mud windows, track guards, belly-plate smoothing, sealed battery-bay doors",47.9,,Chassis module (doc 03 sec. 11); V5 track guards widened
+Capsule armour: Armox 600T + UHMWPE liner,707.8,6.0/8.0 mm + 10.0 mm,"Welded cell, structure factor 1.04"
+"Capsule stiffeners: S355 T and L (hatch frame), side walls + roof + front end wall, incl. tripping brackets",116.5,"side 8.8 m, roof 7 x 0.9 m, front 1 x 0.9 m, 8 brackets",Outside the armour
+"Capsule fit-out: doors, hatch, litter isolators, heating and ventilation, O2, cameras, lights",180.0,,
+"Cooling kit: 24 V DC compressor unit, duct through the ventilation intake",14.0,"600 W el., 1 kW cooling","Front module; genset-on only, shed first"
+Standoff cage + net,313.9,"standoff side/roof/end 600/500/400 mm, 60 mm pitch",Consumable
+"Cage rear loading gate: hinges, frame, latch, fibre roller fairlead",7.7,,Cage rear plane
+"Rear bay standoff hood on the loading gate: slats + net + frame, gate cross rail",27.8,"rear 400 / top 500 mm standoff, 1.98 m2, 60 mm pitch",Behind the cage rear plane over the rear bay; swings with the gate (FINAL PASS)
+"Front-module FPV net cover on light frame (genset, winch, cooling kit)",10.0,,Front module
+Front-module genset guard and deck,56.4,6 mm 6082-T6 Al deck + S355 SHS guard (6.91 m),Front module; V5 derived from the sized members
+"Electronics: fiber spool 20 km, INS, cameras, compute, radio",60.0,,
+"Threat warning: 2x radar, acoustic array, 4x obscurant dischargers",25.0,"sensor-only, no weapon",Cage roof frame; doc 13
+Overwatch mast kit x1: telescoping mast + Fischer26E-LE ISR gimbal + 500 mm roof stub post,27.1,"4.0 m stroke, sensor-only","Capsule roof stub, front; rear provision; doc 16"
+Payload: casualties + kit,250.0,2 x 95.0 kg + 60.0 kg,
+Margin,220.65,5%,closes the BOM on the rounded gross
+GROSS,4638,,

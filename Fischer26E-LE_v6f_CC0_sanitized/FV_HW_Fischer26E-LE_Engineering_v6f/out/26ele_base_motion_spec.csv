@@ -1,0 +1,44 @@
+channel,quantity,severity,sigma_w_m_s,rms,governing_spectrum,rms_von_karman,rms_dryden,of_which_wing_line,governing_point,rms_low_alt_sigma,wing_line_von_karman,wing_line_dryden,band_rms_von_karman,band_rms_dryden,rms_dryden_mil_hdbk_1797,band_rms_dryden_mil_hdbk_1797,band_rms_dryden_mixed_875ft
+p,"roll rate at the pad, deg/s RMS",light,2.2198,3.0115,von Karman,3.0115,2.4945,2.1847,design cruise,1.0468,2.1847,1.0212,1.9068,0.88917,2.4945,0.88917,1.2456
+p,"roll rate at the pad, deg/s RMS",moderate,3.1594,4.2863,von Karman,4.2863,3.5504,3.1095,design cruise,2.0936,3.1095,1.4535,2.7139,1.2655,3.5504,1.2655,1.7728
+p,"roll rate at the pad, deg/s RMS",severe,6.6243,8.987,von Karman,8.987,7.4441,6.5197,design cruise,3.1404,6.5197,3.0475,5.6903,2.6535,7.4441,2.6535,3.7171
+q,"pitch rate at the pad, deg/s RMS",light,2.2198,1.3595,von Karman,1.3595,1.1794,0,design cruise,0.47255,0,0,0.05057,0.02113,1.1794,0.023832,0.033703
+q,"pitch rate at the pad, deg/s RMS",moderate,3.1594,1.9349,von Karman,1.9349,1.6787,0,design cruise,0.94511,0,0,0.071976,0.030075,1.6787,0.03392,0.047969
+q,"pitch rate at the pad, deg/s RMS",severe,6.6243,4.0569,von Karman,4.0569,3.5197,0,design cruise,1.4177,0,0,0.15091,0.063058,3.5197,0.071119,0.10058
+r,"yaw rate at the pad, deg/s RMS",light,2.2198,4.2083,von Karman,4.2083,4.3647,0,"1.2 Vs, station",1.4628,0,0,0.030634,0.023535,4.3647,0.024023,0.027106
+r,"yaw rate at the pad, deg/s RMS",moderate,3.1594,5.9896,von Karman,5.9896,6.2122,0,"1.2 Vs, station",2.9256,0,0,0.043601,0.033497,6.2122,0.034192,0.03858
+r,"yaw rate at the pad, deg/s RMS",severe,6.6243,12.558,von Karman,12.558,13.025,0,"1.2 Vs, station",4.3884,0,0,0.091419,0.070233,13.025,0.071691,0.08089
+pd,"roll acceleration at the pad, rad/s^2 RMS",light,2.2198,1.9361,von Karman,1.9361,0.92107,1.9054,design cruise,0.67298,1.9054,0.83889,1.5325,0.70667,0.92107,0.70667,0.99228
+pd,"roll acceleration at the pad, rad/s^2 RMS",moderate,3.1594,2.7556,von Karman,2.7556,1.311,2.7119,design cruise,1.346,2.7119,1.194,2.1812,1.0058,1.311,1.0058,1.4123
+pd,"roll acceleration at the pad, rad/s^2 RMS",severe,6.6243,5.7776,von Karman,5.7776,2.7487,5.6861,design cruise,2.0189,5.6861,2.5034,4.5734,2.1089,2.7487,2.1089,2.9612
+qd,"pitch acceleration at the pad, rad/s^2 RMS",light,2.2198,0.12892,von Karman,0.12892,0.075077,0,design cruise,0.044812,0,0,0.035199,0.016394,0.075077,0.016394,0.023185
+qd,"pitch acceleration at the pad, rad/s^2 RMS",moderate,3.1594,0.18349,von Karman,0.18349,0.10686,0,design cruise,0.089624,0,0,0.050099,0.023334,0.10686,0.023334,0.032999
+qd,"pitch acceleration at the pad, rad/s^2 RMS",severe,6.6243,0.38472,von Karman,0.38472,0.22405,0,design cruise,0.13444,0,0,0.10504,0.048924,0.22405,0.048924,0.069189
+rd,"yaw acceleration at the pad, rad/s^2 RMS",light,2.2198,0.11662,von Karman,0.11662,0.10829,0,"1.2 Vs, station",0.040538,0,0,0.021104,0.016094,0.10829,0.016436,0.018541
+rd,"yaw acceleration at the pad, rad/s^2 RMS",moderate,3.1594,0.16599,von Karman,0.16599,0.15412,0,"1.2 Vs, station",0.081076,0,0,0.030038,0.022906,0.15412,0.023393,0.02639
+rd,"yaw acceleration at the pad, rad/s^2 RMS",severe,6.6243,0.34802,von Karman,0.34802,0.32315,0,"1.2 Vs, station",0.12161,0,0,0.062981,0.048028,0.32315,0.049047,0.055332
+ax,"longitudinal acceleration at the pad, m/s^2 RMS",light,2.2198,0.17538,von Karman,0.17538,0.16266,0,"1.2 Vs, station",0.060963,0,0,0.031809,0.024193,0.16266,0.024715,0.027911
+ax,"longitudinal acceleration at the pad, m/s^2 RMS",moderate,3.1594,0.24962,von Karman,0.24962,0.23151,0,"1.2 Vs, station",0.12193,0,0,0.045274,0.034433,0.23151,0.035176,0.039725
+ax,"longitudinal acceleration at the pad, m/s^2 RMS",severe,6.6243,0.52338,von Karman,0.52338,0.4854,0,"1.2 Vs, station",0.18289,0,0,0.094926,0.072197,0.4854,0.073754,0.083293
+ay,"lateral acceleration at the pad, m/s^2 RMS",light,2.2198,0.35631,von Karman,0.35631,0.36759,0,"1.2 Vs, station",0.12385,0,0,0.022712,0.012769,0.36759,0.014434,0.01823
+ay,"lateral acceleration at the pad, m/s^2 RMS",moderate,3.1594,0.50713,von Karman,0.50713,0.52319,0,"1.2 Vs, station",0.24771,0,0,0.032326,0.018174,0.52319,0.020544,0.025946
+ay,"lateral acceleration at the pad, m/s^2 RMS",severe,6.6243,1.0633,von Karman,1.0633,1.097,0,"1.2 Vs, station",0.37156,0,0,0.067778,0.038105,1.097,0.043076,0.054402
+az,"vertical acceleration at the pad, m/s^2 RMS",light,2.2198,2.0739,von Karman,2.0739,1.2231,1.3489,design cruise,0.72089,1.3489,0.59389,1.1266,0.5348,1.2231,0.5348,0.73495
+az,"vertical acceleration at the pad, m/s^2 RMS",moderate,3.1594,2.9518,von Karman,2.9518,1.7409,1.9199,design cruise,1.4418,1.9199,0.84528,1.6035,0.76118,1.7409,0.76118,1.046
+az,"vertical acceleration at the pad, m/s^2 RMS",severe,6.6243,6.189,von Karman,6.189,3.6501,4.0255,design cruise,2.1627,4.0255,1.7723,3.3621,1.596,3.6501,1.596,2.1932
+wing_line_f_lo,"wing first bending, band floor, Hz",-,-,6.414,-,-,-,-,-,-,-,-,-,-,-,-,-
+wing_line_f_hi,"wing first bending, band top, Hz",-,-,7.582,-,-,-,-,-,-,-,-,-,-,-,-,-
+base_mode_floor,"pod-on-base first mode, floor, Hz (pad co-laid, no skin credit)",-,-,19.607,-,-,-,-,-,-,-,-,-,-,-,-,-
+base_mode_nominal,"pod-on-base first mode, nominal, Hz",-,-,20.576,-,-,-,-,-,-,-,-,-,-,-,-,-
+base_mode_ceiling,"pod-on-base first mode, ceiling, Hz",-,-,24.418,-,-,-,-,-,-,-,-,-,-,-,-,-
+base_mode_floor_skin_credit,"floor with the wing skin faces credited, Hz (NOT credited, quantified)",-,-,22.422,-,-,-,-,-,-,-,-,-,-,-,-,-
+base_mode_floor_bonded_zero_shear,"floor with the pad doubler secondary-bonded, zero shear transfer, Hz (R-STAB-LE-7: co-laid required)",-,-,12.783,-,-,-,-,-,-,-,-,-,-,-,-,-
+handover_crossover,"gimbal-loop crossover ceiling, Hz",-,-,3.921,-,-,-,-,-,-,-,-,-,-,-,-,-
+note_rights,"Fischer 26 family (26E, 26E-LE): invented by Jan Fischer. All rights owned by Fischer Ventures EOOD, Bulgaria (owner: Jan Fischer). Proprietary; all rights reserved.",-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+note_sigma,"sigma_w_m_s and rms: MIL-F-8785C Fig. 7 medium/high-altitude sigma (light 1e-2, moderate 1e-3, severe 1e-5 exceedance) at the design height; JSBSim FGWinds.cpp transcription confirmed against the primary Fig. 7 p.49 by digitizing at 3,281 ft (7.0/10.0/22 ft/s +/-0.5/0.5/1); the severity-to-exceedance mapping is MathWorks', not MIL-F-8785C's",-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+note_spectrum,"rms = rms_von_karman: the GOVERNING spectrum is von Karman (MIL-F-8785C form, L = 2,500 ft, quasi-steady lift, no Sears credit; 14 CFR 25.341(b), FAA AC 25.341-1); rms_dryden is the parent's Dryden (L = 1,750 ft) at its own governing point, kept for comparison, not the basis",-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+note_low_alt,"rms_low_alt_sigma: the governing rms at the parent's low-altitude 0.1 x W20 sigma (15/30/45 kt), the low-altitude model (below about 2,000 ft AGL, MIL-F-8785C para 3.7.3.4 / 3.8.1); the table is linear in sigma; the scale stays the medium/high-altitude one",-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+note_wing_line,"of_which_wing_line = wing_line_von_karman: the wing first-bending line, governing spectrum, quasi-steady strip lift; wing_line_dryden: the same line under Dryden; wing-line terms combine with the rigid-body terms in quadrature",-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+note_band,"band_rms_*: every input restricted to the wing-line window (the wing band +/- 25 %), the band-limited RMS at the pad",-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+note_dryden_convention,"the Dryden columns depend on the Dryden convention, the governing von Karman does not (identical in MIL-F-8785C and MIL-HDBK-1797): *_dryden = MIL-F-8785C/MathWorks form, L_w = 1,750 ft (the parent's); *_dryden_mil_hdbk_1797 = the handbook form, L_w = 875 ft, 2 L_w prefactor, algebraically the same w spectrum; *_dryden_mixed_875ft = the 8785C form fed 875 ft, in neither document; each at its own governing point",-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-
+note_rms,"every value is a 1-sigma RMS per channel; the governing flight point differs by channel (governing_point); accelerations are inertial, not specific force (an IMU adds -g phi lateral, +g theta longitudinal); see the page's not-covered list",-,-,-,-,-,-,-,-,-,-,-,-,-,-,-,-

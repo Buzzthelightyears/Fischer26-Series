@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5910.0 4662.0" width="1477.5" height="1165.5">
+
+<style>
+  .hull{fill:#8a8f94;stroke:#111;stroke-width:4}
+  .cap{fill:#5b6a73;stroke:#111;stroke-width:5}
+  .capcut{fill:#5b6a73;stroke:#111;stroke-width:3}
+  .inner{fill:none;stroke:#111;stroke-width:2;stroke-dasharray:14 8}
+  .cage{fill:none;stroke:#111;stroke-width:3}
+  .cageo{fill:#e74c3c;stroke:#111;stroke-width:2}
+  .track{fill:#333;stroke:#111;stroke-width:3}
+  .batt{fill:#c9a227;stroke:#111;stroke-width:3}
+  .bay{fill:#c9a227;stroke:#111;stroke-width:4}
+  .armour{fill:#5b6a73;stroke:#111;stroke-width:2}
+  .fire{fill:#f3e3b5;stroke:#111;stroke-width:2}
+  .cool{fill:#2a9d8f;stroke:#111;stroke-width:3}
+  .hidden{fill:none;stroke:#111;stroke-width:3;stroke-dasharray:18 10}
+  .gen{fill:#b35b2a;stroke:#111;stroke-width:3;fill-opacity:0.85}
+  .stf{fill:#d08c2f;stroke:#111;stroke-width:2}
+  .stfh{fill:none;stroke:#d08c2f;stroke-width:4;stroke-dasharray:16 8}
+  .litter{fill:#dfe6e9;stroke:#111;stroke-width:2}
+  .dim{stroke:#000;stroke-width:2;fill:none}
+  .txt{font:48px sans-serif;fill:#000}
+  .lbl{font:40px sans-serif;fill:#000}
+  .sml{font:32px sans-serif;fill:#000}
+  .ttl{font:bold 56px sans-serif;fill:#000}
+  .ground{stroke:#000;stroke-width:3}
+  .disch{fill:#444;stroke:#111;stroke-width:3}
+  .mast{fill:#c8ccd0;stroke:#111;stroke-width:3}
+  .maststow{fill:none;stroke:#111;stroke-width:4;stroke-dasharray:24 12}
+  .mplate{fill:#2c3e50;stroke:#111;stroke-width:2}
+  .gimbal{fill:#7f8c8d;stroke:#111;stroke-width:4}
+  .spool{fill:#2980b9;stroke:#111;stroke-width:3}
+  .spr{fill:#c0392b;stroke:#111;stroke-width:2}
+  .sprh{fill:none;stroke:#c0392b;stroke-width:4;stroke-dasharray:14 8}
+  .tank{fill:#d4ac0d;stroke:#111;stroke-width:3}
+  .tankh{fill:none;stroke:#b7950b;stroke-width:4;stroke-dasharray:14 8}
+  .exh{fill:#922b21;stroke:#111;stroke-width:3}
+  .fib{fill:none;stroke:#2980b9;stroke-width:8}
+  .tow{fill:#e74c3c;stroke:#111;stroke-width:3}
+  .cradle{fill:#34495e;stroke:#111;stroke-width:2}
+  .tb{fill:#fff;stroke:#000;stroke-width:4}
+  .beam{fill:#4d5560;stroke:#111;stroke-width:3;fill-opacity:0.8}
+  .beamh{fill:none;stroke:#4d5560;stroke-width:4;stroke-dasharray:16 8}
+  .arm{fill:#943126;stroke:#111;stroke-width:3}
+  .armh{fill:none;stroke:#943126;stroke-width:4;stroke-dasharray:14 8}
+  .coil{fill:#f1c40f;stroke:#111;stroke-width:3;fill-opacity:0.85}
+  .coilh{fill:none;stroke:#b7950b;stroke-width:4;stroke-dasharray:14 8}
+  .piv{fill:#5d6d7e;stroke:#111;stroke-width:2}
+  .whl{fill:#777;stroke:#111;stroke-width:3;fill-opacity:0.55}
+  .hp{fill:#3373b3;stroke:#111;stroke-width:2}
+  .hph{fill:none;stroke:#3373b3;stroke-width:5;stroke-dasharray:16 8}
+</style>
+<rect width="5910.0" height="4662.0" fill="#fff"/>
+<text class="ttl" x="60" y="90">Fischer26MEDEVAC V5 - transverse section A-A at X = 0, looking forward (mm)</text>
+<text class="lbl" x="60" y="150">Rights owner: Fischer Ventures EOOD (Bulgaria). Inventor and designer: Jan Fischer. Proprietary, all rights reserved.</text>
+<line class="ground" x1="0" y1="2962.0" x2="5910.0" y2="2962.0"/>
+<rect class="track" x="3140.0" y="2302.0" width="570.0" height="40.0" />
+<rect class="track" x="3140.0" y="2922.0" width="570.0" height="40.0" />
+<rect class="beam" x="3150.0" y="2607.0" width="80.0" height="120.0" />
+<rect class="tb" x="3155.0" y="2612.0" width="70.0" height="110.0" style="stroke-width:2"/>
+<rect class="whl" x="3410.0" y="2562.0" width="199.0" height="360.0" style="fill-opacity:0.9"/>
+<rect class="arm" x="3259.2" y="2719.5" width="150.8" height="45.0" />
+<rect class="armh" x="3259.2" y="2596.2" width="101.6" height="196.6" />
+<rect class="coilh" x="3245.8" y="2457.5" width="133.5" height="137.9" />
+<circle cx="3312.5" cy="2457.5" r="20.0" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="6 4"/>
+<rect class="hidden" x="3150.0" y="2386.5" width="80.0" height="220.5" style="stroke:#5d6d7e"/>
+<rect class="hidden" x="3230.0" y="2386.5" width="117.5" height="80.0" style="stroke:#5d6d7e"/>
+<rect class="hidden" x="3235.0" y="2625.5" width="66.0" height="43.0" style="stroke:#5d6d7e"/>
+<rect class="track" x="1500.0" y="2302.0" width="570.0" height="40.0" />
+<rect class="track" x="1500.0" y="2922.0" width="570.0" height="40.0" />
+<rect class="beam" x="1980.0" y="2607.0" width="80.0" height="120.0" />
+<rect class="tb" x="1985.0" y="2612.0" width="70.0" height="110.0" style="stroke-width:2"/>
+<rect class="whl" x="1601.0" y="2562.0" width="199.0" height="360.0" style="fill-opacity:0.9"/>
+<rect class="arm" x="1800.0" y="2719.5" width="150.8" height="45.0" />
+<rect class="armh" x="1849.2" y="2596.2" width="101.6" height="196.6" />
+<rect class="coilh" x="1830.8" y="2457.5" width="133.5" height="137.9" />
+<circle cx="1897.5" cy="2457.5" r="20.0" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="6 4"/>
+<rect class="hidden" x="1980.0" y="2386.5" width="80.0" height="220.5" style="stroke:#5d6d7e"/>
+<rect class="hidden" x="1862.5" y="2386.5" width="117.5" height="80.0" style="stroke:#5d6d7e"/>
+<rect class="hidden" x="1909.0" y="2625.5" width="66.0" height="43.0" style="stroke:#5d6d7e"/>
+<line x1="2070.0" y1="2982.0" x2="2070.0" y2="3272.0" stroke="#000" stroke-width="2"/>
+<line x1="2060.0" y1="2982.0" x2="2060.0" y2="3272.0" stroke="#000" stroke-width="2"/>
+<line x1="1980.0" y1="2982.0" x2="1980.0" y2="3272.0" stroke="#000" stroke-width="2"/>
+<line x1="1964.25" y1="2982.0" x2="1964.25" y2="3272.0" stroke="#000" stroke-width="2"/>
+<line x1="1830.75" y1="2982.0" x2="1830.75" y2="3272.0" stroke="#000" stroke-width="2"/>
+<line x1="1800.0" y1="2982.0" x2="1800.0" y2="3272.0" stroke="#000" stroke-width="2"/>
+<line x1="1601.0" y1="2982.0" x2="1601.0" y2="3272.0" stroke="#000" stroke-width="2"/>
+<line x1="1500.0" y1="2982.0" x2="1500.0" y2="3272.0" stroke="#000" stroke-width="2"/>
+<line x1="1500.0" y1="3262.0" x2="2070.0" y2="3262.0" stroke="#000" stroke-width="2"/>
+<text class="sml" x="2065.0" y="3307.0" text-anchor="middle">10</text>
+<text class="sml" x="2020.0" y="3307.0" text-anchor="middle">80</text>
+<text class="sml" x="1972.125" y="3307.0" text-anchor="middle">16</text>
+<text class="sml" x="1897.5" y="3307.0" text-anchor="middle">134</text>
+<text class="sml" x="1815.375" y="3307.0" text-anchor="middle">31</text>
+<text class="sml" x="1700.5" y="3307.0" text-anchor="middle">199</text>
+<text class="sml" x="1550.5" y="3307.0" text-anchor="middle">101</text>
+<text class="sml" x="1500.0" y="3362.0">lateral stack |Y| 535 band | 545..625 beam RHS 80x120 | 654..756 arm CHS 101.6, 640.8..774.2 coil-over OD 133.5 (over the arm) | 805..1004 wheel 199 wide | 1105 band</text>
+<text class="sml" x="1500.0" y="3407.0">cut at X = 0: band runs, frame beam, station 3 wheel + spindle; station 3 arm, coil-over (eyes Z 367 / 504, lying over the arm), upper bracket post and outrigger and the pivot boss just ahead (dashed)</text>
+<g class="dim"><line x1="4410.0" y1="2302.0" x2="4410.0" y2="2962.0"/><line x1="4380.0" y1="2302.0" x2="4440.0" y2="2302.0"/><line x1="4380.0" y1="2962.0" x2="4440.0" y2="2962.0"/></g><text class="txt" x="4450.0" y="2648.0" text-anchor="start">top run outer 660 (inner 620)</text>
+<polygon class="hull" points="2080.0,2262.0 3130.0,2262.0 3130.0,2342.0 2605.0,2462.0 2080.0,2342.0"/>
+<rect class="hidden" x="2688.0" y="2262.0" width="240.0" height="120.0" style="stroke:#c9a227"/>
+<rect class="hidden" x="2282.0" y="2262.0" width="240.0" height="120.0" style="stroke:#c9a227"/>
+<text class="lbl" x="3160.0" y="2442.0">V floor pan 200 deep; under-floor bays (dashed, full length)</text>
+<rect class="hp" x="2939.0" y="2283.0" width="185.0" height="10.0" />
+<polygon class="hp" points="2939.0,2379.502403518509 2947.0,2377.673832089937 2947.0,2293.0 2939.0,2293.0"/>
+<rect class="hp" x="2086.0" y="2283.0" width="185.0" height="10.0" />
+<polygon class="hp" points="2271.0,2379.502403518509 2263.0,2377.673832089937 2263.0,2293.0 2271.0,2293.0"/>
+<text class="sml" x="3160.0" y="2507.0">hull hard points (blue): closed knee box = V plate + side strip + top plate 10 mm (top Z 679) + inner web 8 mm (|Y| 334); bulkheads 8 mm and 30 mm tapped blocks at the mount stations</text>
+<rect class="hidden" x="2170.0" y="1571.0" width="870.0" height="675.0" style="stroke:#b35b2a"/>
+<rect class="hidden" x="2105.0" y="1531.0" width="60.0" height="735.0" />
+<rect class="hidden" x="3045.0" y="1531.0" width="60.0" height="735.0" />
+<rect class="hidden" x="2105.0" y="1531.0" width="40.0" height="735.0" />
+<rect class="hidden" x="3065.0" y="1531.0" width="40.0" height="735.0" />
+<rect class="hidden" x="2425.0" y="2256.0" width="360.0" height="115.0" />
+<rect class="hidden" x="2173.0" y="2371.0" width="864.0" height="5.0" style="stroke:#34495e"/>
+<rect class="hidden" x="2785.0" y="2206.0" width="250.0" height="250.0" style="stroke:#2a9d8f"/>
+<rect class="tankh" x="2260.0" y="2256.0" width="500.0" height="200.0" />
+<rect class="exh" x="2045.0" y="1637.0" width="125.0" height="50.0" />
+<text class="sml" x="60" y="3082.0">dashed beyond: front-module genset envelope, guard posts, winch on its cradle, cooling kit, fuel tank (yellow), exhaust (red); front shear pads</text>
+<rect class="tow" x="2083.0" y="2356.0" width="74.0" height="10.0" />
+<rect class="hidden" x="2075.0" y="2266.0" width="90.0" height="190.0" style="stroke:#e74c3c"/>
+<rect class="tow" x="3053.0" y="2356.0" width="74.0" height="10.0" />
+<rect class="hidden" x="3045.0" y="2266.0" width="90.0" height="190.0" style="stroke:#e74c3c"/>
+<rect class="hidden" x="2940.0" y="2248.0" width="120.0" height="20.0" style="stroke:#c0392b"/>
+<rect class="hidden" x="2150.0" y="2248.0" width="120.0" height="20.0" style="stroke:#c0392b"/>
+<rect class="capcut" x="2139.0" y="2242.0" width="932.0" height="6.0" />
+<rect class="capcut" x="2139.0" y="1214.0" width="932.0" height="8.0" />
+<rect class="capcut" x="3065.0" y="1222.0" width="6.0" height="1020.0" />
+<rect class="capcut" x="2139.0" y="2057.0" width="6.0" height="185.0" />
+<rect class="capcut" x="2139.0" y="1222.0" width="6.0" height="185.0" />
+<rect class="hidden" x="2139.0" y="1412.0" width="6.0" height="640.0" style="fill:#a0522d;fill-opacity:0.5"/>
+<rect class="inner" x="2155.0" y="1232.0" width="900.0" height="1000.0" />
+<rect class="litter" x="2325.0" y="1632.0" width="560.0" height="60.0" />
+<text class="sml" x="2345.0" y="1612.0">upper litter, bed 600</text>
+<rect class="litter" x="2325.0" y="2082.0" width="560.0" height="60.0" />
+<text class="sml" x="2345.0" y="2062.0">lower litter, bed 150</text>
+<rect class="stf" x="3071.0" y="1729.0" width="130.0" height="6.0" />
+<rect class="stf" x="3201.0" y="1697.0" width="8.0" height="70.0" />
+<rect class="stf" x="2009.0" y="2057.0" width="130.0" height="6.0" />
+<rect class="stf" x="2001.0" y="2057.0" width="8.0" height="70.0" />
+<rect class="stf" x="2009.0" y="1401.0" width="130.0" height="6.0" />
+<rect class="stf" x="2001.0" y="1337.0" width="8.0" height="70.0" />
+<rect class="stf" x="2139.0" y="1154.0" width="932.0" height="60.0" fill-opacity="0.55"/>
+<rect class="stf" x="2139.0" y="1150.0" width="932.0" height="4.0" />
+<rect class="stfh" x="2139.0" y="1717.0" width="932.0" height="30.0" />
+<text class="sml" x="1971.0" y="1314.0" text-anchor="end">hatch head angle (flange up)</text>
+<text class="sml" x="1971.0" y="2170.0" text-anchor="end">hatch sill angle (flange down)</text>
+<text class="sml" x="3239.0" y="1672.0">right wall T 130x6 / 70x8</text>
+<text class="sml" x="3239.0" y="1712.0">at mid-height</text>
+<text class="sml" x="3101.0" y="1130.0">roof T 60x4 / 40x4 (cut at X = 0)</text>
+<text class="sml" x="3101.0" y="1822.0">front end-wall T beyond (dashed)</text>
+<rect class="mplate" x="2375.0" y="1204.0" width="160.0" height="10.0" />
+<rect class="mast" x="2405.0" y="706.0" width="100.0" height="498.0" />
+<rect class="mplate" x="2375.0" y="700.0" width="160.0" height="6.0" />
+<rect class="mplate" x="2375.0" y="640.0" width="160.0" height="60.0" />
+<circle cx="2455.0" cy="590.0" r="50.0" fill="none" stroke="#111" stroke-width="3"/>
+<circle cx="2455.0" cy="590.0" r="45.0" fill="none" stroke="#111" stroke-width="3"/>
+<circle cx="2455.0" cy="590.0" r="40.0" fill="none" stroke="#111" stroke-width="3"/>
+<circle cx="2455.0" cy="590.0" r="35.0" fill="none" stroke="#111" stroke-width="3"/>
+<circle cx="2455.0" cy="590.0" r="30.0" fill="none" stroke="#111" stroke-width="3"/>
+<line x1="2455.0" y1="1014.0" x2="2955.0" y2="954.0" stroke="#111" stroke-width="2"/>
+<text class="sml" x="2975.0" y="964.0">stub post 100x3 (beyond), tilt base, stowed tube stack (cut)</text>
+<rect class="cage" x="1524.0" y="700.0" width="2162.0" height="1562.0" />
+<line class="cage" x1="3686.0" y1="700.0" x2="3686.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3626.0" y1="700.0" x2="3626.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3566.0" y1="700.0" x2="3566.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3506.0" y1="700.0" x2="3506.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3446.0" y1="700.0" x2="3446.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3386.0" y1="700.0" x2="3386.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3326.0" y1="700.0" x2="3326.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3266.0" y1="700.0" x2="3266.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3206.0" y1="700.0" x2="3206.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3146.0" y1="700.0" x2="3146.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3086.0" y1="700.0" x2="3086.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="3026.0" y1="700.0" x2="3026.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2966.0" y1="700.0" x2="2966.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2906.0" y1="700.0" x2="2906.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2846.0" y1="700.0" x2="2846.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2786.0" y1="700.0" x2="2786.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2726.0" y1="700.0" x2="2726.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2666.0" y1="700.0" x2="2666.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2606.0" y1="700.0" x2="2606.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2546.0" y1="700.0" x2="2546.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2486.0" y1="700.0" x2="2486.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2426.0" y1="700.0" x2="2426.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2366.0" y1="700.0" x2="2366.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2306.0" y1="700.0" x2="2306.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2246.0" y1="700.0" x2="2246.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2186.0" y1="700.0" x2="2186.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2126.0" y1="700.0" x2="2126.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2066.0" y1="700.0" x2="2066.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="2006.0" y1="700.0" x2="2006.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="1946.0" y1="700.0" x2="1946.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="1886.0" y1="700.0" x2="1886.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="1826.0" y1="700.0" x2="1826.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="1766.0" y1="700.0" x2="1766.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="1706.0" y1="700.0" x2="1706.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="1646.0" y1="700.0" x2="1646.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="1586.0" y1="700.0" x2="1586.0" y2="730.0" stroke-width="1.5"/>
+<line class="cage" x1="1526.0" y1="700.0" x2="1526.0" y2="730.0" stroke-width="1.5"/>
+<g class="dim"><line x1="3960.0" y1="700.0" x2="3960.0" y2="2962.0"/><line x1="3930.0" y1="700.0" x2="3990.0" y2="700.0"/><line x1="3930.0" y1="2962.0" x2="3990.0" y2="2962.0"/></g><text class="txt" x="4000.0" y="1847.0" text-anchor="start">OAH 2262</text>
+<g class="dim"><line x1="1150.0" y1="2462.0" x2="1150.0" y2="2962.0"/><line x1="1120.0" y1="2462.0" x2="1180.0" y2="2462.0"/><line x1="1120.0" y1="2962.0" x2="1180.0" y2="2962.0"/></g><text class="txt" x="1110.0" y="2728.0" text-anchor="end">clearance 500</text>
+<g class="dim"><line x1="2139.0" y1="540.0" x2="3071.0" y2="540.0"/><line x1="2139.0" y1="510.0" x2="2139.0" y2="570.0"/><line x1="3071.0" y1="510.0" x2="3071.0" y2="570.0"/></g><text class="txt" x="2605.0" y="520.0" text-anchor="middle">steel cell 932</text>
+<g class="dim"><line x1="1500.0" y1="3522.0" x2="3710.0" y2="3522.0"/><line x1="1500.0" y1="3492.0" x2="1500.0" y2="3552.0"/><line x1="3710.0" y1="3492.0" x2="3710.0" y2="3552.0"/></g><text class="txt" x="2605.0" y="3502.0" text-anchor="middle">OAW 2210</text>
+<g class="dim"><line x1="4109.0" y1="2232.0" x2="4109.0" y2="1232.0"/><line x1="4079.0" y1="2232.0" x2="4139.0" y2="2232.0"/><line x1="4079.0" y1="1232.0" x2="4139.0" y2="1232.0"/></g><text class="txt" x="4149.0" y="1748.0" text-anchor="start">cell 1000</text>
+<rect class="tb" x="2970.0" y="4322.0" width="2900" height="300"/><line x1="2970.0" y1="4432.0" x2="5870.0" y2="4432.0" stroke="#000" stroke-width="3"/><text class="ttl" x="3010.0" y="4400.0">Fischer26MEDEVAC V5 - section A-A</text><text class="sml" x="3010.0" y="4482.0">Rights owner: Fischer Ventures EOOD (Bulgaria). Inventor and designer: Jan Fischer. Proprietary, all rights reserved.</text><text class="sml" x="3010.0" y="4527.0">Dimensions mm. Geometry from cad/build_cad.py (model/spec.json, structural.json, electrical.json, mast.json).</text><text class="sml" x="3010.0" y="4572.0">Frame: X forward, Y left, Z up, origin on the ground under the capsule centre. Not a manufacturing drawing.</text>
+</svg>

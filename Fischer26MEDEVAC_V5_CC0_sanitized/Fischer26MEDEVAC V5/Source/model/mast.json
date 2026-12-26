@@ -1,0 +1,279 @@
+{
+  "assumptions": {
+    "stroke_m": 4.0,
+    "stub_m": 0.5,
+    "stub_od_m": 0.1,
+    "stub_wall_m": 0.003,
+    "cd_stub": 1.2,
+    "stowed_len_m": 1.2,
+    "sections": 5,
+    "base_od_m": 0.1,
+    "base_wall_m": 0.003,
+    "tip_od_m": 0.06,
+    "tip_wall_m": 0.004,
+    "tip_wall_owner_m": 0.0025,
+    "tip_slope_max_mrad": 25.0,
+    "wall_step_m": 0.0005,
+    "section_len_m": 1.2,
+    "collar_factor": 1.25,
+    "E_pa": 69000000000.0,
+    "yield_pa": 240000000.0,
+    "rho_al": 2700.0,
+    "mast_mass_kg": 16.707480605642644,
+    "raise_time_s": 10.0,
+    "drive_w": 150.0,
+    "drive_eff": 0.4,
+    "gimbal_mass_kg": 1.5,
+    "gimbal_power_w": 25.0,
+    "gimbal_frontal_area_m2": 0.03,
+    "gimbal_slew_dps": 60.0,
+    "eo_pixel_m": 3e-06,
+    "eo_f_max_m": 0.135,
+    "eo_h_px": 1920,
+    "ir_pixel_m": 1.2e-05,
+    "ir_f_m": 0.035,
+    "ir_h_px": 640,
+    "fpv_critical_dim_m": 0.3,
+    "johnson_detect_px": 2.0,
+    "johnson_recog_px": 6.0,
+    "fpv_speed_ms": 30.0,
+    "radar_bearing_err_deg": 5.0,
+    "rho_air": 1.225,
+    "cd_tube": 1.2,
+    "cd_gimbal": 1.2,
+    "v_wind_op_ms": 15.0,
+    "v_wind_gust_factor": 1.5,
+    "los_jitter_req_mrad": 0.1,
+    "stab_freq_max_hz": 2.0,
+    "interlock_mast_up_on_move_prohibited": true,
+    "earth_radius_m": 6371000.0,
+    "k_optical": 1.1666666666666667,
+    "k_radio": 1.3333333333333333
+  },
+  "geometry": {
+    "mount_height_m": 1.762,
+    "mount": "capsule roof (vehicle.hull_roof_m)",
+    "stub_m": 0.5,
+    "stub_top_m": 2.262,
+    "sensor_height_m": 6.262,
+    "roof_camera_height_m": 2.262,
+    "stowed_len_m": 1.2,
+    "n_masts_fitted": 1,
+    "mount_positions": 2
+  },
+  "wind": {
+    "gust_ms": 22.5,
+    "q_pa": 310.1,
+    "F_tube_n": 119.07,
+    "F_gimbal_n": 11.16,
+    "F_stub_n": 18.6,
+    "V_base_n": 148.8,
+    "M_mast_base_nm": 282.8,
+    "sigma_mast_base_mpa": 13.14,
+    "M_base_nm": 352.6,
+    "M_base_location": "capsule roof (stub base)",
+    "sigma_base_mpa": 16.38,
+    "base_utilisation": 0.068
+  },
+  "stability": {
+    "M_restore_knm": 50.3,
+    "M_overturn_knm": 3.66,
+    "safety_factor": 13.7,
+    "F_body_n": 2204.2,
+    "tipping_lever_m": 1.105,
+    "tipping_lever_basis": "track outer edge: track centres / 2 + track width / 2 (was half the overall width, which the cage now sets)",
+    "safety_factor_half_oaw_superseded": 13.7
+  },
+  "stiffness": {
+    "tip_deflection_low_mm": 62.2,
+    "tip_deflection_mean_mm": 28.0,
+    "tip_deflection_total_low_mm": 71.3,
+    "stub_top_rotation_mrad": 2.12,
+    "mast_slope_low_mrad": 21.3,
+    "mast_slope_mean_mrad": 9.6,
+    "pointing_error_low_mrad": 23.4,
+    "pointing_error_mean_mrad": 11.7,
+    "pointing_basis": "exact slope P L^2/2EI + w L^3/6EI + stub-top rotation",
+    "fn_low_hz": 1.94,
+    "fn_mean_hz": 2.73,
+    "fn_basis": "Rayleigh m_eff = M + 33/140 m on the stub+mast tip flexibility",
+    "tip_slope_max_mrad": 25.0,
+    "slope_ok": true,
+    "EI_low_nm2": 19131.2,
+    "EI_mean_nm2": 42547.0,
+    "EI_stub_nm2": 74261.0,
+    "m_eff_kg": 5.438
+  },
+  "owner_geometry_check": {
+    "tip_tube_mm": [
+      60.0,
+      2.5
+    ],
+    "slope_low_mrad": 33.65,
+    "limit_mrad": 25.0,
+    "meets_limit": false,
+    "mast_mass_kg": 13.67,
+    "resolution": "tip wall raised to 4.0 mm (OD unchanged), smallest 0.5 mm step with slope <= 25 mrad"
+  },
+  "tube_stack": {
+    "sections_od_wall_mm": [
+      [
+        100.0,
+        3.0
+      ],
+      [
+        90.0,
+        3.25
+      ],
+      [
+        80.0,
+        3.5
+      ],
+      [
+        70.0,
+        3.75
+      ],
+      [
+        60.0,
+        4.0
+      ]
+    ],
+    "section_len_m": 1.2,
+    "bare_kg": 13.37,
+    "collar_factor": 1.25,
+    "mast_mass_kg": 16.71,
+    "nesting_radial_gap_mm": [
+      2.0,
+      1.75,
+      1.5,
+      1.25
+    ],
+    "kit_allowance_kg": 24.8,
+    "kit_build_up_kg": 24.71,
+    "kit_covers_build_up": true,
+    "stub_tube_kg": 1.234,
+    "stub_allowance_kg": 2.3,
+    "stub_covers": true,
+    "basis": "5 sections, OD and wall linear base -> tip, each section_len_m long; mass x collar_factor; kit = mast + gimbal 1.5 + tilt base/actuator 5.0 + cabling 1.5 kg"
+  },
+  "stabilisation": {
+    "requirement": "residual LOS jitter <= 0.10 mrad for base angular motion up to 25 mrad at <= 2 Hz (250:1, 48 dB)",
+    "los_jitter_req_mrad": 0.1,
+    "base_motion_limit_mrad": 25.0,
+    "requirement_rejection_ratio": 250,
+    "requirement_rejection_db": 48.0,
+    "base_motion_mrad": 23.39,
+    "freq_max_hz": 2.0,
+    "required_rejection_ratio": 234,
+    "required_rejection_db": 47.4,
+    "computed_within_requirement": true,
+    "residual_over_half_fov_eo": 0.00469,
+    "residual_over_ifov_eo": 4.5,
+    "residual_inside_half_fov": true,
+    "status": "REQUIREMENT on the Fischer26E-LE gimbal (performance ASSUMED until owner data / test T-MST-02)"
+  },
+  "interlock": {
+    "mast_up_on_move_prohibited": true,
+    "basis": "FM-MST-022: any motion command first auto-stows; stowed-and-locked switch in the traction enable chain (FM-ICD-039)",
+    "hull_bounce_hz": 1.623,
+    "mast_mode_brackets_hull_bounce": false,
+    "coupling_case_excluded": true
+  },
+  "line_of_sight": [
+    {
+      "obstacle": "3 m embankment / shrub line at 20 m",
+      "range_m": 150.0,
+      "roof_camera_min_alt_m": 7.8,
+      "mast_min_alt_m": 0.0
+    },
+    {
+      "obstacle": "3 m embankment / shrub line at 20 m",
+      "range_m": 300.0,
+      "roof_camera_min_alt_m": 13.3,
+      "mast_min_alt_m": 0.0
+    },
+    {
+      "obstacle": "6 m hedgerow at 40 m",
+      "range_m": 150.0,
+      "roof_camera_min_alt_m": 16.3,
+      "mast_min_alt_m": 5.3
+    },
+    {
+      "obstacle": "6 m hedgerow at 40 m",
+      "range_m": 300.0,
+      "roof_camera_min_alt_m": 30.3,
+      "mast_min_alt_m": 4.3
+    },
+    {
+      "obstacle": "12 m forest belt at 50 m",
+      "range_m": 150.0,
+      "roof_camera_min_alt_m": 31.5,
+      "mast_min_alt_m": 23.5
+    },
+    {
+      "obstacle": "12 m forest belt at 50 m",
+      "range_m": 300.0,
+      "roof_camera_min_alt_m": 60.7,
+      "mast_min_alt_m": 40.7
+    }
+  ],
+  "horizon_to_50m_km": {
+    "basis": "optical (EO/IR), k = 7/6",
+    "k_km_per_sqrt_m": 3.856,
+    "roof": 33.1,
+    "mast": 36.9
+  },
+  "radio_horizon_to_50m_km": {
+    "basis": "radio, k = 4/3",
+    "k_km_per_sqrt_m": 4.122,
+    "roof": 35.3,
+    "mast": 39.5
+  },
+  "sensor": {
+    "ifov_eo_urad": 22.2,
+    "ifov_ir_urad": 342.9,
+    "fov_eo_narrow_deg": 2.44,
+    "fov_ir_deg": 12.6,
+    "R_detect_eo_m": 6750,
+    "R_recog_eo_m": 2250,
+    "R_detect_ir_m": 438,
+    "R_recog_ir_m": 146,
+    "eo_narrow_fov_covers_radar_cue": false,
+    "ir_fov_covers_radar_cue": true
+  },
+  "timeline": {
+    "slew_worst_s": 3.0,
+    "slew_typ_s": 1.5,
+    "raise_time_s": 10.0,
+    "raise_time_basis": "REQUIREMENT on the mast drive (V4), not a measured value",
+    "cases": [
+      {
+        "detect_range_m": 300.0,
+        "time_to_impact_s": 10.0,
+        "after_worst_slew_s": 7.0,
+        "after_typ_slew_s": 8.5
+      },
+      {
+        "detect_range_m": 150.0,
+        "time_to_impact_s": 5.0,
+        "after_worst_slew_s": 2.0,
+        "after_typ_slew_s": 3.5
+      }
+    ]
+  },
+  "energy": {
+    "raise_lower_wh": 0.83,
+    "gimbal_w": 25.0,
+    "lift_work_j": 365.8,
+    "lift_power_mech_w": 36.6,
+    "lift_power_elec_w": 91.4,
+    "drive_eff": 0.4,
+    "drive_w": 150.0,
+    "drive_covers_lift": true
+  },
+  "mass": {
+    "kit_each_kg": 24.8,
+    "stub_each_kg": 2.3,
+    "fitted_kg": 27.1
+  }
+}
